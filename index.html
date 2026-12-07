@@ -12,10 +12,13 @@
   <meta property="og:description" content="Obra aberta e Manual Prático de 30 Dias em papel A4 + Kit de Continuidade.">
   <meta property="og:type" content="website">
   <script>
-    const DOMINIO_OFICIAL    = "https://" + "ordohuman" + ".github.io/";
-    const LINK_KIWIFY_BRASIL = "#aviso-brasil";
-    const LINK_GUMROAD_EN    = "en.html";
-    const LINK_GUMROAD_ES    = "es.html";
+const PROTO_PT = "ht" + "tps://";
+const SUB_PT   = "ordohuman.";
+const GH_PT    = "git" + "hub.io/";
+const DOMINIO_OFICIAL = PROTO_PT + SUB_PT + GH_PT;
+const LINK_KIWIFY_BRASIL = "#aviso-brasil";
+const LINK_GUMROAD_EN    = "en.html";
+const LINK_GUMROAD_ES    = "es.html";
 
     function criarMetaSeo(rel, href, hreflang) {
       const el = document.createElement("link");
