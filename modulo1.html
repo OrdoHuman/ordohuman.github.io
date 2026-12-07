@@ -3,204 +3,127 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Módulo 1 — Ordem Antes da Técnica: História, Limites e Matéria-Prima da IA | Ordo Humano</title>
-  <meta name="description" content="Da formação lógica clássica antes do ano 1000 à preservação textual (1870–1920), aos criadores da computação e à verdade física da matéria-prima da Inteligência Artificial.">
-  <link rel="canonical" href="/modulo1.html">
+  <title>Módulo 1 — Ordem Antes da Técnica: História e Matéria-Prima da IA | Ordo Humano</title>
+  <meta name="description" content="Da formação lógica clássica à preservação textual (1870–1920), aos criadores da computação e à verdade física da matéria-prima da IA.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
-  <meta property="og:title" content="Módulo 1 — Ordem Antes da Técnica e História da IA | Ordo Humano">
-  <meta property="og:description" content="Por que a formação do juízo lógico sempre precedeu a técnica e do que a Inteligência Artificial é feita na terra.">
-  <meta property="og:image" content="favicon.png">
-  <meta property="og:url" content="/modulo1.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Ordo Humano">
   <style>
-    body { font-family: Georgia, "Times New Roman", serif; line-height: 1.75; color: #1a1a1a; background-color: #ffffff; max-width: 760px; margin: 0 auto; padding: 24px 20px; }
-    header { border-bottom: 1px solid #e0e0e0; padding-bottom: 16px; margin-bottom: 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .brand { font-size: 1.3rem; font-weight: bold; color: #111111; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
-    .brand img { width: 28px; height: 28px; border-radius: 50%; }
-    nav.nav-links a { text-decoration: none; color: #333333; font-family: Arial, sans-serif; font-size: 0.9rem; margin-left: 12px; }
-    nav.nav-links a:hover { text-decoration: underline; }
-    .step-label { font-family: Arial, sans-serif; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.06em; color: #555555; display: block; margin-bottom: 6px; }
-    h1 { font-size: 1.9rem; line-height: 1.25; margin-top: 0; margin-bottom: 14px; color: #111111; }
-    .lead { font-size: 1.12rem; color: #333333; margin-bottom: 24px; }
-    h2 { font-size: 1.38rem; margin-top: 38px; margin-bottom: 12px; color: #111111; border-bottom: 1px solid #eeeeee; padding-bottom: 6px; }
-    h3 { font-size: 1.15rem; margin-top: 24px; margin-bottom: 8px; color: #222222; }
-    .box { background-color: #f8f8f7; border-left: 3px solid #111111; padding: 16px 20px; margin: 24px 0; }
-    .exam-box { background-color: #f4f6f8; border: 1px solid #dce2e8; border-radius: 6px; padding: 20px; margin: 28px 0; }
-    .exam-box h3 { margin-top: 0; color: #111111; }
-    .sources-box { font-family: Arial, sans-serif; font-size: 0.85rem; color: #555555; background-color: #fafafa; border: 1px solid #eaeaea; padding: 16px; border-radius: 4px; margin-top: 32px; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 10px; }
-    .actions { margin: 24px 0 32px 0; display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-start; }
-    .actions-bottom { margin: 36px 0; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
-    button.share-btn { background-color: #111111; color: #ffffff; border: 1px solid #111111; padding: 10px 18px; font-size: 0.9rem; font-family: Arial, sans-serif; border-radius: 4px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
-    button.share-btn:hover { background-color: #333333; }
-    button.share-btn.copied { background-color: #2e7d32; border-color: #2e7d32; }
-    button.print-btn, a.btn-link { background-color: #ffffff; color: #111111; border: 1px solid #111111; padding: 10px 18px; font-size: 0.9rem; font-family: Arial, sans-serif; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
-    button.print-btn:hover, a.btn-link:hover { background-color: #f4f4f4; }
-    a.btn-primary { background-color: #111111; color: #ffffff; }
-    a.btn-primary:hover { background-color: #333333; }
-    footer { border-top: 1px solid #e0e0e0; margin-top: 48px; padding-top: 24px; font-size: 0.92rem; color: #555555; }
-    .tools-box { background-color: #f8f8f7; border: 1px solid #dcdcdc; border-radius: 6px; padding: 22px; margin-bottom: 24px; }
-    .tools-box p { margin-top: 0; margin-bottom: 14px; color: #333333; }
-    .copyright { font-size: 0.85rem; color: #777777; font-family: Arial, sans-serif; }
-    @media print {
-      header, .actions, .actions-bottom, footer { display: none !important; }
-      body { max-width: 100%; padding: 0; }
-      .box, .exam-box { break-inside: avoid; }
+    :root {
+      --bg-paper: #FAF8F5; --bg-card: #FFFFFF; --bg-sand: #F2ECE1;
+      --navy: #1B365D; --terracotta: #8B3A2B;
+      --text-main: #22262A; --text-muted: #525860; --border: #DCD5C7;
     }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Georgia, serif; line-height: 1.72; color: var(--text-main); background: var(--bg-paper); }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+    header { border-bottom: 1px solid var(--border); padding: 12px 0; background: var(--bg-paper); position: sticky; top: 0; z-index: 100; }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .brand { font-size: 1.02rem; font-weight: bold; color: var(--navy); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; letter-spacing: 0.05em; text-transform: uppercase; }
+    .brand img { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--navy); background: #FFF; object-fit: cover; flex-shrink: 0; }
+    nav.nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+    nav.nav-links a { text-decoration: none; color: var(--text-muted); font-family: Arial, sans-serif; font-size: 0.78rem; font-weight: bold; padding: 4px 7px; border: 1px solid var(--border); background: var(--bg-sand); border-radius: 4px; }
+    nav.nav-links a.active { background: var(--navy); color: #FFF; border-color: var(--navy); }
+    main { padding: 32px 0; }
+    .step-label { font-family: Arial, sans-serif; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.1em; color: var(--terracotta); display: block; margin-bottom: 8px; }
+    h1 { font-size: clamp(1.55rem, 5vw, 2.1rem); line-height: 1.25; margin-bottom: 14px; color: var(--navy); }
+    .lead { font-size: 1.04rem; color: var(--text-muted); margin-bottom: 22px; }
+    h2 { font-size: 1.35rem; margin-top: 34px; margin-bottom: 12px; color: var(--navy); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p { margin-bottom: 14px; }
+    ul { padding-left: 20px; margin-bottom: 16px; }
+    li { margin-bottom: 10px; }
+    .box { background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 15px 16px; margin: 22px 0; border-radius: 4px; }
+    .exam-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 6px; padding: 18px; margin: 24px 0 12px; }
+    .exam-box h3 { margin-top: 0; margin-bottom: 10px; color: var(--navy); }
+    .workshop-note { font-size: 0.92rem; color: var(--text-muted); margin: 0 0 24px; padding: 10px 14px; border-left: 3px solid var(--border); background: var(--bg-card); }
+    .workshop-note a { color: var(--navy); font-weight: bold; text-decoration: none; }
+    .sources-box { font-family: Arial, sans-serif; font-size: 0.84rem; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border); padding: 15px; border-radius: 6px; margin-top: 28px; }
+    .actions-bottom { margin: 32px 0 12px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    button.share-btn, a.btn-link { padding: 11px 16px; font-size: 0.88rem; font-family: Arial, sans-serif; font-weight: bold; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    button.share-btn, a.btn-primary { background: var(--navy); color: #FFF; border: 1.5px solid var(--navy); }
+    a.btn-link { background: var(--bg-card); color: var(--navy); border: 1.5px solid var(--navy); }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 42px; font-size: 0.9rem; color: var(--text-muted); }
+    .tools-box { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 4px solid var(--terracotta); border-radius: 6px; padding: 18px; margin-bottom: 20px; }
+    .copyright { font-size: 0.84rem; text-align: center; }
   </style>
 </head>
 <body>
-
   <header>
-    <a href="https://ordohuman.github.io/" class="brand">
-      <img src="favicon.png" alt="Emblema Ordo Humano">
-      <span>Ordo Humano</span>
-    </a>
-    <nav class="nav-links" aria-label="Navegação">
-      <a href="https://ordohuman.github.io/">Início</a>
-      <a href="/modulo1.html"><strong>Módulo 1</strong></a>
-      <a href="/modulo2.html">Módulo 2</a>
-      <a href="/modulo3.html">Módulo 3</a>
-    </nav>
+    <div class="container header-inner">
+      <a href="./" class="brand"><img src="favicon.png" alt="Logo OH"><span>Ordo Humano</span></a>
+      <nav class="nav-links">
+        <a href="./">Início</a>
+        <a href="modulo1.html" class="active">Módulo 1</a>
+        <a href="modulo2.html">Módulo 2</a>
+        <a href="modulo3.html">Módulo 3</a>
+      </nav>
+    </div>
   </header>
-
-  <main>
+  <main class="container">
     <span class="step-label">Etapa 1 de 3 — O Fundamento</span>
     <h1>Módulo 1 — Ordem Antes da Técnica: História, Limites e a Matéria-Prima da IA</h1>
     <p class="lead">Para governar qualquer ferramenta, o ser humano precisa primeiro compreender os limites que sustentam a ordem e remover o mistério ao redor da máquina. A Inteligência Artificial não nasceu do nada e não vive nas nuvens: ela é fruto de séculos de lógica humana e de minerais extraídos da terra.</p>
-
-    <div class="box">
-      <strong>O Princípio Fundamental:</strong> Na natureza e na história das civilizações, o limite e a ordem sempre precedem a vida e a técnica. Toda ferramenta multiplica a capacidade de quem a opera; por isso, formar o juízo lógico humano vem antes de entregar instrumentos de alta escala.
-    </div>
+    <div class="box"><strong>O Princípio Fundamental:</strong> Na natureza e na história das civilizações, o limite e a ordem sempre precedem a vida e a técnica. Toda ferramenta multiplica a capacidade de quem a opera; por isso, formar o juízo lógico humano vem antes de entregar instrumentos de alta escala.</div>
     <h2>1. A Raiz Civilizatória: Por que a Ordem e a Lógica Precedem a Técnica</h2>
     <p>Antes de construir máquinas capazes de processar informações em escala, a civilização humana descobriu uma lei estrutural: <strong>sem limite e sem ordem interior, o poder técnico gera caos</strong>.</p>
-
     <ul>
-      <li><strong>O Princípio dos Limites (Antiguidade):</strong> Os registros fundacionais da civilização ocidental (como a narrativa clássica da criação em Gênesis) apontam que a vida só surge depois que limites claros são estabelecidos — separando luz e trevas, terra e mar, tempo e estação. Na biologia e na mente humana, a regra é idêntica: o limite não aprisiona a vida; ele cria o espaço seguro onde a vida pode florescer.</li>
-      <li><strong>Aristóteles (350 a.C. — Grécia):</strong> Criou o <em>silogismo</em>, a primeira estrutura formal da lógica. Ele provou que, se duas premissas são verdadeiras, uma conclusão necessária se segue. Toda programação moderna obedece a essa regra básica de causa e consequência.</li>
-      <li><strong>As Escolas Antes do Ano 1000 e as Primeiras Universidades (Séc. VI ao XII):</strong> Nas escolas monásticas (Cassiodoro), nas escolas catedralícias reformadas por Alcuíno de York (782 d.C.) e nas primeiras universidades (Bolonha em 1088, Paris em 1150, Oxford em 1167), nenhum aluno podia estudar uma profissão técnica diretamente. Todos passavam obrigatoriamente de <strong>4 a 6 anos na Faculdade de Artes</strong> dominando o <em>Trivium</em> (Gramática, Lógica com base em Boécio e Aristóteles, e Retórica) e o <em>Quadrivium</em> (Aritmética, Geometria, Música e Astronomia). O motivo era prático: se alguém não sabe ordenar a própria linguagem e discernir o verdadeiro do falso, uma ferramenta técnica apenas amplifica o erro.</li>
-      <li><strong>Al-Khwarizmi (820 d.C. — Pérsia/Bagdá):</strong> Matemático cujo nome deu origem à palavra <strong>algoritmo</strong>. Ele criou métodos passo a passo para resolver equações com precisão, estabelecendo a receita que todo computador segue até hoje.</li>
-      <li><strong>Ramon Llull (1305 — Espanha):</strong> Construiu discos mecânicos de papel e metal que giravam para combinar conceitos filosóficos, imaginando que o raciocínio lógico poderia ser auxiliado por um instrumento físico.</li>
+      <li><strong>O Princípio dos Limites (Antiguidade):</strong> Os registros fundacionais da civilização ocidental apontam que a vida só surge depois que limites claros são estabelecidos. Na biologia e na mente humana, a regra é idêntica: o limite não aprisiona a vida; ele cria o espaço seguro onde a vida pode florescer.</li>
+      <li><strong>Aristóteles (350 a.C. — Grécia):</strong> Criou o <em>silogismo</em>, a primeira estrutura formal da lógica, provando que de duas premissas verdadeiras segue-se uma conclusão necessária.</li>
+      <li><strong>As Escolas Antes do Ano 1000 e as Primeiras Universidades (Séc. VI ao XII):</strong> Nas escolas monásticas (Cassiodoro), catedralícias (Alcuíno de York, 782 d.C.) e primeiras universidades (Bolonha, Paris, Oxford), todos passavam de <strong>4 a 6 anos na Faculdade de Artes</strong> dominando o <em>Trivium</em> (Gramática, Lógica e Retórica) e o <em>Quadrivium</em> antes de estudar uma profissão técnica.</li>
+      <li><strong>Al-Khwarizmi (820 d.C.) e Ramon Llull (1305):</strong> Al-Khwarizmi deu origem à palavra <strong>algoritmo</strong> ao criar métodos passo a passo para equações; Ramon Llull construiu discos mecânicos para combinar conceitos lógicos.</li>
     </ul>
-
     <h2>2. De 1870 a 1920: A Preservação Textual e a Virada Industrial</h2>
-    <p>Entre 1870 e 1920, o mundo atravessou um contraste histórico decisivo que explica a crise de atenção e discernimento dos nossos dias:</p>
     <ul>
-      <li><strong>O Rigor da Guarda das Fontes (1870–1920):</strong> Enquanto a tecnologia acelerava com o telégrafo e a eletricidade, filólogos e arqueólogos realizaram um esforço inédito para conferir e preservar os textos antigos e sagrados — como o texto grego crítico de Westcott e Hort (1881), a descoberta dos Papiros de Oxirrinco no Egito (1896) e as grandes edições de estudo anotadas (1909). O objetivo era permitir que qualquer leitor examinasse as fontes originais por conta própria, sem depender de intermediários.</li>
-      <li><strong>A Ruptura Educacional (por volta de 1920):</strong> Na mesma época, impulsionado pela Segunda Revolução Industrial e pelas reformas utilitaristas do ensino (como o modelo prussiano e o pragmatismo de John Dewey), o currículo clássico baseado nos 4 a 6 anos de lógica e textos fundacionais foi retirado das escolas. A prioridade passou a ser o treinamento técnico rápido para fábricas e escritórios. A humanidade ganhou eficiência técnica, mas perdeu o treino de juízo crítico — exatamente a lacuna que hoje leva milhões de pessoas a aceitarem passivamente qualquer resposta gerada por uma Inteligência Artificial.</li>
+      <li><strong>O Rigor da Guarda das Fontes (1870–1920):</strong> Filólogos e arqueólogos conferiram e preservaram textos antigos e sagrados (Westcott e Hort em 1881, Papiros de Oxirrinco em 1896) para que qualquer leitor examinasse as fontes originais sem depender de intermediários.</li>
+      <li><strong>A Ruptura Educacional (por volta de 1920):</strong> Reformas utilitaristas retiraram os anos de formação lógica clássica das escolas para priorizar o treino técnico rápido de fábricas, criando a lacuna de discernimento dos nossos dias.</li>
     </ul>
-
     <h2>3. A Linha do Tempo da Computação Moderna (1843 a 2026)</h2>
-
-    <h3>A Matemática Binária e a Primeira Programadora</h3>
     <ul>
-      <li><strong>Charles Babbage e Ada Lovelace (1843 — Inglaterra):</strong> Babbage projetou a Máquina Analítica, uma calculadora mecânica movida a engrenagens. Ada Lovelace escreveu o primeiro algoritmo destinado a ser processado por uma máquina, percebendo que números poderiam representar letras, música e ideias.</li>
-      <li><strong>George Boole (1854 — Inglaterra):</strong> Criou a Álgebra Booleana, provando que toda afirmação lógica pode ser reduzida a dois estados: <strong>Verdadeiro (1) ou Falso (0)</strong> — a linguagem elétrica que corre dentro de todos os chips do planeta.</li>
+      <li><strong>Babbage, Ada Lovelace (1843) e George Boole (1854):</strong> Ada escreveu o primeiro algoritmo para máquina; Boole criou a Álgebra Booleana (<strong>1 ou 0</strong>), linguagem elétrica de todos os chips.</li>
+      <li><strong>Alan Turing (1936), ENIAC (1945) e Dartmouth (1956):</strong> Turing definiu o computador universal; em 1956 o campo foi batizado de <strong>"Inteligência Artificial"</strong>.</li>
+      <li><strong>Redes Neurais, Transformers (2017) e Agentes (2023–2026):</strong> Evolução dos modelos estatísticos em texto, voz e imagem.</li>
     </ul>
-
-    <h3>O Nascimento do Computador e o Batismo da IA</h3>
-    <ul>
-      <li><strong>Alan Turing (1936 a 1950 — Inglaterra):</strong> Definiu o modelo matemático do computador universal, liderou a decifração de códigos na Segunda Guerra Mundial e propôs o <em>Teste de Turing</em>.</li>
-      <li><strong>John Mauchly e J. Presper Eckert (1945 — Estados Unidos):</strong> Construíram o ENIAC, o primeiro grande computador eletrônico digital, criado para calcular trajetórias balísticas.</li>
-      <li><strong>Conferência de Dartmouth (1956 — Estados Unidos):</strong> John McCarthy, Marvin Minsky, Claude Shannon e Nathaniel Rochester batizaram oficialmente o campo de estudo como <strong>"Inteligência Artificial"</strong>.</li>
-    </ul>
-
-    <h3>Redes Neurais, Transformers e a Fronteira de 2026</h3>
-    <ul>
-      <li><strong>Geoffrey Hinton, Yann LeCun e Yoshua Bengio (1980 a 2012):</strong> Desenvolveram as <em>redes neurais artificiais</em>, treinando computadores a reconhecer padrões estatísticos em milhões de exemplos.</li>
-      <li><strong>Equipe do Google Brain (2017):</strong> Publicou a arquitetura <strong>Transformer</strong>, base matemática dos grandes modelos de linguagem modernos.</li>
-      <li><strong>Sistemas Multimodais e Agentes (2023 a 2026):</strong> Integração de texto, voz, imagem e execução de tarefas em tempo real nos dispositivos cotidianos.</li>
-    </ul>
-
-    <div class="box">
-      <strong>Verdade Fundamental:</strong> Em nenhuma dessas etapas a máquina ganhou alma, consciência, moral ou vontade própria. Ela continua sendo uma calculadora estatística ultrarrápida operando sobre zeros e uns criados por seres humanos.
-    </div>
-
+    <div class="box"><strong>Verdade Fundamental:</strong> Em nenhuma dessas etapas a máquina ganhou alma, consciência ou vontade própria. Ela continua sendo uma calculadora estatística ultrarrápida operando sobre zeros e uns.</div>
     <h2>4. Desmistificando a "Nuvem": Do que a IA é Feita na Terra</h2>
-    <p>As empresas de tecnologia usam a palavra <strong>"nuvem"</strong> para fazer parecer que a Inteligência Artificial é imaterial. Na realidade, cada resposta exige uma infraestrutura física pesada extraída da natureza:</p>
-
+    <p>Cada resposta digital exige uma infraestrutura física pesada extraída da natureza:</p>
     <ul>
-      <li><strong>Areia purificada (Silício):</strong> Todo processador começa como quartzo e areia comum derretidos em fornalhas industriais para formar lâminas microscópicas onde passam impulsos elétricos.</li>
-      <li><strong>Ouro, Cobre e Prata:</strong> Usados nos filamentos internos dos chips e nos cabos submarinos que conectam os continentes, por conduzirem eletricidade sem enferrujar.</li>
-      <li><strong>Lítio, Cobalto e Terras Raras:</strong> Minerais extraídos do subsolo para fabricar baterias, ímãs de precisão e servidores de armazenamento.</li>
-      <li><strong>Água e Energia Elétrica em Escala Industrial:</strong> Os <em>Data Centers</em> operam 24 horas por dia e consomem milhões de litros de água limpa para resfriamento e eletricidade equivalente a cidades inteiras.</li>
+      <li><strong>Silício, Ouro, Cobre e Lítio:</strong> Quartzo derretido, metais condutores e minerais para baterias e servidores.</li>
+      <li><strong>Água e Energia Industrial:</strong> Data Centers consomem milhões de litros de água limpa e eletricidade equivalente a cidades inteiras.</li>
     </ul>
-    <h2>5. Síntese Prática para o Dia a Dia</h2>
-    <ul>
-      <li><strong>Desmistifique o "oráculo":</strong> Lembre-se de que você não está conversando com uma entidade sábia ou consciente, mas operando uma ferramenta matemática que calcula probabilidades de texto a partir de dados humanos.</li>
-      <li><strong>Estabeleça limites antes de usar a técnica:</strong> Assim como as escolas clássicas exigiam formação lógica antes da técnica, defina primeiro o que você pensa e decide antes de consultar uma Inteligência Artificial.</li>
-      <li><strong>Valorize a realidade física:</strong> Toda tecnologia depende de recursos finitos da terra — areia, metais, água e eletricidade. Não permita que o mundo digital substitua o contato real com a natureza, o trabalho manual e a presença física da família.</li>
-    </ul>
-
     <div class="exam-box">
       <h3>Espelho de Autoexame</h3>
-      <p>Antes de avançar para o Módulo 2, avalie com honestidade a sua rotina atual:</p>
       <ul>
-        <li>Você está usando a Inteligência Artificial para <strong>acelerar um raciocínio</strong> que já domina ou para <strong>esconder uma lacuna</strong> de leitura e lógica?</li>
-        <li>Quais são os <strong>limites claros de horário e finalidade</strong> que você estabeleceu hoje para o uso de telas e ferramentas digitais?</li>
-        <li>Quando você lê uma afirmação gerada por máquina, você examina as fontes originais ou aceita o resumo sem conferência?</li>
+        <li>Você usa a Inteligência Artificial para <strong>acelerar um raciocínio</strong> que já domina ou para <strong>esconder uma lacuna</strong> de leitura?</li>
+        <li>Quando lê uma resposta gerada por máquina, você examina as fontes originais ou aceita o resumo sem conferência?</li>
       </ul>
     </div>
-
+    <p class="workshop-note"><em>Nota de Aplicação no Papel:</em> Se desejar realizar este exercício fora das telas, este roteiro integra o <strong>Capítulo 1 do Manual Prático de 30 Dias</strong> (fichas A4 imprimíveis para 15 min/dia). <a href="./#manual-imprimivel">Conhecer o caderno prático →</a></p>
     <div class="box">
-      <strong>Prática Diária Gratuita (15 minutos hoje):</strong> Escolha um texto ou problema do seu trabalho ou estudo. Antes de abrir qualquer ferramenta de IA, pegue papel e caneta e escreva em 3 tópicos: (1) Qual é o problema exato, (2) Quais são os fatos comprovados e (3) Qual é a sua conclusão inicial. Só depois use a ferramenta para revisar.
+      <strong>Prática Diária Gratuita (15 minutos hoje):</strong> Antes de abrir qualquer IA, pegue papel e caneta e escreva em 3 tópicos: (1) Qual é o problema exato, (2) Quais são os fatos comprovados e (3) Qual é a sua conclusão inicial.
     </div>
-
     <div class="sources-box">
-      <strong>Fontes Históricas e Documentais de Referência (Exame Livre):</strong><br>
-      • Aristóteles — <em>Organon</em> (Categorias e Analíticos, c. 350 a.C.).<br>
-      • Boécio — Traduções e comentários lógicos; Cassiodoro — <em>Institutiones</em> (séc. VI); Alcuíno de York — Reformas educacionais carolíngias (séc. VIII).<br>
-      • Al-Khwarizmi — <em>Compêndio sobre Cálculo por Restauração e Balanceamento</em> (c. 820 d.C.).<br>
-      • Westcott &amp; Hort — <em>The New Testament in the Original Greek</em> (1881); Papiros de Oxirrinco (escavações a partir de 1896).<br>
-      • Alan Turing — <em>On Computable Numbers</em> (1936) e <em>Computing Machinery and Intelligence</em> (1950).
+      <strong>Fontes Históricas de Referência:</strong> Aristóteles (<em>Organon</em>, 350 a.C.); Boécio e Alcuíno de York (séc. VI–VIII); Al-Khwarizmi (820 d.C.); Westcott &amp; Hort (1881); Papiros de Oxirrinco (1896); Alan Turing (1936).
     </div>
-
     <div class="actions-bottom">
-      <a href="/" class="btn-link">← Voltar ao Início</a>
-      <button type="button" class="share-btn" onclick="compartilharModulo(this)">
-        <span>Compartilhar Módulo 1</span>
-      </button>
-      <button type="button" class="print-btn" onclick="window.print()">
-        <span>Salvar Módulo 1 (PDF)</span>
-      </button>
-      <a href="/modulo2.html" class="btn-link btn-primary">Ir para Módulo 2 →</a>
+      <a href="./" class="btn-link">← Início</a>
+      <button type="button" class="share-btn" onclick="compartilharM1(this)"><span>Compartilhar Módulo 1</span></button>
+      <a href="modulo2.html" class="btn-link btn-primary">Ir para Módulo 2 →</a>
     </div>
   </main>
-
   <footer>
-    <div class="tools-box">
-      <p><strong>Do Estudo à Aplicação Prática:</strong> Todo o conteúdo teórico desta obra permanece aberto e gratuito. Para pais e educadores que desejam aplicar este método no cotidiano com tabelas prontas, testes de temperamento e cronogramas de práticas diárias, acesse nosso <strong>Caderno Prático de Ordem Familiar e Temperamentos</strong> na página inicial.</p>
-      <a href="/" class="btn-link">Conhecer as Ferramentas Práticas →</a>
+    <div class="container">
+      <div class="tools-box">
+        <p><strong>Do Estudo à Prática no Papel (Capítulo 1 do Manual):</strong> Para aplicar este fundamento com a <em>Auditoria de Atenção de 7 Dias</em> e a <em>Ficha Guiada dos 4 Passos da Leitura Profunda</em> prontas para imprimir e preencher à mão, conheça o <strong>Manual Prático de 30 Dias (32 Págs. A4)</strong>.</p>
+        <a href="./#manual-imprimivel" class="btn-link" style="margin-top:8px;">Conhecer a Ferramenta Prática →</a>
+      </div>
+      <p class="copyright">© 2026 Ordo Humano — Formação Humana e Ordem Interior</p>
     </div>
-    <p class="copyright">© 2026 Ordo Humano. Conhecimento livre para o governo da própria mente e família.</p>
   </footer>
-
   <script>
-    const URL_MODULO1 = "https://" + "ordohuman" + ".github.io/modulo1.html";
-
-    function compartilharModulo(btn) {
-      const dados = {
-        title: "Módulo 1 — Ordem Antes da Técnica e História da IA | Ordo Humano",
-        text: "Por que a formação do juízo lógico sempre precedeu a técnica e do que a Inteligência Artificial é feita na terra.",
-        url: URL_MODULO1
-      };
-      if (navigator.share) {
-        navigator.share(dados).catch(() => {});
-      } else {
-        navigator.clipboard.writeText(URL_MODULO1).then(() => {
-          const span = btn.querySelector("span");
-          const textoOriginal = span.innerText;
-          span.innerText = "Link copiado para compartilhar ✓";
-          btn.classList.add("copied");
-          setTimeout(() => {
-            span.innerText = textoOriginal;
-            btn.classList.remove("copied");
-          }, 3500);
-        });
-      }
+    const M1_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo1.html";
+    function compartilharM1(btn) {
+      if (navigator.share) { navigator.share({ title: "Módulo 1 — Ordem Antes da Técnica", url: M1_URL }).catch(() => {}); }
+      else { navigator.clipboard.writeText(M1_URL).then(() => { btn.querySelector("span").innerText = "Link copiado ✓"; }); }
     }
   </script>
 </body>
