@@ -1,367 +1,178 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta name="google-site-verification" content="RJqRtMGe3G5G-T-_LNxSIIlrgzjFgp_yMcDT_ziANkk" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ordo Humano — Ordem Interior, Leitura Profunda e Sabedoria Prática</title>
-  <meta name="description" content="Obra aberta e Manual Prático de 30 Dias (15 min/dia): governo da atenção, leitura profunda, quatro temperamentos e formação familiar na era da IA.">
-  <link rel="canonical" href="https://ordohuman.github.io/">
-  <link rel="alternate" hreflang="pt-BR" href="https://ordohuman.github.io/">
-  <link rel="alternate" hreflang="en" href="https://github.io">
-  <link rel="alternate" hreflang="es" href="https://github.io">
-  <link rel="alternate" hreflang="x-default" href="https://ordohuman.github.io/">
-  <link rel="icon" type="image/png" sizes="512x512" href="https://github.io">
-  <link rel="shortcut icon" type="image/png" href="https://github.io">
-  <link rel="apple-touch-icon" sizes="512x512" href="https://github.io">
-  <meta property="og:title" content="Ordo Humano — Ordem Pessoal, Leitura Profunda e Governo do Lar">
+  <meta name="google-site-verification" content="RJqRtMGe3G5G-T-_LNxSIIlrgzjFgp_yMcDT_ziANkk">
+  <title>Ordo Humano — Clareza Mental, Leitura Profunda e Governo do Lar</title>
+  <meta name="description" content="Obra aberta e Manual Prático de 30 Dias: governo da atenção, leitura profunda, quatro temperamentos e formação familiar.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:title" content="Ordo Humano — Ordem Pessoal e Governo do Lar">
   <meta property="og:description" content="Obra aberta e Manual Prático de 30 Dias em papel A4 + Kit de Continuidade.">
-  <meta property="og:image" content="https://github.io">
-  <meta property="og:url" content="https://ordohuman.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Ordo Humano">
-
   <script>
-    /* =====================================================================
-       CONFIGURAÇÃO RÁPIDA DE CHECKOUT (EDITE APENAS AQUI AMANHÃ ÀS 18H)
-       Troque "#aviso-brasil" pelo link https://kiwify.com.br...
-    ===================================================================== */
+    const DOMINIO_OFICIAL    = "https://" + "ordohuman" + ".github.io/";
     const LINK_KIWIFY_BRASIL = "#aviso-brasil";
-    const LINK_GUMROAD_EN    = "https://gumroad.com";
-    const LINK_GUMROAD_ES    = "https://gumroad.com";
+    const LINK_GUMROAD_EN    = "en.html";
+    const LINK_GUMROAD_ES    = "es.html";
+
+    function criarMetaSeo(rel, href, hreflang) {
+      const el = document.createElement("link");
+      el.rel = rel;
+      el.href = href;
+      if (hreflang) el.hreflang = hreflang;
+      document.head.appendChild(el);
+    }
+    criarMetaSeo("canonical", DOMINIO_OFICIAL);
+    criarMetaSeo("alternate", DOMINIO_OFICIAL, "pt-BR");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL + "en.html", "en");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL + "es.html", "es");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL, "x-default");
   </script>
   <style>
     :root {
-      --bg-paper: #FAF8F5;
-      --bg-card: #FFFFFF;
-      --bg-sand: #F2ECE1;
-      --navy: #1B365D;
-      --navy-dark: #12243E;
-      --terracotta: #8B3A2B;
-      --text-main: #22262A;
-      --text-muted: #525860;
-      --border: #DCD5C7;
+      --bg-paper: #FAF8F5; --bg-card: #FFFFFF; --bg-sand: #F2ECE1;
+      --navy: #1B365D; --terracotta: #8B3A2B;
+      --text-main: #22262A; --text-muted: #525860; --border: #DCD5C7;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-
-    body {
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.7;
-      color: var(--text-main);
-      background-color: var(--bg-paper);
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container { max-width: 780px; margin: 0 auto; padding: 0 20px; }
-
-    header {
-      border-bottom: 1px solid var(--border);
-      padding: 16px 0;
-      background: rgba(250, 248, 245, 0.96);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .header-inner { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-
-    .brand {
-      font-size: 1.2rem;
-      font-weight: bold;
-      color: var(--navy);
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .brand img { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--navy); }
-
-    nav.lang a {
-      text-decoration: none;
-      color: var(--text-muted);
-      font-family: Arial, sans-serif;
-      font-size: 0.82rem;
-      font-weight: bold;
-      padding: 5px 9px;
-      border: 1px solid var(--border);
-      background: var(--bg-sand);
-      border-radius: 4px;
-      margin-left: 4px;
-    }
-
-    nav.lang a.active { background-color: var(--navy); color: #ffffff; border-color: var(--navy); }
-
-    .hero { padding: 42px 0 34px; border-bottom: 1px solid var(--border); }
-
-    .eyebrow {
-      font-family: Arial, sans-serif;
-      font-size: 0.78rem;
-      font-weight: bold;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--terracotta);
-      margin-bottom: 10px;
-    }
-
-    h1 { font-size: clamp(1.75rem, 5vw, 2.35rem); line-height: 1.25; margin-bottom: 14px; color: var(--navy); }
-    .subtitle { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 20px; }
-
-    .pedagogy-note {
-      font-family: Arial, sans-serif;
-      font-size: 0.92rem;
-      color: var(--text-main);
-      background-color: var(--bg-sand);
-      border-left: 4px solid var(--terracotta);
-      padding: 14px 16px;
-      border-radius: 4px;
-      margin-bottom: 24px;
-    }
-
+    body { font-family: Georgia, serif; line-height: 1.7; color: var(--text-main); background: var(--bg-paper); }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+    header { border-bottom: 1px solid var(--border); padding: 14px 0; background: var(--bg-paper); position: sticky; top: 0; z-index: 100; }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .brand { font-size: 1.05rem; font-weight: bold; color: var(--navy); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; letter-spacing: 0.05em; text-transform: uppercase; }
+    .brand img { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--navy); background: #FFF; object-fit: cover; flex-shrink: 0; }
+    nav.lang { display: flex; gap: 4px; flex-shrink: 0; }
+    nav.lang a { text-decoration: none; color: var(--text-muted); font-family: Arial, sans-serif; font-size: 0.8rem; font-weight: bold; padding: 5px 8px; border: 1px solid var(--border); background: var(--bg-sand); border-radius: 4px; }
+    nav.lang a.active { background: var(--navy); color: #FFF; border-color: var(--navy); }
+    .hero { padding: 36px 0 30px; border-bottom: 1px solid var(--border); }
+    .hero-emblem { width: 64px; height: 64px; border-radius: 50%; border: 1.5px solid var(--navy); padding: 3px; background: #FFF; margin-bottom: 14px; object-fit: cover; }
+    .eyebrow { font-family: Arial, sans-serif; font-size: 0.75rem; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 8px; }
+    h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); line-height: 1.25; margin-bottom: 12px; color: var(--navy); }
+    .subtitle { font-size: 1.02rem; color: var(--text-muted); margin-bottom: 18px; }
+    .pedagogy-note { font-size: 0.95rem; background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 14px 16px; border-radius: 4px; margin-bottom: 20px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-
-    .btn-primary {
-      background-color: var(--navy);
-      color: #ffffff;
-      text-decoration: none;
-      font-family: Arial, sans-serif;
-      font-weight: bold;
-      font-size: 0.95rem;
-      padding: 13px 20px;
-      border-radius: 5px;
-      display: inline-block;
-      border: 1.5px solid var(--navy);
-    }
-
-    .btn-secondary {
-      background-color: var(--bg-card);
-      color: var(--navy);
-      border: 1.5px solid var(--navy);
-      text-decoration: none;
-      font-family: Arial, sans-serif;
-      font-weight: bold;
-      font-size: 0.95rem;
-      padding: 13px 20px;
-      border-radius: 5px;
-      display: inline-block;
-    }
-
-    section { padding: 38px 0; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 1.55rem; color: var(--navy); margin-bottom: 10px; }
-    .section-lead { color: var(--text-muted); font-size: 1rem; margin-bottom: 22px; }
-
-    .card {
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--navy);
-      border-radius: 6px;
-      padding: 20px;
-      margin-bottom: 16px;
-      background-color: var(--bg-card);
-    }
-
-    .step-badge {
-      display: inline-block;
-      font-family: Arial, sans-serif;
-      font-size: 0.74rem;
-      font-weight: bold;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--terracotta);
-      margin-bottom: 6px;
-    }
-
-    .card h3 { margin-bottom: 8px; font-size: 1.18rem; color: var(--navy); }
+    .btn-primary, .btn-secondary { text-decoration: none; font-family: Arial, sans-serif; font-weight: bold; font-size: 0.9rem; padding: 12px 18px; border-radius: 5px; display: inline-block; text-align: center; }
+    .btn-primary { background: var(--navy); color: #FFF; border: 1.5px solid var(--navy); }
+    .btn-secondary { background: var(--bg-card); color: var(--navy); border: 1.5px solid var(--navy); }
+    section { padding: 34px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.45rem; color: var(--navy); margin-bottom: 10px; }
+    .section-lead { color: var(--text-muted); font-size: 0.96rem; margin-bottom: 18px; }
+    .card { border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 6px; padding: 16px; margin-bottom: 14px; background: var(--bg-card); }
+    .step-badge { display: inline-block; font-family: Arial, sans-serif; font-size: 0.72rem; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 5px; }
+    .card h3 { margin-bottom: 6px; font-size: 1.1rem; color: var(--navy); }
     .card h3 a { color: var(--navy); text-decoration: none; }
-    .card h3 a:hover { text-decoration: underline; }
-    .card p { font-size: 0.95rem; color: var(--text-muted); }
-
-    .sample-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 14px 0;
-      font-family: Arial, sans-serif;
-      font-size: 0.88rem;
-      background: var(--bg-card);
-    }
-
-    .sample-table th { background: var(--navy); color: #ffffff; text-align: left; padding: 10px; }
-    .sample-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; }
-
-    .manual-showcase {
-      background: var(--bg-card);
-      border: 1.5px solid var(--navy);
-      border-top: 5px solid var(--terracotta);
-      border-radius: 8px;
-      padding: 24px 20px;
-      margin-top: 16px;
-    }
-
-    .bonus-strip {
-      background: var(--bg-sand);
-      border-left: 4px solid var(--terracotta);
-      padding: 14px 16px;
-      margin: 18px 0;
-      font-size: 0.94rem;
-    }
-
-    .checkout-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-      margin-top: 20px;
-    }
-
-    .checkout-card {
-      border: 1px solid var(--border);
-      background: var(--bg-paper);
-      padding: 16px;
-      border-radius: 6px;
-      text-align: center;
-    }
-
-    .checkout-card .price { font-size: 1.45rem; font-weight: bold; color: var(--navy); margin: 4px 0 10px; }
-
-    #aviso-kiwify {
-      display: none;
-      margin-top: 14px;
-      padding: 14px;
-      background: var(--bg-sand);
-      border-left: 4px solid var(--terracotta);
-      font-family: Arial, sans-serif;
-      font-size: 0.9rem;
-    }
-
-    footer { padding: 32px 0 48px; font-size: 0.9rem; color: var(--text-muted); text-align: center; }
+    .card p { font-size: 0.92rem; color: var(--text-muted); }
+    .sample-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-family: Arial, sans-serif; font-size: 0.84rem; }
+    .sample-table th { background: var(--navy); color: #FFF; text-align: left; padding: 8px; }
+    .sample-table td { border: 1px solid var(--border); padding: 8px; vertical-align: top; }
+    .manual-showcase { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 5px solid var(--terracotta); border-radius: 8px; padding: 18px; }
+    .banner-img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--border); margin-bottom: 16px; display: block; }
+    .bonus-strip { background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 14px; margin: 14px 0; font-size: 0.9rem; }
+    .checkout-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 16px; }
+    .checkout-card { border: 1px solid var(--border); background: var(--bg-paper); padding: 14px; border-radius: 6px; text-align: center; }
+    .checkout-card .price { font-size: 1.35rem; font-weight: bold; color: var(--navy); margin: 4px 0 8px; }
+    #aviso-kiwify { display: none; margin-top: 14px; padding: 14px; background: var(--bg-sand); border-left: 4px solid var(--terracotta); font-family: Arial, sans-serif; font-size: 0.88rem; }
+    footer { padding: 26px 0 40px; font-size: 0.86rem; color: var(--text-muted); text-align: center; }
     footer a { color: var(--navy); font-weight: bold; text-decoration: none; }
   </style>
 </head>
 <body>
   <header>
     <div class="container header-inner">
-      <a href="https://github.io" class="brand">
-        <img src="https://github.io" alt="Emblema Ordo Humano">
-        <span>Ordo Humano</span>
-      </a>
-      <nav class="lang" aria-label="Idiomas">
-        <a href="https://github.io" class="active">PT</a>
-        <a href="https://github.io">EN</a>
-        <a href="https://github.io">ES</a>
+      <a href="./" class="brand"><img src="favicon.png" alt="Logo OH"><span>Ordo Humano</span></a>
+      <nav class="lang">
+        <a href="./" class="active">PT</a>
+        <a href="en.html">EN</a>
+        <a href="es.html">ES</a>
       </nav>
     </div>
   </header>
-
   <main class="container">
-    <!-- ABERTURA ACOLHEDORA -->
     <div class="hero">
-      <div class="eyebrow">Obra Aberta &amp; Formação Prática • Edição A4 Imprimível</div>
-      <h1>O Ser Humano no Comando: Clareza, Ordem Interior e Governo do Lar</h1>
-      <p class="subtitle">Use a inteligência artificial como instrumento de apoio, nunca para pensar no seu lugar. Estude os fundamentos gratuitamente abaixo ou imprima o Manual Prático de 30 Dias para aplicar em 15 minutos por dia.</p>
-      <div class="pedagogy-note">
-        <strong>Princípio Central:</strong> “Ninguém transmite uma ordem que ainda não estabeleceu em si mesmo.” Comece lendo a obra aberta abaixo antes de dar qualquer passo.
-      </div>
+      <img src="favicon.png" alt="Símbolo OH" class="hero-emblem">
+      <div class="eyebrow">Obra Aberta de Formação Humana</div>
+      <h1>A Ordem Começa Dentro: Clareza Mental e Governo do Lar</h1>
+      <p class="subtitle">Um espaço de estudo livre e silencioso para recuperar o governo da atenção, compreender os temperamentos e conduzir a casa com firmeza calma.</p>
+      <div class="pedagogy-note"><strong>Nota de Acolhimento:</strong> “Ninguém transmite uma ordem que ainda não estabeleceu em si mesmo.” Explore livremente os três estudos abertos abaixo antes de conhecer o caderno impresso.</div>
       <div class="hero-actions">
-        <a href="#obra-aberta" class="btn-secondary">Ler Obra Aberta Gratuita</a>
-        <a href="#manual-imprimivel" class="btn-primary">Conhecer o Manual A4 (32 Págs.)</a>
+        <a href="#obra-aberta" class="btn-secondary">Ler Obra Aberta</a>
+        <a href="#manual-imprimivel" class="btn-primary">Conhecer Manual A4</a>
       </div>
     </div>
-
-    <!-- OBRA ABERTA GRATUITA (CONECTADA AOS SEUS MÓDULOS) -->
     <section id="obra-aberta">
-      <h2>1. Obra Aberta: Estudo Gratuito em Três Etapas</h2>
-      <p class="section-lead">Explore livremente os três módulos fundamentais da obra para recuperar o governo da atenção, o discernimento no trabalho e a paz na família:</p>
-
+      <h2>1. Obra Aberta: Estudo Gratuito em Três Pilares</h2>
+      <p class="section-lead">Leia os fundamentos essenciais para fortalecer o discernimento diante das telas e da Inteligência Artificial:</p>
       <div class="card">
-        <span class="step-badge">Etapa 1 • Fundamentos</span>
-        <h3><a href="https://github.io">Módulo 1 — Ordem Antes da Técnica: História, Limites e Preservação do Juízo →</a></h3>
-        <p>Como preservar a leitura profunda em fonte original, a escrita própria e a autonomia mental diante do ruído digital.</p>
+        <span class="step-badge">Pilar 1 • Fundamentos</span>
+        <h3><a href="modulo1.html">Módulo 1 — Ordem Antes da Técnica →</a></h3>
+        <p>Preservação da clareza mental, leitura profunda em fonte original e governo da própria atenção.</p>
       </div>
-
       <div class="card">
-        <span class="step-badge">Etapa 2 • Trabalho e Discernimento</span>
-        <h3><a href="https://github.io">Módulo 2 — Previsibilidade do Trabalho e das Profissões (2026 a 2040) →</a></h3>
-        <p>As quatro capacidades humanas insubstituíveis e como comandar ferramentas técnicas sem terceirizar a própria inteligência.</p>
+        <span class="step-badge">Pilar 2 • Ofício e Discernimento</span>
+        <h3><a href="modulo2.html">Módulo 2 — Capacidades Humanas Insubstituíveis →</a></h3>
+        <p>Como comandar ferramentas técnicas sem terceirizar o pensamento próprio nem o caráter.</p>
       </div>
-
       <div class="card">
-        <span class="step-badge">Etapa 3 • Caráter e Família</span>
-        <h3><a href="https://github.io">Módulo 3 — Ordem Interior, Temperamentos e Formação Geracional →</a></h3>
-        <p>Hierarquia entre Instinto, Emoção e Razão, matriz prática dos quatro temperamentos e autoridade calma sem gritos.</p>
+        <span class="step-badge">Pilar 3 • Caráter e Família</span>
+        <h3><a href="modulo3.html">Módulo 3 — Ordem Interior e Temperamentos →</a></h3>
+        <p>Condução sábia dos quatro temperamentos e autoridade calma no dia a dia.</p>
       </div>
-
-      <!-- FERRAMENTA PRÁTICA EXTRAÍDA DO MANUAL (DEGUSTAÇÃO REAL) -->
-      <div class="card" style="border-left-color: var(--terracotta); margin-top: 24px;">
-        <span class="step-badge">Ferramenta Prática Extraída do Manual • Aplique Hoje</span>
-        <h3>Diagnóstico Rápido: Quem Está no Comando da Sua Casa Hoje?</h3>
-        <p>Antes de tentar organizar horários ou regras, observe qual camada interna está conduzindo suas reações diárias:</p>
+      <div class="card" style="border-left-color: var(--terracotta); margin-top: 22px;">
+        <span class="step-badge">Ferramenta Prática • Aplique Hoje</span>
+        <h3>Diagnóstico: Quem Governa Sua Casa Hoje?</h3>
         <table class="sample-table">
-          <tr><th>Camada no Comando</th><th>Como Aparece na Rotina</th><th>Efeito Imediato no Lar</th></tr>
-          <tr><td><strong>Instinto</strong> (Cansaço/Pressa)</td><td>Grita de longe para não levantar; entrega telas para obter silêncio rápido.</td><td>A casa perde o ritmo e aprende que conforto vale mais que regras.</td></tr>
-          <tr><td><strong>Emoção</strong> (Raiva/Ansiedade)</td><td>Faz sermões longos; ameaça castigos que não cumpre; discute de igual para igual.</td><td>Ambiente tenso e desgaste da autoridade pela falta de domínio próprio.</td></tr>
-          <tr><td><strong>Razão</strong> (Clareza Calma)</td><td>Aproxima-se, olha nos olhos, fala baixo em frases curtas e cumpre o combinado.</td><td>Segurança, respeito e retorno da ordem sem gritos.</td></tr>
+          <tr><th>Camada</th><th>Sinal no Dia a Dia</th><th>Efeito no Lar</th></tr>
+          <tr><td><strong>Instinto</strong></td><td>Grita de longe; entrega telas por silêncio.</td><td>Perda de ritmo e limites.</td></tr>
+          <tr><td><strong>Emoção</strong></td><td>Sermões longos e ameaças vazias.</td><td>Ambiente tenso e desgaste.</td></tr>
+          <tr><td><strong>Razão</strong></td><td>Olha nos olhos e fala baixo com firmeza.</td><td>Segurança e paz real.</td></tr>
         </table>
       </div>
     </section>
-    <!-- PONTE NATURAL PARA O PAPEL: O MANUAL IMPRIMÍVEL A4 -->
     <section id="manual-imprimivel" style="border-bottom: none;">
-      <h2>2. Da Tela para o Papel: O Manual Prático de 30 Dias</h2>
-      <p class="section-lead">Ninguém ordena a própria atenção olhando para uma tela. Para transformar esses princípios em hábito real sem distrações, reunimos todo o método em um caderno diagramado em <strong>formato A4 para imprimir e preencher à mão</strong> em apenas 15 minutos por dia.</p>
-
+      <h2>2. Da Tela para o Papel: Manual de 30 Dias</h2>
+      <p class="section-lead">Leve todo o método para o papel em formato A4 para preencher à mão em 15 minutos diários.</p>
       <div class="manual-showcase">
-        <span class="step-badge">Edição Completa • Uso Familiar ou Individual</span>
-        <h3 style="font-size: 1.4rem; color: var(--navy); margin-bottom: 10px;">Manual Prático de Ordem Pessoal e Familiar (32 Páginas A4)</h3>
-        <p style="margin-bottom: 14px;">Inclui roteiro cronológico de 30 dias, ficha de leitura ativa, matriz diagnóstica dos <strong>Quatro Temperamentos</strong>, trilha de formação dos 0 aos 21+ anos, Acordo Familiar de Telas e IA, roteiros de autoridade calma sem gritos, quadros semanais de acompanhamento e cartões recortáveis de bolso.</p>
-
-        <div class="bonus-strip">
-          <strong>+ Bônus Exclusivo Liberado no 8º Dia — Kit de Continuidade (8 Páginas A4):</strong><br>
-          Após atravessar os primeiros 7 dias de prática, você recebe <em>O Espelho dos Fatos</em>, <em>A Arte de Fazer Perguntas</em>, o <em>Mapa Anual de 12 Ciclos</em>, a <em>Ficha de Leitura para Crianças</em>, o <em>Banco de 20 Perguntas para a Mesa</em> e o <em>Guia de 60 Segundos para Crises</em>.
-        </div>
-
+        <img src="banner-pt.png" alt="Manual Prático A4" class="banner-img">
+        <h3>Manual Prático de Ordem Pessoal e Familiar</h3>
+        <p>32 páginas imprimíveis com fichas de leitura, quatro temperamentos, acordo de telas e cartões recortáveis.</p>
+        <div class="bonus-strip"><strong>Bônus no 8º Dia:</strong> Kit de Continuidade (8 págs.) com Mapa Anual, 20 Perguntas à Mesa e Guia de Crise.</div>
         <div class="checkout-grid">
           <div class="checkout-card">
-            <span class="step-badge">Brasil • Português</span>
+            <span class="step-badge">Brasil • PT</span>
             <div class="price">R$ 47,00</div>
-            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">Manual (32 págs.) + Bônus 8º Dia</p>
-            <a href="#" id="btn-brasil" class="btn-primary" style="width: 100%;" onclick="abrirBrasil(event)">Adquirir no Brasil</a>
+            <a href="#aviso-brasil" id="btn-brasil" class="btn-primary" style="width:100%;" onclick="abrirBrasil(event)">Adquirir no Brasil</a>
           </div>
-
           <div class="checkout-card">
-            <span class="step-badge">International • English</span>
+            <span class="step-badge">English • Gumroad</span>
             <div class="price">US$ 17</div>
-            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">Manual (32 pgs.) + Continuity Kit</p>
-            <a href="https://gumroad.com" id="btn-en" class="btn-secondary" style="width: 100%;">Get English Edition</a>
+            <a href="en.html" id="btn-en" class="btn-secondary" style="width:100%;">English Edition</a>
           </div>
-
           <div class="checkout-card">
-            <span class="step-badge">Internacional • Español</span>
+            <span class="step-badge">Español • Gumroad</span>
             <div class="price">US$ 15</div>
-            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">Manual (32 págs.) + Kit Continuidad</p>
-            <a href="https://gumroad.com" id="btn-es" class="btn-secondary" style="width: 100%;">Obtener en Español</a>
+            <a href="es.html" id="btn-es" class="btn-secondary" style="width:100%;">Edición Español</a>
           </div>
         </div>
-
-        <div id="aviso-kiwify">
-          <strong>Lançamento Brasil (Kiwify):</strong> Liberação oficial amanhã, <strong>terça-feira (08/12) após as 18h</strong>. Para reserva antecipada ou dúvidas, escreva para <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a>.
-        </div>
+        <div id="aviso-kiwify"><strong>Liberação Brasil (Kiwify):</strong> Disponível quarta-feira após as 18h. Suporte: ordohuman@gmail.com.</div>
       </div>
     </section>
   </main>
-
   <footer>
     <div class="container">
-      <p><strong>Ordo Humano</strong> — Obra Aberta e Ferramentas Práticas de Formação Humana</p>
-      <p style="margin-top: 6px;">Domínio Oficial: <a href="https://github.io">https://github.io</a> • Suporte: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
+      <p><strong>Ordo Humano</strong> — Formação Humana e Ordem Interior</p>
+      <p style="margin-top:6px;">Site Oficial: <a id="link-rodape" href="./"></a> • Contato: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
     </div>
   </footer>
-
   <script>
     document.getElementById("btn-brasil").href = LINK_KIWIFY_BRASIL;
-    document.getElementById("btn-en").href     = LINK_GUMROAD_EN;
-    document.getElementById("btn-es").href     = LINK_GUMROAD_ES;
-
+    document.getElementById("btn-en").href = LINK_GUMROAD_EN;
+    document.getElementById("btn-es").href = LINK_GUMROAD_ES;
+    const rodape = document.getElementById("link-rodape");
+    rodape.href = DOMINIO_OFICIAL;
+    rodape.textContent = DOMINIO_OFICIAL;
     function abrirBrasil(e) {
       if (LINK_KIWIFY_BRASIL === "#aviso-brasil") {
         e.preventDefault();
