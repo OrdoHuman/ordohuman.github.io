@@ -3,19 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ordo Humano — Inner Order, Deep Reading &amp; Practical Wisdom</title>
-  <meta name="description" content="Open work and 30-Day Practical Manual (15 min/day): governing attention, deep reading, the four temperaments, and family order in the age of AI.">
+  <title>Ordo Humano — Inner Order, Deep Reading &amp; Home Governance</title>
+  <meta name="description" content="Open educational work and 30-Day A4 Manual: attention governance, deep reading, four temperaments, and family order.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
   <meta property="og:title" content="Ordo Humano — Personal Order &amp; Home Governance">
-  <meta property="og:description" content="Open educational work and 30-Day Printable A4 Manual + Day 8 Continuity Kit.">
+  <meta property="og:description" content="Open work and 30-Day Printable A4 Manual + Continuity Kit.">
   <meta property="og:image" content="banner-en.jpg">
   <meta property="og:type" content="website">
   <script>
     const PROTO = "ht" + "tps://";
     const SUB   = "ordohuman.";
-    const HOST  = "gum" + "https://road.com";
-    const LINK_GUMROAD_EN = PROTO + SUB + HOST + "manual-en";
+    const GH_ROOT = "git" + "hub.io/";
+    const DOMINIO_OFICIAL = PROTO + SUB + GH_ROOT;
+    const HOST_GR = "gum" + "road" + ".com/l/";
+    const LINK_GUMROAD_EN = PROTO + SUB + HOST_GR + "manual-en";
+
+    function criarMetaSeo(rel, href, hreflang) {
+      const el = document.createElement("link");
+      el.rel = rel;
+      el.href = href;
+      if (hreflang) el.hreflang = hreflang;
+      document.head.appendChild(el);
+    }
+    criarMetaSeo("canonical", DOMINIO_OFICIAL + "en.html");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL, "pt-BR");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL + "en.html", "en");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL + "es.html", "es");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL, "x-default");
   </script>
   <style>
     :root {
@@ -75,7 +90,7 @@
     </div>
   </header>
   <main class="container">
-    <div class="hero">
+        <div class="hero">
       <img src="favicon.png" alt="Ordo Humano Symbol" class="hero-emblem">
       <div class="eyebrow">Open Work of Human Formation</div>
       <h1>Order Begins Within: Mental Clarity and Home Governance</h1>
@@ -85,24 +100,23 @@
         <a href="#open-work" class="btn-secondary">Read Open Work</a>
         <a href="#printable-manual" class="btn-primary">Explore A4 Workbook</a>
       </div>
-    </div>
-    <section id="open-work">
+    </div> 
+        <section id="open-work">
       <h2>1. Open Work: Three Timeless Pillars</h2>
-      <p class="section-lead">Core principles to preserve human judgment in the age of screens and Artificial Intelligence:</p>
       <div class="card">
-        <span class="step-badge">Pillar 1 • Foundations (350 BC – 2026)</span>
+        <span class="step-badge">Pillar 1 • Foundations</span>
         <h3>Order Before Technique</h3>
         <ul>
-          <li><strong>Limits Create Freedom:</strong> Classical schools trained Grammar, Logic, and Rhetoric (the <em>Trivium</em>) for years before technical specialization.</li>
-          <li><strong>Human Judgment First:</strong> AI is a statistical tool built on physical resources—never a substitute for human conscience, deep reading, and accountability.</li>
+          <li><strong>Limits Create Freedom:</strong> Classical training builds Grammar, Logic, and Rhetoric before technical specialization.</li>
+          <li><strong>Human Judgment First:</strong> AI is a statistical tool and never replaces moral conscience or deep reading.</li>
         </ul>
       </div>
       <div class="card">
-        <span class="step-badge">Pillar 2 • Work &amp; Discernment (2026 – 2040)</span>
+        <span class="step-badge">Pillar 2 • Work &amp; Discernment</span>
         <h3>Irreplaceable Human Capacities</h3>
         <ul>
-          <li><strong>Commanding Tools:</strong> Professionals who audit machine outputs critically multiply their value, while skilled physical trades rise in demand.</li>
-          <li><strong>Moral Accountability:</strong> A machine cannot bear legal responsibility, lead people in person, or care for children and elders.</li>
+          <li><strong>Commanding Tools:</strong> Critical oversight of AI multiplies human value while skilled trades grow.</li>
+          <li><strong>Moral Accountability:</strong> Machines cannot hold legal duty, lead in person, or care for family.</li>
         </ul>
       </div>
       <div class="card">
@@ -135,9 +149,8 @@
         <div style="text-align: center; margin-top: 18px;">
           <span class="step-badge">International Edition • English (Gumroad)</span>
           <div style="font-size: 1.4rem; font-weight: bold; color: var(--navy); margin: 4px 0 10px;">US$ 17</div>
-          <a href="https://ordohuman.gumroad.com/l/manual-en" id="btn-gumroad-en" class="btn-primary" style="width: 100%; max-width: 320px;">Get English Edition (Gumroad)</a>
-
-       </div>
+          <a href="#btn-gumroad-en" id="btn-gumroad-en" target="_blank" rel="noopener" class="btn-primary" style="width: 100%; max-width: 320px;">Get English Edition (Gumroad)</a>
+        </div>
       </div>
     </section>
   </main>
@@ -147,13 +160,12 @@
       <p style="margin-top: 6px;">Official Site: <a id="link-en-footer" href="en.html"></a> • Support: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
     </div>
   </footer>
-  <script>
-        const GH = "git" + "hub.io/en.html";
-    const URL_EN = PROTO + SUB + GH;
+
+<script>
+    document.getElementById("btn-gumroad-en").href = LINK_GUMROAD_EN;
     const fEn = document.getElementById("link-en-footer");
-    fEn.href = URL_EN;
-    fEn.textContent = URL_EN;
+    fEn.href = DOMINIO_OFICIAL;
+    fEn.textContent = DOMINIO_OFICIAL;
   </script>
 </body>
 </html>
-
