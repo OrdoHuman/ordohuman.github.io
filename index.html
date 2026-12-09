@@ -5,24 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="RJqRtMGe3G5G-T-_LNxSIIlrgzjFgp_yMcDT_ziANkk">
   <meta name="p:domain_verify" content="f654be2cda83f6f13ab9b21f83bcf1e9"/>
-  <title>Ordo Humano — Clareza Mental, Leitura Profunda e Governo do Lar</title>
+  <title>Ordo Humano — Ordem Interior, Leitura Profunda e Governo do Lar</title>
   <meta name="description" content="Obra aberta e Manual Prático de 30 Dias: governo da atenção, leitura profunda, quatro temperamentos e formação familiar.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
   <meta property="og:title" content="Ordo Humano — Ordem Pessoal e Governo do Lar">
   <meta property="og:description" content="Obra aberta e Manual Prático de 30 Dias em papel A4 + Kit de Continuidade.">
-    <meta property="og:type" content="website">
-  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="favicon.png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
   <script>
-const PROTO_PT = "ht" + "tps://";
-const SUB_PT   = "ordohuman.";
-const GH_PT    = "git" + "hub.io/";
-const DOMINIO_OFICIAL = PROTO_PT + SUB_PT + GH_PT;
-const LINK_KIWIFY_BRASIL = "#aviso-brasil";
-const LINK_GUMROAD_EN    = "en.html";
-const LINK_GUMROAD_ES    = "es.html";
+    const PROTO_PT = "ht" + "tps://";
+    const SUB_PT   = "ordohuman.";
+    const GH_PT    = "git" + "hub.io/";
+    const DOMINIO_OFICIAL = PROTO_PT + SUB_PT + GH_PT;
+    const LINK_KIWIFY_BRASIL = "#aviso-brasil";
 
     function criarMetaSeo(rel, href, hreflang) {
       const el = document.createElement("link");
@@ -69,18 +67,20 @@ const LINK_GUMROAD_ES    = "es.html";
     .section-lead { color: var(--text-muted); font-size: 0.96rem; margin-bottom: 18px; }
     .card { border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 6px; padding: 16px; margin-bottom: 14px; background: var(--bg-card); }
     .step-badge { display: inline-block; font-family: Arial, sans-serif; font-size: 0.72rem; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 5px; }
-    .card h3 { margin-bottom: 6px; font-size: 1.1rem; color: var(--navy); }
-    .card h3 a { color: var(--navy); text-decoration: none; }
+    .card h3 { margin-bottom: 8px; font-size: 1.1rem; color: var(--navy); }
     .card p { font-size: 0.92rem; color: var(--text-muted); }
+    .card ul { margin: 6px 0 8px 18px; font-size: 0.92rem; color: var(--text-muted); }
+    .card li { margin-bottom: 6px; }
+    .card-link { display: inline-block; margin-top: 6px; font-family: Arial, sans-serif; font-size: 0.84rem; font-weight: bold; color: var(--terracotta); text-decoration: none; }
     .sample-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-family: Arial, sans-serif; font-size: 0.84rem; }
     .sample-table th { background: var(--navy); color: #FFF; text-align: left; padding: 8px; }
     .sample-table td { border: 1px solid var(--border); padding: 8px; vertical-align: top; }
     .manual-showcase { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 5px solid var(--terracotta); border-radius: 8px; padding: 18px; }
     .banner-img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--border); margin-bottom: 16px; display: block; }
     .bonus-strip { background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 14px; margin: 14px 0; font-size: 0.9rem; }
-    .checkout-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 16px; }
-    .checkout-card { border: 1px solid var(--border); background: var(--bg-paper); padding: 14px; border-radius: 6px; text-align: center; }
-    .checkout-card .price { font-size: 1.35rem; font-weight: bold; color: var(--navy); margin: 4px 0 8px; }
+    .checkout-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 16px; }
+    .checkout-card { border: 1px solid var(--border); background: var(--bg-paper); padding: 16px; border-radius: 6px; text-align: center; }
+    .checkout-card .price { font-size: 1.4rem; font-weight: bold; color: var(--navy); margin: 4px 0 10px; }
     #aviso-kiwify { display: none; margin-top: 14px; padding: 14px; background: var(--bg-sand); border-left: 4px solid var(--terracotta); font-family: Arial, sans-serif; font-size: 0.88rem; }
     footer { padding: 26px 0 40px; font-size: 0.86rem; color: var(--text-muted); text-align: center; }
     footer a { color: var(--navy); font-weight: bold; text-decoration: none; }
@@ -102,41 +102,61 @@ const LINK_GUMROAD_ES    = "es.html";
       <img src="favicon.png" alt="Símbolo OH" class="hero-emblem">
       <div class="eyebrow">Obra Aberta de Formação Humana</div>
       <h1>A Ordem Começa Dentro: Clareza Mental e Governo do Lar</h1>
-      <p class="subtitle">Um espaço de estudo livre e silencioso para recuperar o governo da atenção, compreender os temperamentos e conduzir a casa com firmeza calma.</p>
+            <p class="subtitle">Um espaço de estudo livre e silencioso para recuperar o governo da atenção, compreender os temperamentos e conduzir a casa com firmeza calma.</p>
       <div class="pedagogy-note"><strong>Nota de Acolhimento:</strong> “Ninguém transmite uma ordem que ainda não estabeleceu em si mesmo.” Explore livremente os três estudos abertos abaixo antes de conhecer o caderno impresso.</div>
       <div class="hero-actions">
         <a href="#obra-aberta" class="btn-secondary">Ler Obra Aberta</a>
         <a href="#manual-imprimivel" class="btn-primary">Conhecer Manual A4</a>
       </div>
+
     </div>
+
     <section id="obra-aberta">
       <h2>1. Obra Aberta: Estudo Gratuito em Três Pilares</h2>
-      <p class="section-lead">Leia os fundamentos essenciais para fortalecer o discernimento diante das telas e da Inteligência Artificial:</p>
+      <p class="section-lead">Fundamentos atemporais para fortalecer o discernimento diante das telas e da Inteligência Artificial:</p>
+
       <div class="card">
         <span class="step-badge">Pilar 1 • Fundamentos</span>
-        <h3><a href="modulo1.html">Módulo 1 — Ordem Antes da Técnica →</a></h3>
-        <p>Preservação da clareza mental, leitura profunda em fonte original e governo da própria atenção.</p>
+        <h3>Ordem Antes da Técnica</h3>
+        <ul>
+          <li><strong>Limites Criam Liberdade:</strong> A formação clássica treinava Gramática, Lógica e Retórica (o <em>Trivium</em>) antes de qualquer especialização técnica.</li>
+          <li><strong>Juízo Humano Primeiro:</strong> A IA é uma ferramenta estatística e jamais substitui a consciência moral, a leitura profunda e a responsabilidade pessoal.</li>
+        </ul>
+        <a href="modulo1.html" class="card-link">Estudar Módulo 1 Completo →</a>
       </div>
+
       <div class="card">
-        <span class="step-badge">Pilar 2 • Ofício e Discernimento</span>
-        <h3><a href="modulo2.html">Módulo 2 — Capacidades Humanas Insubstituíveis →</a></h3>
-        <p>Como comandar ferramentas técnicas sem terceirizar o pensamento próprio nem o caráter.</p>
+        <span class="step-badge">Pilar 2 • Trabalho e Discernimento</span>
+        <h3>Capacidades Humanas Insustituíveis</h3>
+        <ul>
+          <li><strong>Comandar Ferramentas:</strong> Quem audita criticamente as respostas da máquina multiplica seu valor, enquanto os ofícios físicos ganham destaque.</li>
+          <li><strong>Responsabilidade Moral:</strong> Nenhuma máquina responde perante a lei, lidera pessoas presencialmente nem cuida de crianças e idosos.</li>
+        </ul>
+        <a href="modulo2.html" class="card-link">Estudar Módulo 2 Completo →</a>
       </div>
+
       <div class="card">
         <span class="step-badge">Pilar 3 • Caráter e Família</span>
-        <h3><a href="modulo3.html">Módulo 3 — Ordem Interior e Temperamentos →</a></h3>
-        <p>Condução sábia dos quatro temperamentos e autoridade calma no dia a dia.</p>
+        <h3>Ordem Interior e os Quatro Temperamentos</h3>
+        <ul>
+          <li><strong>Hierarquia Interior:</strong> A Razão governa as Emoções, e as Emoções ordenadas conduzem os Instintos.</li>
+          <li><strong>Legado Geracional:</strong> Compreender os perfis Colérico, Sanguíneo, Melancólico e Flemático traz justiça e autoridade calma ao lar.</li>
+        </ul>
+        <a href="modulo3.html" class="card-link">Estudar Módulo 3 Completo →</a>
       </div>
-      <div class="card" style="border-left-color: var(--terracotta); margin-top: 22px;">
+
+                  <div class="card" style="border-left-color: var(--terracotta); margin-top: 22px;">
         <span class="step-badge">Ferramenta Prática • Aplique Hoje</span>
-        <h3>Diagnóstico: Quem Governa Sua Casa Hoje?</h3>
+        <h3>Diagnóstico Rápido: Quem Governa Sua Casa Hoje?</h3>
         <table class="sample-table">
           <tr><th>Camada</th><th>Sinal no Dia a Dia</th><th>Efeito no Lar</th></tr>
-          <tr><td><strong>Instinto</strong></td><td>Grita de longe; entrega telas por silêncio.</td><td>Perda de ritmo e limites.</td></tr>
+          <tr><td><strong>Instinto</strong></td><td>Grita de longe; entrega telas por silêncio.</td><td>Perda de ritmo e limites claros.</td></tr>
           <tr><td><strong>Emoção</strong></td><td>Sermões longos e ameaças vazias.</td><td>Ambiente tenso e desgaste.</td></tr>
-          <tr><td><strong>Razão</strong></td><td>Olha nos olhos e fala baixo com firmeza.</td><td>Segurança e paz real.</td></tr>
+          <tr><td><strong>Razão</strong></td><td>Olha nos olhos e fala baixo com firmeza.</td><td>Segurança, respeito e paz real.</td></tr>
         </table>
       </div>
+
+
     </section>
     <section id="manual-imprimivel" style="border-bottom: none;">
       <h2>2. Da Tela para o Papel: Manual de 30 Dias</h2>
@@ -152,16 +172,6 @@ const LINK_GUMROAD_ES    = "es.html";
             <div class="price">R$ 47,00</div>
             <a href="#aviso-brasil" id="btn-brasil" class="btn-primary" style="width:100%;" onclick="abrirBrasil(event)">Adquirir no Brasil</a>
           </div>
-          <div class="checkout-card">
-            <span class="step-badge">English • Gumroad</span>
-            <div class="price">US$ 17</div>
-            <a href="en.html" id="btn-en" class="btn-secondary" style="width:100%;">English Edition</a>
-          </div>
-          <div class="checkout-card">
-            <span class="step-badge">Español • Gumroad</span>
-            <div class="price">US$ 15</div>
-            <a href="es.html" id="btn-es" class="btn-secondary" style="width:100%;">Edición Español</a>
-          </div>
         </div>
         <div id="aviso-kiwify"><strong>Liberação Brasil (Kiwify):</strong> Disponível quarta-feira após as 18h. Suporte: ordohuman@gmail.com.</div>
       </div>
@@ -175,8 +185,6 @@ const LINK_GUMROAD_ES    = "es.html";
   </footer>
   <script>
     document.getElementById("btn-brasil").href = LINK_KIWIFY_BRASIL;
-    document.getElementById("btn-en").href = LINK_GUMROAD_EN;
-    document.getElementById("btn-es").href = LINK_GUMROAD_ES;
     const rodape = document.getElementById("link-rodape");
     rodape.href = DOMINIO_OFICIAL;
     rodape.textContent = DOMINIO_OFICIAL;
