@@ -11,12 +11,28 @@
   <meta property="og:description" content="Obra educativa abierta y Manual Práctico de 30 Días en papel A4 + Kit de Continuidad.">
   <meta property="og:image" content="banner-es.jpg">
   <meta property="og:type" content="website">
-  <script>
+    <script>
     const PROTO = "ht" + "tps://";
     const SUB   = "ordohuman.";
-    const HOST  = "gum" + "https://road.com";
-    const LINK_GUMROAD_ES = PROTO + SUB + HOST + "manual-es";
+    const GH_ROOT = "git" + "hub.io/";
+    const DOMINIO_OFICIAL = PROTO + SUB + GH_ROOT;
+    const HOST_GR = "gum" + "road" + ".com/l/";
+    const LINK_GUMROAD_ES = PROTO + SUB + HOST_GR + "manual-es";
+
+    function criarMetaSeo(rel, href, hreflang) {
+      const el = document.createElement("link");
+      el.rel = rel;
+      el.href = href;
+      if (hreflang) el.hreflang = hreflang;
+      document.head.appendChild(el);
+    }
+    criarMetaSeo("canonical", DOMINIO_OFICIAL + "es.html");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL, "pt-BR");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL + "en.html", "en");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL + "es.html", "es");
+    criarMetaSeo("alternate", DOMINIO_OFICIAL, "x-default");
   </script>
+
   <style>
     :root {
       --bg-paper: #FAF8F5; --bg-card: #FFFFFF; --bg-sand: #F2ECE1;
@@ -90,7 +106,8 @@
       <h2>1. Obra Abierta: Tres Pilares Atemporales</h2>
       <p class="section-lead">Principios esenciales para preservar el juicio humano en la era de las pantallas y la Inteligencia Artificial:</p>
       <div class="card">
-        <span class="step-badge">Pilar 1 • Fundamentos (350 a.C. – 2026)</span>
+              <span class="step-badge">Pilar 1 • Fundamentos</span>
+
         <h3>Orden Antes de la Técnica</h3>
         <ul>
           <li><strong>Los Límites Crean Libertad:</strong> Las escuelas clásicas formaban en Gramática, Lógica y Retórica (el <em>Trivium</em>) durante años antes de la especialización técnica.</li>
@@ -98,7 +115,8 @@
         </ul>
       </div>
       <div class="card">
-        <span class="step-badge">Pilar 2 • Trabajo y Discernimiento (2026 – 2040)</span>
+                <span class="step-badge">Pilar 2 • Trabajo y Discernimiento</span>
+
         <h3>Capacidades Humanas Insustituibles</h3>
         <ul>
           <li><strong>Gobernar la Herramienta:</strong> Quienes auditan críticamente las respuestas de la IA multiplican su valor, mientras los oficios físicos especializados cobran mayor importancia.</li>
@@ -135,7 +153,7 @@
         <div style="text-align: center; margin-top: 18px;">
           <span class="step-badge">Edición Internacional • Español (Gumroad)</span>
           <div style="font-size: 1.4rem; font-weight: bold; color: var(--navy); margin: 4px 0 10px;">US$ 15</div>
-          <a href="https://ordohuman.gumroad.com/l/manual-es" id="btn-gumroad-es" class="btn-primary" style="width: 100%; max-width: 320px;">Obtener Edición en Español (Gumroad)</a>
+                    <a href="#btn-gumroad-es" id="btn-gumroad-es" target="_blank" rel="noopener" class="btn-primary" style="width: 100%; max-width: 320px;">Obtener Edición en Español (Gumroad)</a>
 
         </div>
       </div>
@@ -147,12 +165,12 @@
       <p style="margin-top: 6px;">Sitio Oficial: <a id="link-es-footer" href="es.html"></a> • Soporte: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
     </div>
   </footer>
-  <script>
-        const GH_ES = "git" + "hub.io/es.html";
-    const URL_ES = PROTO + SUB + GH_ES;
+    <script>
+    document.getElementById("btn-gumroad-es").href = LINK_GUMROAD_ES;
     const fEs = document.getElementById("link-es-footer");
-    fEs.href = URL_ES;
-    fEs.textContent = URL_ES;
+    fEs.href = DOMINIO_OFICIAL;
+    fEs.textContent = DOMINIO_OFICIAL;
   </script>
+
 </body>
 </html>
