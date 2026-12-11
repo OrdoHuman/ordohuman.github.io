@@ -18,12 +18,15 @@
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
 
-  <script>
+    <script>
     const PROTO_PT = "ht" + "tps://";
     const SUB_PT   = "ordohuman.";
     const GH_PT    = "git" + "hub.io/";
     const DOMINIO_OFICIAL = PROTO_PT + SUB_PT + GH_PT;
-    const LINK_KIWIFY_BRASIL = "#aviso-brasil";
+    const LINK_EDUZZ_BRASIL = "https://chk.eduzz.com/VWGNJGD407";
+
+
+
 
     function criarMetaSeo(rel, href, hreflang) {
       const el = document.createElement("link");
@@ -173,12 +176,11 @@
           <div class="checkout-card">
             <span class="step-badge">Brasil • PT</span>
             <div class="price">R$ 47,00</div>
-                        <a href="#aviso-brasil" id="btn-brasil" class="btn-primary" style="width:100%;" onclick="abrirBrasil(event)">Solicitar Edição Brasil</a>
+                        <a href="https://chk.eduzz.com/VWGNJGD407" id="btn-brasil" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%;">Adquirir Edição Brasil</a>
+
           </div>
         </div>
-                <div id="aviso-kiwify">
-          <strong>Edição Brasil em Organização:</strong> O acesso automatizado pela plataforma nacional está em etapa final de liberação. Enquanto concluímos esse ajuste, você pode começar livremente pelos três pilares da <em>Obra Aberta</em> acima ou escrever para <a href="mailto:ordohuman@gmail.com" style="color:var(--navy); font-weight:bold;">ordohuman@gmail.com</a> para receber o aviso prioritário assim que estiver ativo.
-        </div>
+                
       </div>
     </section>
   </main>
@@ -189,17 +191,12 @@
       <p style="margin-top:6px;">Site Oficial: <a id="link-rodape" href="./"></a> • Contato: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
     </div>
   </footer>
-  <script>
-    document.getElementById("btn-brasil").href = LINK_KIWIFY_BRASIL;
+    <script>
+    document.getElementById("btn-brasil").href = LINK_EDUZZ_BRASIL;
     const rodape = document.getElementById("link-rodape");
     rodape.href = DOMINIO_OFICIAL;
     rodape.textContent = DOMINIO_OFICIAL;
-    function abrirBrasil(e) {
-      if (LINK_KIWIFY_BRASIL === "#aviso-brasil") {
-        e.preventDefault();
-        document.getElementById("aviso-kiwify").style.display = "block";
-      }
-    }
   </script>
+
 </body>
 </html>
