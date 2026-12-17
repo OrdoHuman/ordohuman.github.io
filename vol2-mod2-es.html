@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vol. 2 • Módulo 2 — La Guarda de la Mente en Formación | Ordo Humano</title>
+  <meta name="description" content="Protección de los sentidos, sueño profundo y juego real (0–14 años) y discernimiento, estudio en papel y oficio en la juventud (14–21 años).">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="500">
+  <meta property="og:image:height" content="500">
+  <style>
+    :root {
+      --bg-paper: #FAF8F5; --bg-card: #FFFFFF; --bg-sand: #F2ECE1;
+      --navy: #1B365D; --terracotta: #8B3A2B;
+      --text-main: #22262A; --text-muted: #525860; --border: #DCD5C7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Georgia, serif; line-height: 1.72; color: var(--text-main); background: var(--bg-paper); }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+    header { border-bottom: 1px solid var(--border); padding: 12px 0; background: var(--bg-paper); position: sticky; top: 0; z-index: 100; }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .brand { font-size: 1.02rem; font-weight: bold; color: var(--navy); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; letter-spacing: 0.05em; text-transform: uppercase; }
+    .brand img { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--navy); background: #FFF; object-fit: cover; flex-shrink: 0; }
+    nav.nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+    nav.nav-links a { text-decoration: none; color: var(--text-muted); font-family: Arial, sans-serif; font-size: 0.78rem; font-weight: bold; padding: 4px 7px; border: 1px solid var(--border); background: var(--bg-sand); border-radius: 4px; }
+    nav.nav-links a.active { background: var(--navy); color: #FFF; border-color: var(--navy); }
+    main { padding: 32px 0; }
+    .step-label { font-family: Arial, sans-serif; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.1em; color: var(--terracotta); display: block; margin-bottom: 8px; }
+    h1 { font-size: clamp(1.55rem, 5vw, 2.1rem); line-height: 1.25; margin-bottom: 14px; color: var(--navy); }
+    .lead { font-size: 1.04rem; color: var(--text-muted); margin-bottom: 22px; }
+    h2 { font-size: 1.35rem; margin-top: 34px; margin-bottom: 12px; color: var(--navy); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p { margin-bottom: 14px; }
+    ul { padding-left: 20px; margin-bottom: 16px; }
+    li { margin-bottom: 10px; }
+    .box { background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 15px 16px; margin: 22px 0; border-radius: 4px; }
+    .exam-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 6px; padding: 18px; margin: 24px 0 12px; }
+    .exam-box h3 { margin-top: 0; margin-bottom: 10px; color: var(--navy); }
+    .data-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-family: Arial, sans-serif; font-size: 0.88rem; background: var(--bg-card); }
+    .data-table th { background: var(--navy); color: #FFF; text-align: left; padding: 10px; }
+    .data-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; }
+    .workshop-note { font-size: 0.92rem; color: var(--text-muted); margin: 0 0 24px; padding: 10px 14px; border-left: 3px solid var(--border); background: var(--bg-card); }
+    .workshop-note a { color: var(--navy); font-weight: bold; text-decoration: none; }
+    .sources-box { font-family: Arial, sans-serif; font-size: 0.84rem; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border); padding: 15px; border-radius: 6px; margin-top: 28px; }
+    .actions-bottom { margin: 32px 0 12px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    button.share-btn, a.btn-link { padding: 11px 16px; font-size: 0.88rem; font-family: Arial, sans-serif; font-weight: bold; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    button.share-btn, a.btn-primary { background: var(--navy); color: #FFF; border: 1.5px solid var(--navy); }
+    a.btn-link { background: var(--bg-card); color: var(--navy); border: 1.5px solid var(--navy); }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 42px; font-size: 0.9rem; color: var(--text-muted); }
+    .tools-box { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 4px solid var(--terracotta); border-radius: 6px; padding: 18px; margin-bottom: 20px; }
+    .copyright { font-size: 0.84rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="es.html" class="brand"><img src="favicon.png" alt="Emblema Ordo Humano"><span>Ordo Humano</span></a>
+      <nav class="nav-links">
+        <a href="es.html">Inicio</a>
+        <a href="vol2-mod1-es.html">Vol. 2 • Mód. 1</a>
+        <a href="vol2-mod2-es.html" class="active">Vol. 2 • Mód. 2</a>
+        <a href="vol2-mod3-es.html">Vol. 2 • Mód. 3</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <span class="step-label">Volumen 2 • Pilar 2 de 3 — Infancia y Juventud</span>
+    <h1>Módulo 2 — La Guarda de la Mente en Formación (0 a 21 Años)</h1>
+    <p class="lead">Desde el nacimiento hasta los catorce años, el cerebro humano absorbe todo como una esponja viva. Después, entre los catorce y los veintiún años, la protección externa madura en discernimiento propio y dominio de los impulsos.</p>
+    <div class="box"><strong>Principio Fundamental:</strong> “Guardar los sentidos de un niño no es cerrarlo a la vida, sino dar raíces profundas a su atención antes de que los vientos del mundo soplen más fuerte.”</div>
+    <h2>1. El Cerebro Esponja y los Cuatro Pilares Protectores (0 a 14 Años)</h2>
+    <p>En la infancia, el niño no filtra el entorno con juicio crítico adulto: absorbe el ritmo, la mirada y el tono de voz de quienes conviven con él. Cuatro pilares sencillos sostienen el cuerpo, la atención y el carácter:</p>
+    <table class="data-table">
+      <tr><th>Pilar Protector</th><th>Señal de Orden en el Hogar</th><th>Señal de Alerta (Ajustar)</th></tr>
+      <tr><td><strong>1. Sueño y Silencio</strong></td><td>Horario previsible de descanso, cuarto oscuro y ausencia de pantallas por la noche.</td><td>Sueño irregular, irritación matinal y agitación antes de acostarse.</td></tr>
+      <tr><td><strong>2. Manos y Movimiento</strong></td><td>Tiempo diario al aire libre, deberes sencillos y actividades manuales concretas.</td><td>Sedentarismo, impaciencia ante el esfuerzo físico y búsqueda constante de pantallas.</td></tr>
+      <tr><td><strong>3. Libros y Voz Humana</strong></td><td>Conversaciones cara a cara en la mesa y lectura diaria en papel en voz alta.</td><td>Comidas en silencio frente al televisor o teléfono y vocabulario pobre.</td></tr>
+      <tr><td><strong>4. Orden y Previsibilidad</strong></td><td>Reglas cortas, cumplidas con firmeza calma y sin gritos.</td><td>Amenazas largas en momentos de enojo seguidas de concesiones por cansancio.</td></tr>
+    </table>
+    <div class="box"><strong>Nota de Acogida:</strong> “Un niño agitado o lloroso al final de la tarde rara vez necesita un sermón; la mayoría de las veces necesita menos estímulo, luz tenue, alimento sencillo y hora fija para dormir.”</div>
+    <h2>2. El Juego Real, el Aburrimiento Saludable y los Límites de Pantallas</h2>
+    <ul>
+      <li><strong>El Aburrimiento Saludable:</strong> Cuando un niño dice “no tengo nada que hacer” y no recibe un dispositivo electrónico inmediato, su imaginación se ve obligada a despertar mediante juguetes sencillos (bloques, lápices, cuerda, pelota) y contacto con la naturaleza.</li>
+      <li><strong>Primera Infancia Protegida (0 a 7 años):</strong> Prioridad absoluta para el movimiento, el sueño y el juego concreto; evitar pantallas individuales y jamás usar dispositivos para calmar rabietas o acompañar las comidas.</li>
+      <li><strong>Uso Visible y con Horario (7 a 14 años):</strong> Los dispositivos permanecen exclusivamente en las áreas comunes de la casa, nunca a puerta cerrada ni en los dormitorios durante la noche.</li>
+    </ul>
+    <h2>3. La Travesía de la Juventud y los 3 Filtros del Discernimiento (14 a 21 Años)</h2>
+    <p>En la juventud, las áreas cerebrales ligadas a la recompensa inmediata maduran antes que la corteza prefrontal (freno inhibitorio y previsión de consecuencias). El adulto pasa del control directo a la conversación franca y entrena al joven en tres preguntas antes de seguir cualquier moda o tendencia:</p>
+    <table class="data-table">
+      <tr><th>Filtro del Discernimiento</th><th>Pregunta Práctica para Poner a Prueba Cualquier Idea o Invitación</th></tr>
+      <tr><td><strong>1. Filtro de la Verdad</strong></td><td>“¿Esto se apoya en hechos reales y comprobables o solo en repetición emocional y presión de grupo?”</td></tr>
+      <tr><td><strong>2. Filtro de la Libertad</strong></td><td>“¿Esta elección amplía mi autogobierno y mi claridad mental o me vuelve esclavo de un hábito inmediato?”</td></tr>
+      <tr><td><strong>3. Filtro del Tiempo</strong></td><td>“Dentro de cinco años, ¿tendré paz al recordar que tomé esta decisión o sentiré vergüenza de haber cedido por miedo?”</td></tr>
+    </table>
+    <h2>4. Estudio en Papel Antes de la IA y el Valor del Oficio</h2>
+    <ul>
+      <li><strong>Cuaderno Antes de la Pantalla:</strong> Todo estudio comienza en el papel con lectura silenciosa y anotaciones manuscritas. La Inteligencia Artificial auxilia como una lupa en el banco de trabajo, pero jamás sustituye el borrador propio ni la explicación oral en voz alta.</li>
+      <li><strong>Oficio Concreto y Palabra Cumplida:</strong> Dominar habilidades útiles (cocinar, reparar, ordenar documentos), anotar ingresos y gastos sin deudas impulsivas y participar en el mantenimiento gratuito del hogar construyen madurez real.</li>
+    </ul>
+    <div class="exam-box">
+      <h3>Espejo de Autoexamen</h3>
+      <ul>
+        <li>Si la mente de mis hijos funciona como una esponja abierta, ¿qué está absorbiendo con mayor frecuencia dentro de casa: calma y presencia o prisa y ruido?</li>
+        <li>¿He tratado al joven (o a mí mismo en momentos de impulso) con sermones emocionales o con claridad firme que enseña a prever consecuencias?</li>
+      </ul>
+    </div>
+    <p class="workshop-note"><em>Aplicación en Papel (Capítulos 2 y 3 del Vol. 2):</em> Completa a mano la <strong>Ficha de Observación Infantil (0–14)</strong> y el <strong>Pacto de Autogobierno y Madurez</strong> en el cuaderno imprimible A4 (32 págs. + Kit Bono). <a href="#comprar" class="link-v2-gr" target="_blank" rel="noopener noreferrer">Obtener Volumen 2 en Español →</a></p>
+    <div class="box">
+      <strong>Práctica Diaria Gratuita (15 minutos hoy):</strong> Reserva hoy 15 minutos de lectura física en voz alta (en la infancia) o de estudio en papel sin pantallas ni dormitorios cerrados (en la juventud), bajando las luces de la casa 60 minutos antes de dormir.
+    </div>
+    <div class="sources-box">
+      <strong>Referencia de la Obra Abierta:</strong> Capítulos 2 y 3 de <em>El Aliento y el Orden: Del Origen a la Sabiduría</em> (Volumen 2 • Ordo Humano).
+    </div>
+    <div class="actions-bottom">
+      <a href="vol2-mod1-es.html" class="btn-link">← Módulo 1</a>
+      <button type="button" class="share-btn" onclick="compartirV2M2(this)"><span>Compartir Módulo 2</span></button>
+      <a href="vol2-mod3-es.html" class="btn-link btn-primary">Ir al Módulo 3 →</a>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="tools-box">
+        <p><strong>Del Estudio a la Práctica en Papel (Capítulos 2 y 3 del Vol. 2):</strong> Imprime y completa a mano el <em>Inventario del Entorno Sensorial</em>, la <em>Ficha de Observación Infantil</em> y el <em>Pacto de Autogobierno y Madurez</em> en el cuaderno A4 <strong>El Aliento y el Orden (32 Págs. + Bono 8.º Día)</strong>.</p>
+        <a href="#comprar" class="btn-link link-v2-gr" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Obtener Volumen 2 (Gumroad) →</a>
+      </div>
+      <p class="copyright">© 2026 Ordo Humano — Sabiduría Práctica para el Orden Interior y Familiar</p>
+      <p class="copyright" style="margin-top: 6px;">Aviso Legal: Obra de carácter exclusivamente educativo, filosófico y de organización doméstica y familiar. No sustituye el acompañamiento médico, obstétrico, pediátrico, psicológico ni jurídico.</p>
+    </div>
+  </footer>
+  <script>
+    const V2M2_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/vol2-mod2-es.html";
+    const HOST_GR = "gum" + "road" + ".com/l/";
+    const LINK_GR_V2 = "ht" + "tps://ordohuman." + HOST_GR + "manual-vol2-es";
+    document.querySelectorAll(".link-v2-gr").forEach(el => { el.href = LINK_GR_V2; });
+    function compartirV2M2(btn) {
+      if (navigator.share) { navigator.share({ title: "Vol. 2 • Módulo 2 — La Guarda de la Mente en Formación", url: V2M2_URL }).catch(() => {}); }
+      else { navigator.clipboard.writeText(V2M2_URL).then(() => { btn.querySelector("span").innerText = "Enlace copiado ✓"; }); }
+    }
+  </script>
+</body>
+</html>
