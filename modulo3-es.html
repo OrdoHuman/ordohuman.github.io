@@ -6,8 +6,8 @@
   <title>Módulo 3 — Orden Interior, Temperamentos y Formación Generacional | Ordo Humano</title>
   <meta name="description" content="El cambio empieza en nosotros: gobierno interior entre instinto, emoción y razón, los cuatro temperamentos y la formación práctica por etapas.">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="favicon.png"> 
-    <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
@@ -100,7 +100,7 @@
         <li>¿Conoces el temperamento predominante de cada persona de tu casa para adaptar tu forma de dialogar?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Nota de Aplicación en Papel:</em> Si deseas diagnosticar los temperamentos y aplicar guiones de autoridad calma sin gritos, este estudio forma parte de los <strong>Capítulos 2 y 4 del Manual Práctico de 30 Días</strong>. <a href="es.html#manual-imprimible">Conocer el cuaderno práctico →</a></p>
+    <p class="workshop-note"><em>Nota de Aplicación en Papel:</em> Si deseas diagnosticar los temperamentos y aplicar guiones de autoridad calma sin gritos, este estudio forma parte de los <strong>Capítulos 2 y 4 del Manual Práctico de 30 Días</strong>. <a href="#comprar" class="link-v1-gr" target="_blank" rel="noopener noreferrer">Conocer el cuaderno práctico →</a></p>
     <div class="box">
       <strong>Práctica Diaria Gratuita (15 minutos en familia):</strong> Establece hoy la <em>Regla de la Mesa sin Pantallas</em> durante al menos una comida del día. Deja todos los dispositivos en otra habitación, haz una pregunta abierta sobre el día de cada uno y practica la escucha atenta sin prisa.
     </div>
@@ -110,20 +110,23 @@
     <div class="actions-bottom">
       <a href="modulo2-es.html" class="btn-link">← Módulo 2</a>
       <button type="button" class="share-btn" onclick="compartirM3(this)"><span>Compartir Módulo 3</span></button>
-      <a href="es.html" class="btn-link btn-primary">Volver al Inicio</a>
+      <a href="#comprar" class="btn-link btn-primary link-v1-gr" target="_blank" rel="noopener noreferrer">Obtener Cuaderno A4 →</a>
     </div>
   </main>
   <footer>
     <div class="container">
       <div class="tools-box">
         <p><strong>Del Estudio a la Práctica en Papel (Capítulos 2 y 4 del Manual):</strong> Para aplicar este método en lo cotidiano con la <em>Matriz Diagnóstica de los Cuatro Temperamentos</em>, los <em>Guiones de Autoridad Calma</em> y las <em>Tarjetas de Bolsillo Recortables</em> listos en A4, conoce el <strong>Manual Práctico de 30 Días (32 Págs.)</strong>.</p>
-        <a href="es.html#manual-imprimible" class="btn-link" style="margin-top:8px;">Conocer la Herramienta Práctica →</a>
+        <a href="#comprar" class="btn-link link-v1-gr" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Obtener Manual Práctico (Gumroad) →</a>
       </div>
-      <p class="copyright">© Ordo Humano — Sabiduría Práctica para el Orden Interior y Familiar</p>
+      <p class="copyright">© 2026 Ordo Humano — Sabiduría Práctica para el Orden Interior y Familiar</p>
     </div>
   </footer>
   <script>
     const M3_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo3-es.html";
+    const HOST_GR = "gum" + "road" + ".com/l/";
+    const LINK_GR_V1 = "ht" + "tps://ordohuman." + HOST_GR + "manual-es";
+    document.querySelectorAll(".link-v1-gr").forEach(el => { el.href = LINK_GR_V1; });
     function compartirM3(btn) {
       if (navigator.share) { navigator.share({ title: "Módulo 3 — Orden Interior y Temperamentos", url: M3_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M3_URL).then(() => { btn.querySelector("span").innerText = "Enlace copiado ✓"; }); }
