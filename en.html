@@ -4,26 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ordo Humano — Inner Order, Deep Reading &amp; Home Governance</title>
-  <meta name="description" content="Open educational work and 30-Day A4 Manual: attention governance, deep reading, four temperaments, and family order.">
+  <meta name="description" content="Open educational work and Printable A4 Workbooks: attention governance, deep reading, four temperaments, and family order from origin to wisdom.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
-    <meta property="og:url" content="https://ordohuman.github.io/en.html">
+  <meta property="og:url" content="https://ordohuman.github.io/en.html">
   <meta property="og:title" content="Ordo Humano — Personal Order &amp; Home Governance">
-  <meta property="og:description" content="Open work and 30-Day Printable A4 Manual + Continuity Kit.">
+  <meta property="og:description" content="Open work and Printable A4 Workbooks + Continuity Kits.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
-
   <script>
     const PROTO = "ht" + "tps://";
     const SUB   = "ordohuman.";
     const GH_ROOT = "git" + "hub.io/";
     const DOMINIO_OFICIAL = PROTO + SUB + GH_ROOT;
     const HOST_GR = "gum" + "road" + ".com/l/";
-    const LINK_GUMROAD_EN = PROTO + SUB + HOST_GR + "manual-en";
-
+    const LINK_GUMROAD_VOL1 = PROTO + SUB + HOST_GR + "manual-en";
+    const LINK_GUMROAD_VOL2 = PROTO + SUB + HOST_GR + "manual-vol2-en";
     function criarMetaSeo(rel, href, hreflang) {
       const el = document.createElement("link");
       el.rel = rel;
@@ -38,51 +37,7 @@
     criarMetaSeo("alternate", DOMINIO_OFICIAL, "x-default");
   </script>
   <style>
-    :root {
-      --bg-paper: #FAF8F5; --bg-card: #FFFFFF; --bg-sand: #F2ECE1;
-      --navy: #1B365D; --terracotta: #8B3A2B;
-      --text-main: #22262A; --text-muted: #525860; --border: #DCD5C7;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: Georgia, serif; line-height: 1.72; color: var(--text-main); background: var(--bg-paper); }
-    .container { max-width: 760px; margin: 0 auto; padding: 0 18px; }
-    header { border-bottom: 1px solid var(--border); padding: 14px 0; background: var(--bg-paper); position: sticky; top: 0; z-index: 100; }
-    .header-inner { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .brand { font-size: 1.05rem; font-weight: bold; color: var(--navy); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; letter-spacing: 0.05em; text-transform: uppercase; }
-    .brand img { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--navy); background: #FFF; object-fit: cover; flex-shrink: 0; }
-    nav.lang { display: flex; gap: 4px; flex-shrink: 0; }
-    nav.lang a { text-decoration: none; color: var(--text-muted); font-family: Arial, sans-serif; font-size: 0.8rem; font-weight: bold; padding: 5px 8px; border: 1px solid var(--border); background: var(--bg-sand); border-radius: 4px; }
-    nav.lang a.active { background: var(--navy); color: #FFF; border-color: var(--navy); }
-    .hero { padding: 36px 0 30px; border-bottom: 1px solid var(--border); }
-    .hero-emblem { width: 64px; height: 64px; border-radius: 50%; border: 1.5px solid var(--navy); padding: 3px; background: #FFF; margin-bottom: 14px; object-fit: cover; }
-    .eyebrow { font-family: Arial, sans-serif; font-size: 0.75rem; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 8px; }
-    h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); line-height: 1.25; margin-bottom: 12px; color: var(--navy); }
-    .subtitle { font-size: 1.02rem; color: var(--text-muted); margin-bottom: 18px; }
-    .pedagogy-note { font-size: 0.95rem; background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 14px 16px; border-radius: 4px; margin-bottom: 20px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-    .btn-primary, .btn-secondary { text-decoration: none; font-family: Arial, sans-serif; font-weight: bold; font-size: 0.9rem; padding: 12px 18px; border-radius: 5px; display: inline-block; text-align: center; }
-    .btn-primary { background: var(--navy); color: #FFF; border: 1.5px solid var(--navy); }
-    .btn-secondary { background: var(--bg-card); color: var(--navy); border: 1.5px solid var(--navy); }
-    section { padding: 34px 0; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 1.45rem; color: var(--navy); margin-bottom: 10px; }
-    .section-lead { color: var(--text-muted); font-size: 0.96rem; margin-bottom: 18px; }
-    .card { border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 6px; padding: 16px; margin-bottom: 14px; background: var(--bg-card); }
-    .step-badge { display: inline-block; font-family: Arial, sans-serif; font-size: 0.72rem; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 5px; }
-    .card h3 { margin-bottom: 6px; font-size: 1.1rem; color: var(--navy); }
-    .card p, .card li { font-size: 0.94rem; color: var(--text-muted); }
-    .card ul { padding-left: 18px; margin-top: 8px; }
-    .card li { margin-bottom: 8px; }
-        .card-link { display: inline-block; margin-top: 6px; font-family: Arial, sans-serif; font-size: 0.84rem; font-weight: bold; color: var(--terracotta); text-decoration: none; }
-
-    .sample-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-family: Arial, sans-serif; font-size: 0.84rem; }
-    .sample-table th { background: var(--navy); color: #FFF; text-align: left; padding: 8px; }
-    .sample-table td { border: 1px solid var(--border); padding: 8px; vertical-align: top; }
-    .manual-showcase { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 5px solid var(--terracotta); border-radius: 8px; padding: 18px; }
-    .banner-img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--border); margin-bottom: 16px; display: block; }
-    .bonus-strip { background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 14px; margin: 14px 0; font-size: 0.9rem; }
-    footer { padding: 26px 0 40px; font-size: 0.86rem; color: var(--text-muted); text-align: center; }
-    footer a { color: var(--navy); font-weight: bold; text-decoration: none; }
+    :root{--bg-paper:#FAF8F5;--bg-card:#FFFFFF;--bg-sand:#F2ECE1;--navy:#1B365D;--terracotta:#8B3A2B;--text-main:#22262A;--text-muted:#525860;--border:#DCD5C7}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Georgia,serif;line-height:1.72;color:var(--text-main);background:var(--bg-paper)}.container{max-width:760px;margin:0 auto;padding:0 18px}header{border-bottom:1px solid var(--border);padding:14px 0;background:var(--bg-paper);position:sticky;top:0;z-index:100}.header-inner{display:flex;justify-content:space-between;align-items:center;gap:8px}.brand{font-size:1.05rem;font-weight:bold;color:var(--navy);text-decoration:none;display:inline-flex;align-items:center;gap:10px;letter-spacing:.05em;text-transform:uppercase}.brand img{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--navy);background:#FFF;object-fit:cover;flex-shrink:0}nav.lang{display:flex;gap:4px;flex-shrink:0}nav.lang a{text-decoration:none;color:var(--text-muted);font-family:Arial,sans-serif;font-size:.8rem;font-weight:bold;padding:5px 8px;border:1px solid var(--border);background:var(--bg-sand);border-radius:4px}nav.lang a.active{background:var(--navy);color:#FFF;border-color:var(--navy)}.hero{padding:36px 0 30px;border-bottom:1px solid var(--border)}.hero-emblem{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--navy);padding:3px;background:#FFF;margin-bottom:14px;object-fit:cover}.eyebrow{font-family:Arial,sans-serif;font-size:.75rem;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;color:var(--terracotta);margin-bottom:8px}h1{font-size:clamp(1.6rem,5vw,2.2rem);line-height:1.25;margin-bottom:12px;color:var(--navy)}.subtitle{font-size:1.02rem;color:var(--text-muted);margin-bottom:18px}.pedagogy-note{font-size:.95rem;background:var(--bg-sand);border-left:4px solid var(--terracotta);padding:14px 16px;border-radius:4px;margin-bottom:20px}.hero-actions{display:flex;flex-wrap:wrap;gap:10px}.btn-primary,.btn-secondary{text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:.9rem;padding:12px 18px;border-radius:5px;display:inline-block;text-align:center}.btn-primary{background:var(--navy);color:#FFF;border:1.5px solid var(--navy)}.btn-secondary{background:var(--bg-card);color:var(--navy);border:1.5px solid var(--navy)}section{padding:34px 0;border-bottom:1px solid var(--border)}h2{font-size:1.45rem;color:var(--navy);margin-bottom:10px}.section-lead{color:var(--text-muted);font-size:.96rem;margin-bottom:18px}.card{border:1px solid var(--border);border-left:4px solid var(--navy);border-radius:6px;padding:16px;margin-bottom:14px;background:var(--bg-card)}.step-badge{display:inline-block;font-family:Arial,sans-serif;font-size:.72rem;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;color:var(--terracotta);margin-bottom:5px}.card h3{margin-bottom:6px;font-size:1.1rem;color:var(--navy)}.card p,.card li{font-size:.94rem;color:var(--text-muted)}.card ul{padding-left:18px;margin-top:8px}.card li{margin-bottom:8px}.card-link{display:inline-block;margin-top:6px;font-family:Arial,sans-serif;font-size:.84rem;font-weight:bold;color:var(--terracotta);text-decoration:none}.sample-table{width:100%;border-collapse:collapse;margin-top:12px;font-family:Arial,sans-serif;font-size:.84rem}.sample-table th{background:var(--navy);color:#FFF;text-align:left;padding:8px}.sample-table td{border:1px solid var(--border);padding:8px;vertical-align:top}.manual-showcase{background:var(--bg-card);border:1.5px solid var(--navy);border-top:5px solid var(--terracotta);border-radius:8px;padding:18px}.banner-img{width:100%;height:auto;border-radius:6px;border:1px solid var(--border);margin-bottom:16px;display:block}.bonus-strip{background:var(--bg-sand);border-left:4px solid var(--terracotta);padding:14px;margin:14px 0;font-size:.9rem}footer{padding:26px 0 40px;font-size:.86rem;color:var(--text-muted);text-align:center}footer a{color:var(--navy);font-weight:bold;text-decoration:none}.legal-note{font-size:.78rem;color:var(--text-muted);margin-top:10px;line-height:1.5}
   </style>
 </head>
 <body>
@@ -97,72 +52,108 @@
     </div>
   </header>
   <main class="container">
-        <div class="hero">
+    <div class="hero">
       <img src="favicon.png" alt="Ordo Humano Symbol" class="hero-emblem">
       <div class="eyebrow">Open Work of Human Formation</div>
       <h1>Order Begins Within: Mental Clarity and Home Governance</h1>
       <p class="subtitle">A quiet, open space of study to reclaim your attention, understand human temperaments, and lead your household with calm authority.</p>
-      <div class="pedagogy-note"><strong>Welcome Note:</strong> “No one can transmit an order they have not yet established within themselves.” Explore the three foundational pillars freely below before discovering the printable workbook.</div>
+      <div class="pedagogy-note"><strong>Welcome Note:</strong> “No one can transmit an order they have not yet established within themselves.” Explore the open studies freely below before discovering the printable workbooks.</div>
       <div class="hero-actions">
-        <a href="#open-work" class="btn-secondary">Read Open Work</a>
-        <a href="#printable-manual" class="btn-primary">Explore A4 Workbook</a>
+        <a href="#volume-1" class="btn-secondary">Volume 1 • Inner Order</a>
+        <a href="#volume-2" class="btn-primary">Volume 2 • Breath &amp; Order</a>
       </div>
-    </div> 
-        <section id="open-work">
-      <h2>1. Open Work: Three Timeless Pillars</h2>
+    </div>
+    <section id="volume-1">
+      <h2>1. Volume 1 — Inner Order: Free Study in Three Pillars</h2>
+      <p class="section-lead">Core foundations to strengthen discernment before screens and AI:</p>
       <div class="card">
-        <span class="step-badge">Pillar 1 • Foundations</span>
+        <span class="step-badge">Volume 1 • Pillar 1</span>
         <h3>Order Before Technique</h3>
         <ul>
-          <li><strong>Limits Create Freedom:</strong> Classical training builds Grammar, Logic, and Rhetoric before technical specialization.</li>
-          <li><strong>Human Judgment First:</strong> AI is a statistical tool and never replaces moral conscience or deep reading.</li>
+          <li><strong>Limits Build Freedom:</strong> Classical education trains Grammar, Logic, and Rhetoric prior to technical tools.</li>
+          <li><strong>Judgment Comes First:</strong> Statistical tools assist work, yet moral awareness and deep reading remain human.</li>
         </ul>
-        <a href="modulo1-en.html" class="card-link">Study Full Module 1 &rarr;</a>
-
+        <a href="modulo1-en.html" class="card-link">Read Full Module 1 &rarr;</a>
       </div>
       <div class="card">
-        <span class="step-badge">Pillar 2 • Work &amp; Discernment</span>
-        <h3>Irreplaceable Human Capacities</h3>
+        <span class="step-badge">Volume 1 • Pillar 2</span>
+        <h3>Human Strengths That Stay</h3>
         <ul>
-          <li><strong>Commanding Tools:</strong> Critical oversight of AI multiplies human value while skilled trades grow.</li>
-          <li><strong>Moral Accountability:</strong> Machines cannot hold legal duty, lead in person, or care for family.</li>
+          <li><strong>Guiding Tools:</strong> Checking machine outputs raises human value while hands-on crafts grow stronger.</li>
+          <li><strong>Moral Duty:</strong> Algorithms carry no legal responsibility, nor can they lead or raise a family.</li>
         </ul>
-        <a href="modulo2-en.html" class="card-link">Study Full Module 2 &rarr;</a>
-
+        <a href="modulo2-en.html" class="card-link">Read Full Module 2 &rarr;</a>
       </div>
       <div class="card">
-        <span class="step-badge">Pillar 3 • Character &amp; Family</span>
-        <h3>Inner Order &amp; The Four Temperaments</h3>
+        <span class="step-badge">Volume 1 • Pillar 3</span>
+        <h3>Inner Order &amp; Temperaments</h3>
         <ul>
-          <li><strong>Inner Hierarchy:</strong> Reason governs Emotions, and ordered Emotions guide Instincts.</li>
-          <li><strong>Generational Legacy:</strong> Understanding Choleric, Sanguine, Melancholic, and Phlegmatic traits brings fairness and calm authority to family life.</li>
+          <li><strong>Right Hierarchy:</strong> Reason leads Emotions, and ordered Emotions guide physical Instincts.</li>
+          <li><strong>Family Legacy:</strong> Knowing Choleric, Sanguine, Melancholic, and Phlegmatic traits brings calm fairness home.</li>
         </ul>
-        <a href="modulo3-en.html" class="card-link">Study Full Module 3 &rarr;</a>
-
+        <a href="modulo3-en.html" class="card-link">Read Full Module 3 &rarr;</a>
       </div>
       <div class="card" style="border-left-color: var(--terracotta); margin-top: 22px;">
-        <span class="step-badge">Practical Tool • Apply Today</span>
-        <h3>Quick Diagnosis: Who Governs Your Home Today?</h3>
-        <table class="sample-table">
-          <tr><th>Layer</th><th>Daily Sign</th><th>Effect at Home</th></tr>
-          <tr><td><strong>Instinct</strong></td><td>Shouts from afar; hands over screens for quiet.</td><td>Loss of rhythm and clear boundaries.</td></tr>
-          <tr><td><strong>Emotion</strong></td><td>Long lectures and empty threats.</td><td>Tense atmosphere and worn authority.</td></tr>
-          <tr><td><strong>Reason</strong></td><td>Looks in the eye and speaks calmly with firmness.</td><td>Safety, respect, and lasting peace.</td></tr>
-        </table>
+        <span class="step-badge">Daily Check • Apply Now</span>
+        <h3>Quick Check: What Leads Your Home Today?</h3>
+        <ul>
+          <li><strong>Instinct Layer:</strong> Raising your voice or handing over screens for silence weakens daily rhythm.</li>
+          <li><strong>Emotion Layer:</strong> Long lectures and empty warnings drain authority and create tension.</li>
+          <li><strong>Reason Layer:</strong> Eye contact and a low, steady voice build trust and lasting peace.</li>
+        </ul>
+      </div>
+      <div class="manual-showcase" id="printable-manual" style="margin-top: 24px;">
+        <img src="banner-en.jpg" alt="Practical Manual A4 English" class="banner-img">
+        <h3>Volume 1: Practical Manual of Personal &amp; Family Order</h3>
+        <p>32 printable A4 pages with reading guides, temperament charts, screen agreements, and pocket cards.</p>
+        <div class="bonus-strip"><strong>Day 8 Bonus:</strong> 8-page Continuity Kit with an Annual Map, 20 Table Questions, and a 60-Second Reset Guide.</div>
+        <div style="text-align: center; margin-top: 18px;">
+          <span class="step-badge">Volume 1 • International Edition</span>
+          <div style="font-size: 1.4rem; font-weight: bold; color: var(--navy); margin: 4px 0 10px;">US$ 17</div>
+          <a href="#btn-gumroad-vol1" id="btn-gumroad-vol1" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; max-width: 320px;">Get Volume 1 (Gumroad)</a>
+        </div>
       </div>
     </section>
-    <section id="printable-manual" style="border-bottom: none;">
-      <h2>2. From Screen to Paper: The 30-Day Manual</h2>
-      <p class="section-lead">Bring the entire method onto A4 paper to fill out by hand in just 15 minutes a day.</p>
-      <div class="manual-showcase">
-        <img src="banner-en.jpg" alt="Practical Manual A4 English" class="banner-img">
-        <h3>Practical Manual of Personal and Family Order</h3>
-        <p>32 printable pages including active reading sheets, four temperaments diagnostic matrix, family screen agreement, and cut-out pocket cards.</p>
-        <div class="bonus-strip"><strong>Day 8 Bonus:</strong> Continuity Kit (8 pages) featuring the 12-Cycle Annual Map, 20 Table Questions, and 60-Second Crisis Guide.</div>
+
+    <section id="volume-2" style="border-bottom: none;">
+      <h2>2. Volume 2 — The Breath &amp; The Order: From Origin to Wisdom</h2>
+      <p class="section-lead">Quiet biological and household laws guiding life from the womb through childhood, youth, and adult priorities:</p>
+      <div class="card">
+        <span class="step-badge">Volume 2 • Pillar 1</span>
+        <h3>Silent Order of Origin &amp; Home</h3>
+        <ul>
+          <li><strong>First Home:</strong> Prenatal biological rhythms and how a calm household shields nascent life.</li>
+          <li><strong>Table &amp; Unity:</strong> Simple food, screen-free meals, and couple alignment before words.</li>
+        </ul>
+        <a href="vol2-mod1-en.html" class="card-link">Read Vol. 2 Module 1 &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="step-badge">Volume 2 • Pillar 2</span>
+        <h3>Guarding the Forming Mind (Ages 0–21)</h3>
+        <ul>
+          <li><strong>Early Years (0–14):</strong> Deep sleep, hands-on play, read-aloud books, and protective screen rules.</li>
+          <li><strong>Youth (14–21):</strong> Three discernment filters, paper study before AI, and practical craft.</li>
+        </ul>
+        <a href="vol2-mod2-en.html" class="card-link">Read Vol. 2 Module 2 &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="step-badge">Volume 2 • Pillar 3</span>
+        <h3>Governing the 5 Spheres &amp; The Source</h3>
+        <ul>
+          <li><strong>Adult Order:</strong> Interiority, Body, Home, Craft, and Fellowship governed with dated commitments.</li>
+          <li><strong>Silence &amp; Breath:</strong> Restorative rest, limits of control, and the 4-count Breath Exercise.</li>
+        </ul>
+        <a href="vol2-mod3-en.html" class="card-link">Read Vol. 2 Module 3 &rarr;</a>
+      </div>
+      <div class="manual-showcase" id="manual-vol2-en" style="margin-top: 24px;">
+        <img src="banner-vol2-en.jpg" alt="Volume 2 Workbook — The Breath and the Order" class="banner-img">
+        <h3>Volume 2: The Breath and the Order — From Origin to Wisdom</h3>
+        <p>32 printable A4 pages with home preparation sheets, child observation logs, youth maturity pacts, and dated sphere charts.</p>
+        <div class="bonus-strip"><strong>Day 8 Bonus:</strong> 8-page Continuity Kit with the 3 Daily Home Anchors, 20 Table Questions, and a 40-Week Map.</div>
         <div style="text-align: center; margin-top: 18px;">
-          <span class="step-badge">International Edition • English (Gumroad)</span>
+          <span class="step-badge">Volume 2 • International Edition</span>
           <div style="font-size: 1.4rem; font-weight: bold; color: var(--navy); margin: 4px 0 10px;">US$ 17</div>
-          <a href="#btn-gumroad-en" id="btn-gumroad-en" target="_blank" rel="noopener" class="btn-primary" style="width: 100%; max-width: 320px;">Get English Edition (Gumroad)</a>
+          <a href="#btn-gumroad-vol2" id="btn-gumroad-vol2" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; max-width: 320px;">Get Volume 2 (Gumroad)</a>
         </div>
       </div>
     </section>
@@ -170,12 +161,13 @@
   <footer>
     <div class="container">
       <p><strong>Ordo Humano</strong> — Practical Wisdom for Inner and Family Order</p>
-      <p style="margin-top: 6px;">Official Site: <a id="link-en-footer" href="en.html"></a> • Support: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
+      <p style="margin-top: 6px;">Official Site: <a id="link-en-footer" href="en.html"></a> &bull; Support: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
+      <p class="legal-note">Legal Notice: Educational and family-formation work; does not replace medical, obstetric, pediatric, or psychological care.</p>
     </div>
   </footer>
-
-<script>
-    document.getElementById("btn-gumroad-en").href = LINK_GUMROAD_EN;
+  <script>
+    document.getElementById("btn-gumroad-vol1").href = LINK_GUMROAD_VOL1;
+    document.getElementById("btn-gumroad-vol2").href = LINK_GUMROAD_VOL2;
     const fEn = document.getElementById("link-en-footer");
     fEn.href = DOMINIO_OFICIAL;
     fEn.textContent = DOMINIO_OFICIAL;
