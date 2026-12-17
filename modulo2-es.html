@@ -6,8 +6,8 @@
   <title>Módulo 2 — El Trabajo Humano, el Oficio y la Técnica | Ordo Humano</title>
   <meta name="description" content="Principios perennes sobre el trabajo humano, el valor insustituible del oficio físico, el juicio moral y el gobierno de la técnica.">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="favicon.png"> 
-    <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
@@ -93,7 +93,7 @@
         <li>¿Qué habilidad manual, presencial o de síntesis estratégica estás cultivando activamente en tu rutina?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Nota de Aplicación en Papel:</em> Si deseas cultivar habilidades reales fuera de las pantallas en familia, este tema forma parte del <strong>Capítulo 3 del Manual Práctico de 30 Días</strong> (con el <em>Mapa de Aptitudes Naturales</em> y el <em>Acuerdo de Uso de Pantallas e IA</em>). <a href="es.html#manual-imprimible">Conocer el cuaderno práctico →</a></p>
+    <p class="workshop-note"><em>Nota de Aplicación en Papel:</em> Si deseas cultivar habilidades reales fuera de las pantallas en familia, este tema forma parte del <strong>Capítulo 3 del Manual Práctico de 30 Días</strong> (con el <em>Mapa de Aptitudes Naturales</em> y el <em>Acuerdo de Uso de Pantallas e IA</em>). <a href="#comprar" class="link-v1-gr" target="_blank" rel="noopener noreferrer">Conocer el cuaderno práctico →</a></p>
     <div class="box">
       <strong>Práctica Diaria Gratuita (Auditoría de Trabajo):</strong> Al usar cualquier herramienta digital en tu oficio, aplica estos 3 pasos: (1) Define el criterio de calidad antes de pedir la respuesta; (2) Exige que la herramienta enumere las premisas utilizadas; (3) Firma únicamente aquello que tú mismo serías capaz de explicar y defender sin la máquina.
     </div>
@@ -110,13 +110,16 @@
     <div class="container">
       <div class="tools-box">
         <p><strong>Del Estudio a la Práctica en Papel (Capítulo 3 del Manual):</strong> Para transformar estos principios en rutina con el <em>Acuerdo Familiar de Pantallas e IA</em> y el <em>Mapa de Aptitudes Manuales</em> listos para imprimir en A4, conoce el <strong>Manual Práctico de 30 Días (32 Págs.)</strong>.</p>
-        <a href="es.html#manual-imprimible" class="btn-link" style="margin-top:8px;">Conocer la Herramienta Práctica →</a>
+        <a href="#comprar" class="btn-link link-v1-gr" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Obtener Manual Práctico (Gumroad) →</a>
       </div>
-      <p class="copyright">© Ordo Humano — Sabiduría Práctica para el Orden Interior y Familiar</p>
+      <p class="copyright">© 2026 Ordo Humano — Sabiduría Práctica para el Orden Interior y Familiar</p>
     </div>
   </footer>
   <script>
     const M2_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo2-es.html";
+    const HOST_GR = "gum" + "road" + ".com/l/";
+    const LINK_GR_V1 = "ht" + "tps://ordohuman." + HOST_GR + "manual-es";
+    document.querySelectorAll(".link-v1-gr").forEach(el => { el.href = LINK_GR_V1; });
     function compartirM2(btn) {
       if (navigator.share) { navigator.share({ title: "Módulo 2 — El Trabajo Humano, el Oficio y la Técnica", url: M2_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M2_URL).then(() => { btn.querySelector("span").innerText = "Enlace copiado ✓"; }); }
