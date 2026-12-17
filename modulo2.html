@@ -6,8 +6,8 @@
   <title>Módulo 2 — O Trabalho Humano, o Ofício e a Técnica | Ordo Humano</title>
   <meta name="description" content="Princípios perenes sobre o trabalho humano, o valor insubstituível do ofício físico, o julgamento moral e o governo da técnica.">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="favicon.png"> 
-    <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
@@ -93,7 +93,7 @@
         <li>Qual habilidade manual, presencial ou de síntese estratégica você está cultivando em sua rotina?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Nota de Aplicação no Papel:</em> Se desejar cultivar habilidades reais fora das telas em família, este tema integra o <strong>Capítulo 3 do Manual Prático de 30 Dias</strong> (com o <em>Mapa de Aptidões Naturais</em> e o <em>Acordo de Uso da IA</em>). <a href="./#manual-imprimivel">Conhecer o caderno prático →</a></p>
+    <p class="workshop-note"><em>Nota de Aplicação no Papel:</em> Se desejar cultivar habilidades reais fora das telas em família, este tema integra o <strong>Capítulo 3 do Manual Prático de 30 Dias</strong> (com o <em>Mapa de Aptidões Naturais</em> e o <em>Acordo de Uso da IA</em>). <a href="https://eduzz.com" class="link-eduzz-v1" target="_blank" rel="noopener noreferrer">Conhecer o caderno prático →</a></p>
     <div class="box">
       <strong>Prática Diária Gratuita (Auditoria de Trabalho):</strong> Ao usar qualquer ferramenta digital no seu ofício, aplique os 3 passos: (1) Defina o critério de qualidade antes de pedir a resposta; (2) Exija que a ferramenta liste as premissas usadas; (3) Assine apenas aquilo que você mesmo seria capaz de explicar e defender sem a máquina.
     </div>
@@ -110,13 +110,15 @@
     <div class="container">
       <div class="tools-box">
         <p><strong>Do Estudo à Prática no Papel (Capítulo 3 do Manual):</strong> Para transformar esses princípios em rotina com o <em>Acordo Familiar de Telas e IA</em> e o <em>Mapa de Aptidões Manuais</em> prontos para imprimir em A4, conheça o <strong>Manual Prático de 30 Dias (32 Págs.)</strong>.</p>
-        <a href="./#manual-imprimivel" class="btn-link" style="margin-top:8px;">Conhecer a Ferramenta Prática →</a>
+        <a href="https://eduzz.com" class="btn-link link-eduzz-v1" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Conhecer a Ferramenta Prática →</a>
       </div>
       <p class="copyright">© Ordo Humano — Formação Humana e Ordem Interior</p>
     </div>
   </footer>
   <script>
     const M2_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo2.html";
+    const EDUZZ_V1 = "ht" + "tps://chk.eduzz." + "com/VWGNJGD407";
+    document.querySelectorAll(".link-eduzz-v1").forEach(el => { el.href = EDUZZ_V1; });
     function compartilharM2(btn) {
       if (navigator.share) { navigator.share({ title: "Módulo 2 — O Trabalho Humano, o Ofício e a Técnica", url: M2_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M2_URL).then(() => { btn.querySelector("span").innerText = "Link copiado ✓"; }); }
@@ -124,3 +126,4 @@
   </script>
 </body>
 </html>
+
