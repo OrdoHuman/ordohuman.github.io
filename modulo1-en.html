@@ -6,8 +6,8 @@
   <title>Module 1 — Order Before Technique: History and Raw Materials of AI | Ordo Humano</title>
   <meta name="description" content="From classical logic training and textual preservation (1870–1920) to the founders of computing and the physical reality of AI raw materials.">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="favicon.png"> 
-    <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
@@ -101,7 +101,7 @@
         <li>When you read a machine-generated answer, do you verify the original sources, or do you accept the summary unchecked?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Paper Application Note:</em> If you wish to complete this exercise away from screens, this guide is part of <strong>Chapter 1 of the 30-Day Practical Manual</strong> (printable A4 worksheets for 15 min/day). <a href="en.html#printable-manual">Explore the printable workbook →</a></p>
+    <p class="workshop-note"><em>Paper Application Note:</em> If you wish to complete this exercise away from screens, this guide is part of <strong>Chapter 1 of the 30-Day Practical Manual</strong> (printable A4 worksheets for 15 min/day). <a href="https://gumroad.com" class="link-gumroad-v1" target="_blank" rel="noopener noreferrer">Explore the printable workbook &rarr;</a></p>
     <div class="box">
       <strong>Free Daily Practice (15 minutes today):</strong> Before opening any AI tool, take pen and paper and write down 3 bullet points: (1) What is the exact problem, (2) What are the verified facts, and (3) What is your initial conclusion.
     </div>
@@ -109,22 +109,25 @@
       <strong>Historical Reference Sources:</strong> Aristotle (<em>Organon</em>, 350 BC); Boethius and Alcuin of York (6th–8th centuries); Al-Khwarizmi (820 AD); Westcott &amp; Hort (1881); Oxyrhynchus Papyri (1896); Alan Turing (1936).
     </div>
     <div class="actions-bottom">
-      <a href="en.html" class="btn-link">← Home</a>
+      <a href="en.html" class="btn-link">&larr; Home</a>
       <button type="button" class="share-btn" onclick="shareM1(this)"><span>Share Module 1</span></button>
-      <a href="modulo2-en.html" class="btn-link btn-primary">Go to Module 2 →</a>
+      <a href="modulo2-en.html" class="btn-link btn-primary">Go to Module 2 &rarr;</a>
     </div>
   </main>
   <footer>
     <div class="container">
       <div class="tools-box">
         <p><strong>From Study to Practice on Paper (Chapter 1 of the Manual):</strong> To apply this foundation with the <em>7-Day Attention Audit</em> and the <em>4 Steps of Deep Reading Guided Worksheet</em> ready to print and fill out by hand, explore the <strong>30-Day Practical Manual (32 A4 Pages)</strong>.</p>
-        <a href="en.html#printable-manual" class="btn-link" style="margin-top:8px;">Explore the Practical Tool →</a>
+        <a href="https://gumroad.com" class="btn-link link-gumroad-v1" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Explore the Practical Tool &rarr;</a>
       </div>
-      <p class="copyright">© 2026 Ordo Humano — Practical Wisdom for Inner and Family Order</p>
+      <p class="copyright">&copy; 2026 Ordo Humano &mdash; Practical Wisdom for Inner and Family Order</p>
     </div>
   </footer>
   <script>
     const M1_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo1-en.html";
+    const HOST_GR_V1 = "gum" + "road" + ".com/l/";
+    const GUMROAD_V1_EN = "ht" + "tps://ordohuman." + HOST_GR_V1 + "manual-en";
+    document.querySelectorAll(".link-gumroad-v1").forEach(el => { el.href = GUMROAD_V1_EN; });
     function shareM1(btn) {
       if (navigator.share) { navigator.share({ title: "Module 1 — Order Before Technique", url: M1_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M1_URL).then(() => { btn.querySelector("span").innerText = "Link copied ✓"; }); }
