@@ -6,8 +6,8 @@
   <title>Módulo 3 — Ordem Interior, Temperamentos e Formação Geracional | Ordo Humano</title>
   <meta name="description" content="A mudança começa em nós: governo interior entre instinto, emoção e razão, os quatro temperamentos e a formação prática por fases.">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="favicon.png"> 
-    <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
@@ -100,7 +100,7 @@
         <li>Você conhece o temperamento predominante de cada pessoa da sua casa para adaptar sua forma de dialogar?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Nota de Aplicação no Papel:</em> Se desejar diagnosticar os temperamentos e aplicar roteiros de autoridade calma sem gritos, este estudo integra os <strong>Capítulos 2 e 4 do Manual Prático de 30 Dias</strong>. <a href="./#manual-imprimivel">Conhecer o caderno prático →</a></p>
+    <p class="workshop-note"><em>Nota de Aplicação no Papel:</em> Se desejar diagnosticar os temperamentos e aplicar roteiros de autoridade calma sem gritos, este estudo integra os <strong>Capítulos 2 e 4 do Manual Prático de 30 Dias</strong>. <a href="https://eduzz.com" class="link-eduzz-v1" target="_blank" rel="noopener noreferrer">Conhecer o caderno prático →</a></p>
     <div class="box">
       <strong>Prática Diária Gratuita (15 minutos em família):</strong> Estabeleça hoje a <em>Regra da Mesa sem Telas</em> durante pelo menos uma refeição do dia. Deixe todos os aparelhos em outro cômodo, faça uma pergunta aberta sobre o dia de cada um e pratique a escuta atenta sem pressa.
     </div>
@@ -117,13 +117,15 @@
     <div class="container">
       <div class="tools-box">
         <p><strong>Do Estudo à Prática no Papel (Capítulos 2 e 4 do Manual):</strong> Para aplicar este método no cotidiano com a <em>Matriz Diagnóstica dos Quatro Temperamentos</em>, os <em>Roteiros de Autoridade Calma</em> e os <em>Cartões de Bolso Recortáveis</em> prontos em A4, conheça o <strong>Manual Prático de 30 Dias (32 Págs.)</strong>.</p>
-        <a href="./#manual-imprimivel" class="btn-link" style="margin-top:8px;">Conhecer a Ferramenta Prática →</a>
+        <a href="https://eduzz.com" class="btn-link link-eduzz-v1" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Conhecer a Ferramenta Prática →</a>
       </div>
       <p class="copyright">© Ordo Humano — Formação Humana e Ordem Interior</p>
     </div>
   </footer>
   <script>
     const M3_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo3.html";
+    const EDUZZ_V1 = "ht" + "tps://chk.eduzz." + "com/VWGNJGD407";
+    document.querySelectorAll(".link-eduzz-v1").forEach(el => { el.href = EDUZZ_V1; });
     function compartilharM3(btn) {
       if (navigator.share) { navigator.share({ title: "Módulo 3 — Ordem Interior e Temperamentos", url: M3_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M3_URL).then(() => { btn.querySelector("span").innerText = "Link copiado ✓"; }); }
