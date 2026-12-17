@@ -6,8 +6,8 @@
   <title>Module 3 — Inner Order, Temperaments, and Generational Formation | Ordo Humano</title>
   <meta name="description" content="Change begins within us: inner governance between instinct, emotion, and reason, the four temperaments, and practical age-by-stage formation.">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="favicon.png"> 
-    <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
@@ -100,7 +100,7 @@
         <li>Do you know the predominant temperament of each person in your household so you can adapt the way you communicate?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Paper Application Note:</em> If you wish to diagnose temperaments and apply calm-authority scripts without yelling, this study is part of <strong>Chapters 2 and 4 of the 30-Day Practical Manual</strong>. <a href="en.html#printable-manual">Explore the printable workbook →</a></p>
+    <p class="workshop-note"><em>Paper Application Note:</em> If you wish to diagnose temperaments and apply calm-authority scripts without yelling, this study is part of <strong>Chapters 2 and 4 of the 30-Day Practical Manual</strong>. <a href="https://gumroad.com" class="link-gumroad-v1" target="_blank" rel="noopener noreferrer">Explore the printable workbook &rarr;</a></p>
     <div class="box">
       <strong>Free Daily Practice (15 minutes as a family):</strong> Establish the <em>Screen-Free Table Rule</em> today during at least one meal. Leave all devices in another room, ask one open question about each person's day, and practice unhurried, attentive listening.
     </div>
@@ -108,7 +108,7 @@
       <strong>Historical, Psychological, and Pedagogical References:</strong> Hippocrates &amp; Galen (the four temperaments); Developmental Psychology and Classical Depth Psychology (psychic structure and the formative role of boundaries); Dorothy Sayers (<em>The Lost Tools of Learning</em>).
     </div>
     <div class="actions-bottom">
-      <a href="modulo2-en.html" class="btn-link">← Module 2</a>
+      <a href="modulo2-en.html" class="btn-link">&larr; Module 2</a>
       <button type="button" class="share-btn" onclick="shareM3(this)"><span>Share Module 3</span></button>
       <a href="en.html" class="btn-link btn-primary">Back to Home</a>
     </div>
@@ -117,13 +117,16 @@
     <div class="container">
       <div class="tools-box">
         <p><strong>From Study to Practice on Paper (Chapters 2 &amp; 4 of the Manual):</strong> To apply this method daily with the <em>Four Temperaments Diagnostic Matrix</em>, <em>Calm Authority Scripts</em>, and <em>Cut-Out Pocket Cards</em> ready in A4, explore the <strong>30-Day Practical Manual (32 Pages)</strong>.</p>
-        <a href="en.html#printable-manual" class="btn-link" style="margin-top:8px;">Explore the Practical Tool →</a>
+        <a href="https://gumroad.com" class="btn-link link-gumroad-v1" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Explore the Practical Tool &rarr;</a>
       </div>
-      <p class="copyright">© Ordo Humano — Practical Wisdom for Inner and Family Order</p>
+      <p class="copyright">&copy; 2026 Ordo Humano &mdash; Practical Wisdom for Inner and Family Order</p>
     </div>
   </footer>
   <script>
     const M3_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo3-en.html";
+    const HOST_GR_V1 = "gum" + "road" + ".com/l/";
+    const GUMROAD_V1_EN = "ht" + "tps://ordohuman." + HOST_GR_V1 + "manual-en";
+    document.querySelectorAll(".link-gumroad-v1").forEach(el => { el.href = GUMROAD_V1_EN; });
     function shareM3(btn) {
       if (navigator.share) { navigator.share({ title: "Module 3 — Inner Order and Temperaments", url: M3_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M3_URL).then(() => { btn.querySelector("span").innerText = "Link copied ✓"; }); }
