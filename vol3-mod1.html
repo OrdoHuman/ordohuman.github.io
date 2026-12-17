@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vol. 3 • Módulo 1 — O Juízo Antes da Ferramenta, a Bancada e os 5 Pilares do Ofício | Ordo Humano</title>
+  <meta name="description" content="Ordem externa da bancada, pontualidade, respeito às ferramentas e os cinco pilares de qualquer obra bem feita: preparo, medida, ritmo, execução e revisão.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="500">
+  <meta property="og:image:height" content="500">
+  <style>
+    :root {
+      --bg-paper: #FAF8F5; --bg-card: #FFFFFF; --bg-sand: #F2ECE1;
+      --navy: #1B365D; --terracotta: #8B3A2B;
+      --text-main: #22262A; --text-muted: #525860; --border: #DCD5C7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Georgia, serif; line-height: 1.72; color: var(--text-main); background: var(--bg-paper); }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+    header { border-bottom: 1px solid var(--border); padding: 12px 0; background: var(--bg-paper); position: sticky; top: 0; z-index: 100; }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .brand { font-size: 1.02rem; font-weight: bold; color: var(--navy); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; letter-spacing: 0.05em; text-transform: uppercase; }
+    .brand img { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--navy); background: #FFF; object-fit: cover; flex-shrink: 0; }
+    nav.nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+    nav.nav-links a { text-decoration: none; color: var(--text-muted); font-family: Arial, sans-serif; font-size: 0.78rem; font-weight: bold; padding: 4px 7px; border: 1px solid var(--border); background: var(--bg-sand); border-radius: 4px; }
+    nav.nav-links a.active { background: var(--navy); color: #FFF; border-color: var(--navy); }
+    main { padding: 32px 0; }
+    .step-label { font-family: Arial, sans-serif; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.1em; color: var(--terracotta); display: block; margin-bottom: 8px; }
+    h1 { font-size: clamp(1.55rem, 5vw, 2.1rem); line-height: 1.25; margin-bottom: 14px; color: var(--navy); }
+    .lead { font-size: 1.04rem; color: var(--text-muted); margin-bottom: 22px; }
+    h2 { font-size: 1.35rem; margin-top: 34px; margin-bottom: 12px; color: var(--navy); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p { margin-bottom: 14px; }
+    ul { padding-left: 20px; margin-bottom: 16px; }
+    li { margin-bottom: 10px; }
+    .box { background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 15px 16px; margin: 22px 0; border-radius: 4px; }
+    .exam-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 6px; padding: 18px; margin: 24px 0 12px; }
+    .exam-box h3 { margin-top: 0; margin-bottom: 10px; color: var(--navy); }
+    .data-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-family: Arial, sans-serif; font-size: 0.88rem; background: var(--bg-card); }
+    .data-table th { background: var(--navy); color: #FFF; text-align: left; padding: 10px; }
+    .data-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; }
+    .workshop-note { font-size: 0.92rem; color: var(--text-muted); margin: 0 0 24px; padding: 10px 14px; border-left: 3px solid var(--border); background: var(--bg-card); }
+    .workshop-note a { color: var(--navy); font-weight: bold; text-decoration: none; }
+    .sources-box { font-family: Arial, sans-serif; font-size: 0.84rem; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border); padding: 15px; border-radius: 6px; margin-top: 28px; }
+    .actions-bottom { margin: 32px 0 12px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    button.share-btn, a.btn-link { padding: 11px 16px; font-size: 0.88rem; font-family: Arial, sans-serif; font-weight: bold; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    button.share-btn, a.btn-primary { background: var(--navy); color: #FFF; border: 1.5px solid var(--navy); }
+    a.btn-link { background: var(--bg-card); color: var(--navy); border: 1.5px solid var(--navy); }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 42px; font-size: 0.9rem; color: var(--text-muted); }
+    .tools-box { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 4px solid var(--terracotta); border-radius: 6px; padding: 18px; margin-bottom: 20px; }
+    .copyright { font-size: 0.84rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="./" class="brand"><img src="favicon.png" alt="Emblema Ordo Humano"><span>Ordo Humano</span></a>
+      <nav class="nav-links">
+        <a href="./">Início</a>
+        <a href="vol3-mod1.html" class="active">Vol. 3 • Mód. 1</a>
+        <a href="vol3-mod2.html">Vol. 3 • Mód. 2</a>
+        <a href="vol3-mod3.html">Vol. 3 • Mód. 3</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <span class="step-label">Volume 3 • Pilar 1 de 3 — O Básico e o Ritmo</span>
+    <h1>Módulo 1 — O Juízo Antes da Ferramenta, a Bancada e os 5 Pilares do Ofício</h1>
+    <p class="lead">De um martelo simples de carpinteiro até um sistema avançado de Inteligência Artificial, toda ferramenta existe para prolongar a capacidade humana — nunca para substituir a consciência e o método de quem a segura.</p>
+    <div class="box"><strong>Princípio Fundamental:</strong> “A ferramenta amplia a força da mão, mas é o juízo humano que decide a medida, a utilidade e a honra da obra.”</div>
+    <h2>1. O Juízo Humano Antes da Ferramenta</h2>
+    <p>O erro mais comum do iniciante apressado é pegar a ferramenta antes de compreender o problema. Quando falta clareza mental antes da ação, o equipamento mais moderno apenas acelera o erro e multiplica o retrabalho:</p>
+    <ul>
+      <li><strong>1. Primeiro o Fim, Depois o Meio:</strong> Antes de abrir um programa, ligar uma máquina ou escrever uma linha, responda com precisão: <em>“O que exatamente precisa ser feito e para quem isso vai servir?”</em></li>
+      <li><strong>2. O Olho Governa a Mão:</strong> A atenção calma enxerga detalhes que a pressa atropela. Quem observa bem antes de agir economiza metade do esforço.</li>
+      <li><strong>3. Responsabilidade Intransferível:</strong> Uma ferramenta pode falhar ou sugerir um caminho errado, mas o autor da obra responde integralmente pelo resultado entregue.</li>
+    </ul>
+    <h2>2. A Ordem da Bancada, Pontualidade e Respeito às Ferramentas</h2>
+    <p>Olhe para a mesa de estudo ou para a bancada de trabalho e você verá o retrato fiel de como anda a sua atenção. Objetos espalhados e abas digitais abertas sem fim roubam energia silenciosamente:</p>
+    <table class="data-table">
+      <tr><th>Momento do Trabalho</th><th>Regra Prática de Ordem</th></tr>
+      <tr><td><strong>Antes de Começar</strong></td><td>Deixe sobre a mesa ou tela <strong>apenas</strong> os materiais ligados à tarefa única daquele bloco. Planeje chegar 10 minutos antes de qualquer compromisso.</td></tr>
+      <tr><td><strong>Durante o Trabalho</strong></td><td>Use e devolva ao lugar. Sustente postura física vigilante e presença inteira sem espiar o celular a cada minuto.</td></tr>
+      <tr><td><strong>Ao Encerrar o Dia</strong></td><td>Reserve cinco minutos finais para limpar a bancada, nomear pastas digitais, fechar programas e deixar o material preparado para amanhã.</td></tr>
+    </table>
+    <div class="box"><strong>Nota de Acolhimento:</strong> “Grandes reputações profissionais raramente começam por talentos extraordinários; quase sempre começam por pessoas simples que chegam na hora, cuidam de seus instrumentos e cumprem o combinado.”</div>
+    <h2>3. Os Cinco Pilares da Obra Bem Feita</h2>
+    <p>Seja na construção de uma casa, na redação de um relatório, no preparo de uma refeição ou no desenvolvimento de um sistema, toda obra sólida obedece à mesma sequência lógica de cinco etapas:</p>
+    <table class="data-table">
+      <tr><th>Pilar do Ofício</th><th>O Que Significa na Prática</th><th>Risco Quando É Ignorado</th></tr>
+      <tr><td><strong>1. Preparo</strong></td><td>Ler a instrução até o fim, decompor em passos de 20 minutos e separar materiais antes de iniciar.</td><td>Interrupções constantes e improviso no meio da tarefa.</td></tr>
+      <tr><td><strong>2. Medida Exata</strong></td><td>Definir limites claros de tempo, profundidade e padrão de acerto, cortando o supérfluo.</td><td>Excesso ou falta de material, prazos estourados e perfeccionismo ansioso.</td></tr>
+      <tr><td><strong>3. Ritmo e Foco Único</strong></td><td>Trabalhar em blocos fechados de 45 a 60 minutos com notificações silenciadas.</td><td>Cansaço mental rápido e sensação de ocupar o dia sem concluir nada.</td></tr>
+      <tr><td><strong>4. Execução Serena</strong></td><td>Cuidar dos fundamentos ocultos (alicerces, código, cálculos) sem desperdício de recursos.</td><td>Acabamento descuidado, falhas ocultas e perda de confiança.</td></tr>
+      <tr><td><strong>5. Revisão Rigorosa</strong></td><td>Afastar-se por 5 minutos e auditar fatos, números, clareza e ortografia antes da entrega.</td><td>Erros simples que poderiam ser corrigidos em dois minutos.</td></tr>
+    </table>
+    <div class="exam-box">
+      <h3>Espelho de Autoexamen</h3>
+      <ul>
+        <li>No meu trabalho ou estudo diário, tenho parado dois minutos para pensar com clareza antes de acionar as ferramentas, ou corro no automático pela pressa?</li>
+        <li>Qual dos cinco pilares (Preparo, Medida Exata, Ritmo, Execução ou Revisão) costuma ser mais negligenciado no meu dia a dia?</li>
+      </ul>
+    </div>
+    <p class="workshop-note"><em>Aplicação no Papel (Capítulos 1 e 2 do Vol. 3):</em> Preencha à mão a <strong>Ficha de Ordem da Bancada</strong> e o <strong>Quadro de Controle dos 5 Pilares da Obra</strong> no caderno imprimível A4 (32 págs. + Caderno de Campo Bônus). <a href="#comprar" class="link-v3-eduzz" target="_blank" rel="noopener noreferrer">Adquirir Volume 3 (Eduzz) →</a></p>
+    <div class="box">
+      <strong>Prática Diária Gratuita (15 minutos hoje):</strong> Limpe hoje sua mesa física e feche todas as abas digitais desnecessárias, separando apenas uma tarefa única para executar em um bloco fechado de 45 minutos com o celular fora de alcance.
+    </div>
+    <div class="sources-box">
+      <strong>Referência da Obra Aberta:</strong> Capítulos 1 e 2 de <em>O Ofício e a Ordem: O Governo da Técnica e da Obra</em> (Volume 3 • Ordo Humano).
+    </div>
+    <div class="actions-bottom">
+      <a href="./" class="btn-link">← Início</a>
+      <button type="button" class="share-btn" onclick="compartirV3M1(this)"><span>Compartir Módulo 1</span></button>
+      <a href="vol3-mod2.html" class="btn-link btn-primary">Ir para o Módulo 2 →</a>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="tools-box">
+        <p><strong>Do Estudo à Prática no Papel (Capítulos 1 e 2 do Vol. 3):</strong> Leve para a sua bancada a <em>Ficha de Ordem da Bancada</em>, o <em>Quadro de Controle dos 5 Pilares</em> e o <em>Checklist Universal de 10 Pontos</em> prontos para imprimir em formato A4 no caderno <strong>O Ofício e a Ordem (32 Págs. + Bônus 8º Dia)</strong>.</p>
+        <a href="#comprar" class="btn-link link-v3-eduzz" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Adquirir Volume 3 (Eduzz) →</a>
+      </div>
+      <p class="copyright">© 2026 Ordo Humano — Sabedoria Prática para a Ordem Interior e Familiar</p>
+      <p class="copyright" style="margin-top: 6px;">Aviso Legal: Obra de caráter exclusivamente educativo, filosófico e de formação humana geral. Não substitui cursos técnicos regulamentados, conselhos profissionais, assessoria jurídica, contábil ou financeira.</p>
+    </div>
+  </footer>
+  <script>
+    const V3M1_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/vol3-mod1.html";
+    const HOST_EDZ = "chk.ed" + "uzz" + ".com/";
+    const LINK_EDZ_V3 = "ht" + "tps://" + HOST_EDZ + "1W32P3XG92";
+    document.querySelectorAll(".link-v3-eduzz").forEach(el => { el.href = LINK_EDZ_V3; });
+    function compartirV3M1(btn) {
+      if (navigator.share) { navigator.share({ title: "Vol. 3 • Módulo 1 — O Juízo Antes da Ferramenta e os 5 Pilares", url: V3M1_URL }).catch(() => {}); }
+      else { navigator.clipboard.writeText(V3M1_URL).then(() => { btn.querySelector("span").innerText = "Link copiado ✓"; }); }
+    }
+  </script>
+</body>
+</html>
