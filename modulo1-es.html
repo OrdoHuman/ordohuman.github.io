@@ -6,8 +6,8 @@
   <title>Módulo 1 — Orden Antes de la Técnica: Historia y Materia Prima de la IA | Ordo Humano</title>
   <meta name="description" content="Desde la formación lógica clásica y la preservación textual (1870–1920) hasta los creadores de la computación y la realidad física de la materia prima de la IA.">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="favicon.png"> 
-    <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
@@ -101,7 +101,7 @@
         <li>Cuando lees una respuesta generada por máquina, ¿examinas las fuentes originales o aceptas el resumen sin comprobarlo?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Nota de Aplicación en Papel:</em> Si deseas realizar este ejercicio fuera de las pantallas, esta guía forma parte del <strong>Capítulo 1 del Manual Práctico de 30 Días</strong> (fichas A4 imprimibles para 15 min/día). <a href="es.html#manual-imprimible">Conocer el cuaderno práctico →</a></p>
+    <p class="workshop-note"><em>Nota de Aplicación en Papel:</em> Si deseas realizar este ejercicio fuera de las pantallas, esta guía forma parte del <strong>Capítulo 1 del Manual Práctico de 30 Días</strong> (fichas A4 imprimibles para 15 min/día). <a href="#comprar" class="link-v1-gr" target="_blank" rel="noopener noreferrer">Conocer el cuaderno práctico →</a></p>
     <div class="box">
       <strong>Práctica Diaria Gratuita (15 minutos hoy):</strong> Antes de abrir cualquier IA, toma papel y bolígrafo y escribe en 3 puntos: (1) Cuál es el problema exacto, (2) Cuáles son los hechos comprobados y (3) Cuál es tu conclusión inicial.
     </div>
@@ -118,13 +118,16 @@
     <div class="container">
       <div class="tools-box">
         <p><strong>Del Estudio a la Práctica en Papel (Capítulo 1 del Manual):</strong> Para aplicar este fundamento con la <em>Auditoría de Atención de 7 Días</em> y la <em>Ficha Guiada de los 4 Pasos de la Lectura Profunda</em> listas para imprimir y completar a mano, conoce el <strong>Manual Práctico de 30 Días (32 Págs. A4)</strong>.</p>
-        <a href="es.html#manual-imprimible" class="btn-link" style="margin-top:8px;">Conocer la Herramienta Práctica →</a>
+        <a href="#comprar" class="btn-link link-v1-gr" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Obtener Manual Práctico (Gumroad) →</a>
       </div>
       <p class="copyright">© 2026 Ordo Humano — Sabiduría Práctica para el Orden Interior y Familiar</p>
     </div>
   </footer>
   <script>
     const M1_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo1-es.html";
+    const HOST_GR = "gum" + "road" + ".com/l/";
+    const LINK_GR_V1 = "ht" + "tps://ordohuman." + HOST_GR + "manual-es";
+    document.querySelectorAll(".link-v1-gr").forEach(el => { el.href = LINK_GR_V1; });
     function compartirM1(btn) {
       if (navigator.share) { navigator.share({ title: "Módulo 1 — Orden Antes de la Técnica", url: M1_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M1_URL).then(() => { btn.querySelector("span").innerText = "Enlace copiado ✓"; }); }
