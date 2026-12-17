@@ -101,7 +101,7 @@
         <li>Quando lê uma resposta gerada por máquina, você examina as fontes originais ou aceita o resumo sem conferência?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Nota de Aplicação no Papel:</em> Se desejar realizar este exercício fora das telas, este roteiro integra o <strong>Capítulo 1 do Manual Prático de 30 Dias</strong> (fichas A4 imprimíveis para 15 min/dia). <a href="./#manual-imprimivel">Conhecer o caderno prático →</a></p>
+    <p class="workshop-note"><em>Nota de Aplicação no Papel:</em> Se desejar realizar este exercício fora das telas, este roteiro integra o <strong>Capítulo 1 do Manual Prático de 30 Dias</strong> (fichas A4 imprimíveis para 15 min/dia). <a href="https://eduzz.com" class="link-eduzz-v1" target="_blank" rel="noopener noreferrer">Conhecer o caderno prático →</a></p>
     <div class="box">
       <strong>Prática Diária Gratuita (15 minutos hoje):</strong> Antes de abrir qualquer IA, pegue papel e caneta e escreva em 3 tópicos: (1) Qual é o problema exato, (2) Quais são os fatos comprovados e (3) Qual é a sua conclusão inicial.
     </div>
@@ -118,13 +118,15 @@
     <div class="container">
       <div class="tools-box">
         <p><strong>Do Estudo à Prática no Papel (Capítulo 1 do Manual):</strong> Para aplicar este fundamento com a <em>Auditoria de Atenção de 7 Dias</em> e a <em>Ficha Guiada dos 4 Passos da Leitura Profunda</em> prontas para imprimir e preencher à mão, conheça o <strong>Manual Prático de 30 Dias (32 Págs. A4)</strong>.</p>
-        <a href="./#manual-imprimivel" class="btn-link" style="margin-top:8px;">Conhecer a Ferramenta Prática →</a>
+        <a href="https://eduzz.com" class="btn-link link-eduzz-v1" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Conhecer a Ferramenta Prática →</a>
       </div>
       <p class="copyright">© 2026 Ordo Humano — Formação Humana e Ordem Interior</p>
     </div>
   </footer>
   <script>
     const M1_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo1.html";
+    const EDUZZ_V1 = "ht" + "tps://chk.eduzz." + "com/VWGNJGD407";
+    document.querySelectorAll(".link-eduzz-v1").forEach(el => { el.href = EDUZZ_V1; });
     function compartilharM1(btn) {
       if (navigator.share) { navigator.share({ title: "Módulo 1 — Ordem Antes da Técnica", url: M1_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M1_URL).then(() => { btn.querySelector("span").innerText = "Link copiado ✓"; }); }
