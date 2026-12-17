@@ -6,8 +6,8 @@
   <title>Module 2 — Human Work, Craftsmanship, and Technique | Ordo Humano</title>
   <meta name="description" content="Timeless principles on human work, the irreplaceable value of physical craft, moral judgment, and governing technique.">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="favicon.png"> 
-    <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="500">
   <meta property="og:image:height" content="500">
@@ -93,7 +93,7 @@
         <li>What manual, in-person, or strategic synthesis skill are you actively cultivating in your daily routine?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Paper Application Note:</em> If you wish to cultivate real skills away from screens as a family, this topic is part of <strong>Chapter 3 of the 30-Day Practical Manual</strong> (featuring the <em>Natural Aptitudes Map</em> and the <em>AI &amp; Screen Use Agreement</em>). <a href="en.html#printable-manual">Explore the printable workbook →</a></p>
+    <p class="workshop-note"><em>Paper Application Note:</em> If you wish to cultivate real skills away from screens as a family, this topic is part of <strong>Chapter 3 of the 30-Day Practical Manual</strong> (featuring the <em>Natural Aptitudes Map</em> and the <em>AI &amp; Screen Use Agreement</em>). <a href="https://gumroad.com" class="link-gumroad-v1" target="_blank" rel="noopener noreferrer">Explore the printable workbook &rarr;</a></p>
     <div class="box">
       <strong>Free Daily Practice (Work Audit):</strong> When using any digital tool in your craft, apply these 3 steps: (1) Define your quality criteria before requesting an answer; (2) Require the tool to list the assumptions it used; (3) Sign your name only to work that you yourself could explain and defend without the machine.
     </div>
@@ -101,22 +101,25 @@
       <strong>Economic and Philosophical Reference Sources:</strong> Erik Brynjolfsson &amp; Andrew McAfee (<em>The Second Machine Age</em>); classical studies on the dignity of human labor and the complementarity between manual craft and technique.
     </div>
     <div class="actions-bottom">
-      <a href="modulo1-en.html" class="btn-link">← Module 1</a>
+      <a href="modulo1-en.html" class="btn-link">&larr; Module 1</a>
       <button type="button" class="share-btn" onclick="shareM2(this)"><span>Share Module 2</span></button>
-      <a href="modulo3-en.html" class="btn-link btn-primary">Go to Module 3 →</a>
+      <a href="modulo3-en.html" class="btn-link btn-primary">Go to Module 3 &rarr;</a>
     </div>
   </main>
   <footer>
     <div class="container">
       <div class="tools-box">
         <p><strong>From Study to Practice on Paper (Chapter 3 of the Manual):</strong> To turn these principles into daily habit with the <em>Family Screen &amp; AI Agreement</em> and the <em>Manual Aptitudes Map</em> ready to print in A4, explore the <strong>30-Day Practical Manual (32 Pages)</strong>.</p>
-        <a href="en.html#printable-manual" class="btn-link" style="margin-top:8px;">Explore the Practical Tool →</a>
+        <a href="https://gumroad.com" class="btn-link link-gumroad-v1" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Explore the Practical Tool &rarr;</a>
       </div>
-      <p class="copyright">© Ordo Humano — Practical Wisdom for Inner and Family Order</p>
+      <p class="copyright">&copy; 2026 Ordo Humano &mdash; Practical Wisdom for Inner and Family Order</p>
     </div>
   </footer>
   <script>
     const M2_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/modulo2-en.html";
+    const HOST_GR_V1 = "gum" + "road" + ".com/l/";
+    const GUMROAD_V1_EN = "ht" + "tps://ordohuman." + HOST_GR_V1 + "manual-en";
+    document.querySelectorAll(".link-gumroad-v1").forEach(el => { el.href = GUMROAD_V1_EN; });
     function shareM2(btn) {
       if (navigator.share) { navigator.share({ title: "Module 2 — Human Work, Craftsmanship, and Technique", url: M2_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M2_URL).then(() => { btn.querySelector("span").innerText = "Link copied ✓"; }); }
@@ -124,3 +127,4 @@
   </script>
 </body>
 </html>
+
