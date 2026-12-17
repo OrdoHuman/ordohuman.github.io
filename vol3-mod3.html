@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vol. 3 • Módulo 3 — O Uso Sábio da IA, a Palavra Honrada e o Descanso | Ordo Humano</title>
+  <meta name="description" content="Quatro fronteiras de comando humano sobre as máquinas e a Inteligência Artificial, a palavra honrada, o ciclo entre obra e descanso e a obra como legado.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:image" content="https://ordohuman.github.io/favicon.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="500">
+  <meta property="og:image:height" content="500">
+  <style>
+    :root {
+      --bg-paper: #FAF8F5; --bg-card: #FFFFFF; --bg-sand: #F2ECE1;
+      --navy: #1B365D; --terracotta: #8B3A2B;
+      --text-main: #22262A; --text-muted: #525860; --border: #DCD5C7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Georgia, serif; line-height: 1.72; color: var(--text-main); background: var(--bg-paper); }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+    header { border-bottom: 1px solid var(--border); padding: 12px 0; background: var(--bg-paper); position: sticky; top: 0; z-index: 100; }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .brand { font-size: 1.02rem; font-weight: bold; color: var(--navy); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; letter-spacing: 0.05em; text-transform: uppercase; }
+    .brand img { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--navy); background: #FFF; object-fit: cover; flex-shrink: 0; }
+    nav.nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+    nav.nav-links a { text-decoration: none; color: var(--text-muted); font-family: Arial, sans-serif; font-size: 0.78rem; font-weight: bold; padding: 4px 7px; border: 1px solid var(--border); background: var(--bg-sand); border-radius: 4px; }
+    nav.nav-links a.active { background: var(--navy); color: #FFF; border-color: var(--navy); }
+    main { padding: 32px 0; }
+    .step-label { font-family: Arial, sans-serif; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.1em; color: var(--terracotta); display: block; margin-bottom: 8px; }
+    h1 { font-size: clamp(1.55rem, 5vw, 2.1rem); line-height: 1.25; margin-bottom: 14px; color: var(--navy); }
+    .lead { font-size: 1.04rem; color: var(--text-muted); margin-bottom: 22px; }
+    h2 { font-size: 1.35rem; margin-top: 34px; margin-bottom: 12px; color: var(--navy); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p { margin-bottom: 14px; }
+    ul { padding-left: 20px; margin-bottom: 16px; }
+    li { margin-bottom: 10px; }
+    .box { background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 15px 16px; margin: 22px 0; border-radius: 4px; }
+    .exam-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 6px; padding: 18px; margin: 24px 0 12px; }
+    .exam-box h3 { margin-top: 0; margin-bottom: 10px; color: var(--navy); }
+    .data-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-family: Arial, sans-serif; font-size: 0.88rem; background: var(--bg-card); }
+    .data-table th { background: var(--navy); color: #FFF; text-align: left; padding: 10px; }
+    .data-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; }
+    .workshop-note { font-size: 0.92rem; color: var(--text-muted); margin: 0 0 24px; padding: 10px 14px; border-left: 3px solid var(--border); background: var(--bg-card); }
+    .workshop-note a { color: var(--navy); font-weight: bold; text-decoration: none; }
+    .sources-box { font-family: Arial, sans-serif; font-size: 0.84rem; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border); padding: 15px; border-radius: 6px; margin-top: 28px; }
+    .actions-bottom { margin: 32px 0 12px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    button.share-btn, a.btn-link { padding: 11px 16px; font-size: 0.88rem; font-family: Arial, sans-serif; font-weight: bold; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    button.share-btn, a.btn-primary { background: var(--navy); color: #FFF; border: 1.5px solid var(--navy); }
+    a.btn-link { background: var(--bg-card); color: var(--navy); border: 1.5px solid var(--navy); }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 42px; font-size: 0.9rem; color: var(--text-muted); }
+    .tools-box { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 4px solid var(--terracotta); border-radius: 6px; padding: 18px; margin-bottom: 20px; }
+    .copyright { font-size: 0.84rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="./" class="brand"><img src="favicon.png" alt="Emblema Ordo Humano"><span>Ordo Humano</span></a>
+      <nav class="nav-links">
+        <a href="./">Início</a>
+        <a href="vol3-mod1.html">Vol. 3 • Mód. 1</a>
+        <a href="vol3-mod2.html">Vol. 3 • Mód. 2</a>
+        <a href="vol3-mod3.html" class="active">Vol. 3 • Mód. 3</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <span class="step-label">Volume 3 • Pilar 3 de 3 — Técnica, Palavra e Legado</span>
+    <h1>Módulo 3 — O Uso Sábio da IA, a Palavra Honrada e o Descanso</h1>
+    <p class="lead">As ferramentas digitais ampliam a velocidade de cálculo e pesquisa como nunca antes na história. Contudo, velocidade sem direção não produz sabedoria — apenas acelera o erro quando falta discernimento humano.</p>
+    <div class="box"><strong>Princípio Fundamental:</strong> “Ordem interior no coração, serenidade no lar e honra no ofício: quando o ser humano governa a si mesmo e comanda suas ferramentas com retidão, toda obra torna-se serviço e paz.”</div>
+    <h2>1. As Quatro Fronteiras de Comando Humano Sobre as Máquinas e a IA</h2>
+    <p>Para governar a técnica sem entregar a própria inteligência nem atrofiar a capacidade de pensar, aplique quatro fronteiras claras em qualquer profissão ou estudo:</p>
+    <table class="data-table">
+      <tr><th>Fronteira de Governo</th><th>Regra Prática de Comando Humano</th></tr>
+      <tr><td><strong>1. Rascunho Próprio Primeiro</strong></td><td>Nunca peça à máquina para pensar em seu lugar. Escreva primeiro no papel o próprio objetivo, a estrutura e as ideias principais antes de qualquer consulta digital.</td></tr>
+      <tr><td><strong>2. Auditoria de Fatos</strong></td><td>Sistemas estatísticos geram respostas plausíveis, mas podem inventar dados ou citações. Conferir cada número e fonte original é dever intransferível do autor.</td></tr>
+      <tr><td><strong>3. Guarda do Ofício Manual</strong></td><td>Mantenha habilidades concretas que não dependem de energia elétrica ou conexão: cálculo mental, escrita à mão, leitura de livros físicos e trabalho manual.</td></tr>
+      <tr><td><strong>4. Responsabilidade Moral</strong></td><td>Nenhuma máquina assina um contrato, responde perante a lei nem assume culpa diante de um cliente ou familiar. O ser humano responde integralmente pela obra.</td></tr>
+    </table>
+    <h2>2. O Juízo Livre Diante do Ruído e a Palavra Honrada</h2>
+    <ul>
+      <li><strong>Primeiro a Obra, Depois as Mensagens:</strong> Dedique a primeira hora produtiva do dia à tarefa principal antes de abrir caixas de entrada ou redes sociais. Jamais tome decisões sérias sob pressão de notificações urgentes.</li>
+      <li><strong>Sim Claro e Não Firme:</strong> Evite promessas vagas como “vou ver se consigo”. Alinhe o que pensa, diz e entrega, assumindo e reparando imediatamente qualquer falha sem desculpas.</li>
+      <li><strong>Coerência Entre Trabalho e Casa:</strong> Nunca entregue toda a sua paciência e cortesia aos clientes de fora deixando apenas irritação e pressa para a própria família.</li>
+    </ul>
+    <div class="box"><strong>Nota de Acolhimento:</strong> “A reputação mais sólida que alguém pode construir não está em títulos na parede, mas na certeza tranquila que os outros têm: ‘Se ele disse que vai fazer, está feito.’”</div>
+    <h2>3. O Ciclo Justo Entre Obra e Descanso</h2>
+    <p>O trabalho dignifica o ser humano, mas o excesso ininterrupto sem repouso transforma o ofício em escravidão e adoece o convívio familiar:</p>
+    <table class="data-table">
+      <tr><th>Escala de Repouso</th><th>Prática de Restauração Física e Mental</th></tr>
+      <tr><td><strong>Pausas Breves</strong></td><td>Intercalar blocos intensos de trabalho com cinco minutos de caminhada, água fresca e olhar distante das telas.</td></tr>
+      <tr><td><strong>Descanso Diário</strong></td><td>Encerrar o expediente em horário definido, desligar telas uma hora antes de dormir e respeitar o sono noturno.</td></tr>
+      <tr><td><strong>Descanso Semanal</strong></td><td>Reservar um dia inteiro da semana livre de cobranças profissionais e tarefas acumuladas, dedicado à família, à leitura e ao silêncio.</td></tr>
+    </table>
+    <div class="exam-box">
+      <h3>Espelho de Autoexame</h3>
+      <ul>
+        <li>Se a tela desligasse agora, eu saberia executar e defender este trabalho com as minhas próprias mãos e mente?</li>
+        <li>Se meus filhos ou aprendizes observarem em silêncio o meu modo de trabalhar, lidar com erros e descansar nesta semana, que lição aprenderão pelo meu exemplo?</li>
+      </ul>
+    </div>
+    <p class="workshop-note"><em>Aplicação no Papel (Capítulo 4 do Vol. 3):</em> Preencha à mão a <strong>Matriz de Auditoria de IA</strong>, a <strong>Ficha Semanal de Governo do Ofício</strong> e recorte os <strong>Cartões de Bolso</strong> no caderno imprimível A4 (32 págs. + Caderno de Campo Bônus). <a href="#comprar" class="link-v3-eduzz" target="_blank" rel="noopener noreferrer">Adquirir Volume 3 (Eduzz) →</a></p>
+    <div class="box">
+      <strong>Prática Diária Gratuita (15 minutos hoje):</strong> Proteja amanhã a primeira hora produtiva do dia para a tarefa principal antes de abrir mensagens, defina o horário exato de encerrar o expediente e escreva no papel o rascunho próprio antes de consultar qualquer IA.
+    </div>
+    <div class="sources-box">
+      <strong>Referência da Obra Aberta:</strong> Capítulo 4 de <em>O Ofício e a Ordem: O Governo da Técnica e da Obra</em> (Volume 3 • Ordo Humano).
+    </div>
+    <div class="actions-bottom">
+      <a href="vol3-mod2.html" class="btn-link">← Módulo 2</a>
+      <button type="button" class="share-btn" onclick="compartirV3M3(this)"><span>Compartilhar Módulo 3</span></button>
+      <a href="#comprar" class="btn-link btn-primary link-v3-eduzz" target="_blank" rel="noopener noreferrer">Adquirir Caderno A4 →</a>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="tools-box">
+        <p><strong>Do Estudo à Prática no Papel (Capítulo 4 + Caderno de Campo Bônus):</strong> Imprima e preencha à mão o <em>Guia de 60 Segundos Diante do Erro</em>, o <em>Roteiro de 90 Dias para Nova Habilidade</em> e os <em>Cartões de Bolso dos 4 Degraus e 5 Pilares</em> no caderno A4 <strong>O Ofício e a Ordem (32 Págs. + Bônus 8º Dia)</strong>.</p>
+        <a href="#comprar" class="btn-link link-v3-eduzz" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Adquirir Volume 3 (Eduzz) →</a>
+      </div>
+      <p class="copyright">© 2026 Ordo Humano — Sabedoria Prática para a Ordem Interior e Familiar</p>
+      <p class="copyright" style="margin-top: 6px;">Aviso Legal: Obra de caráter exclusivamente educativo, filosófico e de formação humana geral. Não substitui cursos técnicos regulamentados, conselhos profissionais, assessoria jurídica, contábil ou financeira.</p>
+    </div>
+  </footer>
+  <script>
+    const V3M3_URL = "ht" + "tps://ordohuman." + "git" + "hub.io/vol3-mod3.html";
+    const HOST_EDZ = "chk.ed" + "uzz" + ".com/";
+    const LINK_EDZ_V3 = "ht" + "tps://" + HOST_EDZ + "1W32P3XG92";
+    document.querySelectorAll(".link-v3-eduzz").forEach(el => { el.href = LINK_EDZ_V3; });
+    function compartirV3M3(btn) {
+      if (navigator.share) { navigator.share({ title: "Vol. 3 • Módulo 3 — O Uso Sábio da IA e a Palavra Honrada", url: V3M3_URL }).catch(() => {}); }
+      else { navigator.clipboard.writeText(V3M3_URL).then(() => { btn.querySelector("span").innerText = "Link copiado ✓"; }); }
+    }
+  </script>
+</body>
+</html>
