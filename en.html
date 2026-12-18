@@ -23,6 +23,8 @@
     const HOST_GR = "gum" + "road" + ".com/l/";
     const LINK_GUMROAD_VOL1 = PROTO + SUB + HOST_GR + "manual-en";
     const LINK_GUMROAD_VOL2 = PROTO + SUB + HOST_GR + "manual-vol2-en";
+    const LINK_GUMROAD_VOL3 = PROTO + SUB + HOST_GR + "manual-vol3-en";
+
     function criarMetaSeo(rel, href, hreflang) {
       const el = document.createElement("link");
       el.rel = rel;
@@ -60,7 +62,9 @@
       <div class="pedagogy-note"><strong>Welcome Note:</strong> “No one can transmit an order they have not yet established within themselves.” Explore the open studies freely below before discovering the printable workbooks.</div>
       <div class="hero-actions">
         <a href="#volume-1" class="btn-secondary">Volume 1 • Inner Order</a>
-        <a href="#volume-2" class="btn-primary">Volume 2 • Breath &amp; Order</a>
+<a href="#volume-2" class="btn-secondary">Volume 2 • Breath &amp; Order</a>
+<a href="#volume-3" class="btn-primary">Volume 3 • Craft &amp; Order</a>
+
       </div>
     </div>
     <section id="volume-1">
@@ -115,7 +119,7 @@
       </div>
     </section>
 
-    <section id="volume-2" style="border-bottom: none;">
+    <section id="volume-2">
       <h2>2. Volume 2 — The Breath &amp; The Order: From Origin to Wisdom</h2>
       <p class="section-lead">Quiet biological and household laws guiding life from the womb through childhood, youth, and adult priorities:</p>
       <div class="card">
@@ -157,17 +161,63 @@
         </div>
       </div>
     </section>
+        <section id="volume-3" style="border-bottom: none;">
+      <h2>3. Volume 3 — The Craft &amp; The Order: Governing Technique and Work</h2>
+      <p class="section-lead">Four steps of maturity at work, five pillars of execution, and human judgment above machines and AI:</p>
+      <div class="card">
+        <span class="step-badge">Volume 3 • Pillar 1</span>
+        <h3>Judgment Before the Tool &amp; Workbench</h3>
+        <ul>
+          <li><strong>External Order:</strong> Clean desk, ten-minute early buffer, and careful stewardship of every instrument.</li>
+          <li><strong>The 5 Pillars:</strong> Preparation, exact measure, single-focus rhythm, waste-free work, and thorough review.</li>
+        </ul>
+        <a href="vol3-mod1-en.html" class="card-link">Read Vol. 3 Module 1 &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="step-badge">Volume 3 • Pillar 2</span>
+        <h3>The Four H's at Work &amp; Sober Goods</h3>
+        <ul>
+          <li><strong>Character Order:</strong> Technical humility, honesty in delivery, humanity in leadership, and method-based skill.</li>
+          <li><strong>Sobriety:</strong> Spending below income, 48-hour waiting rule, and investing in tools before luxury.</li>
+        </ul>
+        <a href="vol3-mod2-en.html" class="card-link">Read Vol. 3 Module 2 &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="step-badge">Volume 3 • Pillar 3</span>
+        <h3>Command Over Machines, Word &amp; Rest</h3>
+        <ul>
+          <li><strong>Human Command:</strong> Paper draft before AI, fact verification, and non-transferable moral duty.</li>
+          <li><strong>Word &amp; Rest:</strong> Clear yes or no, prompt repair of mistakes, and a full weekly day of rest.</li>
+        </ul>
+        <a href="vol3-mod3-en.html" class="card-link">Read Vol. 3 Module 3 &rarr;</a>
+      </div>
+      <div class="manual-showcase" id="manual-vol3-en" style="margin-top: 24px;">
+        <img src="banner-vol3-en.jpg" alt="Volume 3 Workbook — The Craft and the Order" class="banner-img">
+        <h3>Volume 3: The Craft and the Order — Governing Technique and Work</h3>
+        <p>32 printable A4 pages with workbench sheets, 5-pillar control charts, conduct audits, and cut-out pocket cards.</p>
+        <div class="bonus-strip"><strong>Day 8 Bonus:</strong> Craftsman's Field Notebook (8 pages) with AI Audit Matrix, 10-Point Checklist, and 60-Second Error Guide.</div>
+        <div style="text-align: center; margin-top: 18px;">
+          <span class="step-badge">Volume 3 • International Edition</span>
+          <div style="font-size: 1.4rem; font-weight: bold; color: var(--navy); margin: 4px 0 10px;">US$ 17</div>
+          <a href="#comprar" id="btn-gumroad-vol3" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; max-width: 320px;">Get Volume 3 (Gumroad)</a>
+        </div>
+      </div>
+    </section>
+
   </main>
-  <footer>
+    <footer>
     <div class="container">
       <p><strong>Ordo Humano</strong> — Practical Wisdom for Inner and Family Order</p>
-      <p style="margin-top: 6px;">Official Site: <a id="link-en-footer" href="en.html"></a> &bull; Support: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
-      <p class="legal-note">Legal Notice: Educational and family-formation work; does not replace medical, obstetric, pediatric, or psychological care.</p>
+      <p style="margin-top: 6px;">Official Site: <a id="link-en-footer" href="en.html">ordohuman .github.io</a> &bull; Support: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
+      <p class="legal-note">Legal Notice: Work of an exclusively educational, philosophical, and general human-formation character. It does not replace regulated technical courses, professional boards, legal, accounting, or financial advice, nor medical or psychological care.</p>
     </div>
   </footer>
+
   <script>
     document.getElementById("btn-gumroad-vol1").href = LINK_GUMROAD_VOL1;
     document.getElementById("btn-gumroad-vol2").href = LINK_GUMROAD_VOL2;
+    document.getElementById("btn-gumroad-vol3").href = LINK_GUMROAD_VOL3;
+
     const fEn = document.getElementById("link-en-footer");
     fEn.href = DOMINIO_OFICIAL;
     fEn.textContent = DOMINIO_OFICIAL;
