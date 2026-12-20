@@ -24,6 +24,7 @@
     const LINK_GUMROAD_VOL1 = PROTO + SUB + HOST_GR + "manual-en";
     const LINK_GUMROAD_VOL2 = PROTO + SUB + HOST_GR + "manual-vol2-en";
     const LINK_GUMROAD_VOL3 = PROTO + SUB + HOST_GR + "manual-vol3-en";
+    const LINK_GUMROAD_SINAL = PROTO + SUB + HOST_GR + "sinal-en";
 
     function criarMetaSeo(rel, href, hreflang) {
       const el = document.createElement("link");
@@ -58,11 +59,21 @@
       <img src="favicon.png" alt="Ordo Humano Symbol" class="hero-emblem">
       <div class="eyebrow">Open Work of Human Formation</div>
       <h1>Order Begins Within: Mental Clarity and Home Governance</h1>
-      <p class="subtitle">A quiet, open space of study to reclaim your attention, understand human temperaments, and lead your household with calm authority.</p>
-      <div class="pedagogy-note"><strong>Welcome Note:</strong> “No one can transmit an order they have not yet established within themselves.” Explore the open studies freely below before discovering the printable workbooks.</div>
+            <div class="pedagogy-note">
+        <strong>Order and limit so that life may flourish:</strong> “No one can transmit an order they have not yet established within themselves.”<br><br>
+        <em>Observe quietly before moving forward:</em><br>
+        &bull; Is your attention under your own command—or pulled every minute by screens and urgencies?<br>
+        &bull; Does your home hold a calm rhythm—or put out fires between exhaustion and reaction?<br>
+        &bull; At work, do you govern your tools—or simply chase after them?<br><br>
+        Explore the open studies freely below before discovering the printable and digital A4 workbooks.
+      </div>
       <div class="hero-actions">
-        <a href="#volume-1" class="btn-secondary">Volume 1 • Inner Order</a>
-<a href="#volume-2" class="btn-secondary">Volume 2 • Breath &amp; Order</a>
+        <a href="#volume-1" class="btn-secondary">1. Inner Order</a>
+        <a href="#volume-2" class="btn-secondary">2. Breath &amp; Order</a>
+        <a href="#volume-3" class="btn-secondary">3. Craft &amp; Order</a>
+        <a href="#signal-order" class="btn-primary">4. Signal &amp; Order</a>
+      </div>
+
 <a href="#volume-3" class="btn-primary">Volume 3 • Craft &amp; Order</a>
 
       </div>
@@ -161,7 +172,7 @@
         </div>
       </div>
     </section>
-        <section id="volume-3" style="border-bottom: none;">
+        <section id="volume-3">
       <h2>3. Volume 3 — The Craft &amp; The Order: Governing Technique and Work</h2>
       <p class="section-lead">Four steps of maturity at work, five pillars of execution, and human judgment above machines and AI:</p>
       <div class="card">
@@ -203,6 +214,31 @@
         </div>
       </div>
     </section>
+    <section id="signal-order" style="border-bottom: none;">
+      <h2>4. The Signal &amp; The Order: Closing the Equation</h2>
+      <p class="section-lead">Order and limit so that life may flourish — unhurried synthesis of mind, home, and craft:</p>
+      <div class="card" style="border-left-color: var(--terracotta);">
+        <span class="step-badge">Collection Synthesis &bull; Shareable Summary</span>
+        <h3>How the Four Layers Work Together</h3>
+        <table class="sample-table">
+          <tr><th>Layer</th><th>What It Orders in Practice</th></tr>
+          <tr><td><strong>Vol. 1 &bull; Inner Order</strong></td><td>Governs attention, calms temperaments, and sets clear table and screen limits.</td></tr>
+          <tr><td><strong>Vol. 2 &bull; Breath &amp; Order</strong></td><td>Protects life from origin, guards childhood senses, and orders the 5 adult spheres.</td></tr>
+          <tr><td><strong>Vol. 3 &bull; Craft &amp; Order</strong></td><td>Places human judgment above tools and AI, honors spoken word, and protects rest.</td></tr>
+          <tr><td><strong>Closing &bull; Signal &amp; Order</strong></td><td>Cleans the chain <em>Hearing &rarr; Sight &rarr; Mind &rarr; Action</em>, ends blame-shifting, and realigns conduct with Origin.</td></tr>
+        </table>
+      </div>
+      <div class="manual-showcase" id="manual-sinal-en" style="margin-top: 24px;">
+        <img src="banner-sinal-en.jpg" alt="The Signal and the Order — 12-Page A4 Workbook" class="banner-img">
+        <h3>The Signal and the Order: The Anatomy of Conduct and the Return to Origin</h3>
+        <p>12 printable and digital A4 pages (clean layout for tablet, computer, or paper) on quieting horizontal screen noise, ending blame-shifting, a 7-Day Practical Protocol, and 4 cut-out pocket cards.</p>
+        <div style="text-align: center; margin-top: 18px;">
+          <span class="step-badge">Closing Edition &bull; Accessible Entry Point</span>
+          <div style="font-size: 1.4rem; font-weight: bold; color: var(--navy); margin: 4px 0 10px;">US$ 7</div>
+          <a href="#signal-order" id="btn-gumroad-sinal" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; max-width: 320px;">Explore Workbook (12 A4 Pages)</a>
+        </div>
+      </div>
+    </section>
 
   </main>
     <footer>
@@ -217,10 +253,14 @@
     document.getElementById("btn-gumroad-vol1").href = LINK_GUMROAD_VOL1;
     document.getElementById("btn-gumroad-vol2").href = LINK_GUMROAD_VOL2;
     document.getElementById("btn-gumroad-vol3").href = LINK_GUMROAD_VOL3;
+    document.getElementById("btn-gumroad-sinal").href = LINK_GUMROAD_SINAL;
 
     const fEn = document.getElementById("link-en-footer");
     fEn.href = DOMINIO_OFICIAL;
     fEn.textContent = DOMINIO_OFICIAL;
+        fEn.href = DOMINIO_OFICIAL + "en.html";
+    fEn.textContent = DOMINIO_OFICIAL + "en.html";
+
   </script>
 </body>
 </html>
