@@ -25,6 +25,7 @@
     const LINK_GUMROAD_V2 = PROTO + SUB + HOST_GR + "manual-vol2-es";
     const LINK_GUMROAD_V3 = PROTO + SUB + HOST_GR + "manual-vol3-es";
     const LINK_GUMROAD_SINAL = PROTO + SUB + HOST_GR + "sinal-es";
+    const LINK_GUMROAD_COLECAO = ""; // cole aqui o link da Coleção
 
 
     function criarMetaSeo(rel, href, hreflang) {
@@ -85,6 +86,7 @@
     .bonus-strip { background: var(--bg-sand); border-left: 4px solid var(--terracotta); padding: 14px; margin: 14px 0; font-size: 0.9rem; }
     footer { padding: 26px 0 40px; font-size: 0.86rem; color: var(--text-muted); text-align: center; }
     footer a { color: var(--navy); font-weight: bold; text-decoration: none; }
+  .checkout-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}.checkout-card{border:1px solid var(--border);background:var(--bg-paper);padding:16px;border-radius:6px;text-align:center}.checkout-card .price{font-size:1.4rem;font-weight:bold;color:var(--navy);margin:4px 0 10px}.contemplative-pause{margin:48px 0 20px;padding-top:32px;border-top:1px solid var(--border)}
   </style>
 </head>
 <body>
@@ -279,6 +281,36 @@
           <a href="#senal-orden" id="btn-gumroad-sinal" target="_blank" rel="noopener noreferrer" class="btn-primary">Obtener en Gumroad →</a>
         </div>
       </div>
+
+      <div class="contemplative-pause">
+        <h2>Una pausa antes de reunir la obra</h2>
+        <p class="section-lead">Has pasado por la atención, el hogar y el oficio. Orden y límite para que haya vida: observa cuál pide cuidado primero.</p>
+      </div>
+      <div class="pedagogy-note">
+        <strong>Cómo recorrer esta obra</strong><br><br>
+        <strong>1. Lee en silencio.</strong> Empieza por los estudios abiertos de esta página, uno a la vez.<br>
+        <strong>2. Escribe en papel.</strong> Lleva la lectura a las fichas A4 y observa tu propia casa.<br>
+        <strong>3. Practica en el hogar.</strong> Elige un límite, fija una fecha y sostenlo con calma.<br>
+        <br><em>Nada necesita hacerse de una vez. Abajo está la obra reunida, para quien desea tener todo el camino en sus manos.</em>
+      </div>
+      <div class="manual-showcase" id="coleccion-es" style="margin-top: 24px;">
+        <span class="step-badge">Obra Completa &bull; Ecuación de la Balanza Justa</span>
+        <h3>Colección Completa Ordo Humano (4 Volúmenes + 3 Kits)</h3>
+        <p><strong>7 archivos PDF A4 separados, numerados del 01 al 07 (132 páginas inmediatas)</strong>, en formato digital e imprimible, sin esperar al 8.º día para los bonos.</p>
+        <div class="bonus-strip">
+          <strong>Proporción de la Obra Reunida:</strong><br>
+          &bull; 4 Volúmenes + 3 Kits, valores individuales: <strong>US$ 52 (3 × US$ 15 + US$ 7)</strong><br>
+          &bull; Colección Completa, obra reunida con entrega inmediata: <strong>US$ 33</strong> (diferencia de <strong>US$ 19</strong>)
+        </div>
+        <div class="checkout-grid">
+          <div class="checkout-card">
+            <span class="step-badge">Colección Completa &bull; 7 PDF A4 (132 págs.)</span>
+            <div class="price">US$ 33</div>
+            <p style="font-size:.82rem; margin-bottom:10px;">7 archivos PDF A4 separados (01 al 07) &bull; 132 páginas inmediatas &bull; vía <strong>Gumroad</strong></p>
+            <a href="#coleccion-es" id="btn-gumroad-colecao" target="_blank" rel="noopener noreferrer" class="btn-primary">Obtener en Gumroad →</a>
+          </div>
+        </div>
+      </div>
     </section>
 
   </main>
@@ -299,6 +331,7 @@
     document.getElementById("btn-gumroad-v2").href = LINK_GUMROAD_V2;
     document.getElementById("btn-gumroad-v3").href = LINK_GUMROAD_V3;
     document.getElementById("btn-gumroad-sinal").href = LINK_GUMROAD_SINAL;
+    if (LINK_GUMROAD_COLECAO) document.getElementById("btn-gumroad-colecao").href = LINK_GUMROAD_COLECAO;
 
     const fEs = document.getElementById("link-es-footer");
     fEs.href = DOMINIO_OFICIAL + "es.html";
