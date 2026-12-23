@@ -49,6 +49,27 @@
     footer { border-top: 1px solid var(--border); padding: 28px 0 42px; font-size: 0.9rem; color: var(--text-muted); }
     .tools-box { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 4px solid var(--terracotta); border-radius: 6px; padding: 18px; margin-bottom: 20px; }
     .copyright { font-size: 0.84rem; text-align: center; }
+
+    body { line-height: 1.65; }
+    .container { width: min(100%, 65ch); max-width: 65ch; padding-inline: clamp(.75rem, 4vw, 1.25rem); }
+    main { padding-block: clamp(2rem, 5vw, 3rem); }
+    h1 { font-size: clamp(1.65rem, 5vw, 2.2rem); }
+    h2 { font-size: clamp(1.25rem, 3.5vw, 1.55rem); line-height: 1.3; }
+    nav.nav-links a { min-height: 44px; display: inline-flex; align-items: center; }
+    .module-navigation { display: flex; justify-content: space-between; align-items: stretch; gap: .75rem; margin: 2rem 0 1.25rem; }
+    .module-navigation a { display: inline-flex; flex: 1 1 50%; align-items: center; min-height: 44px; padding: .65rem .9rem; border: 1.5px solid var(--navy); border-radius: 5px; font: 700 .9rem Arial, sans-serif; line-height: 1.35; text-decoration: none; }
+    .module-navigation .module-nav-previous { justify-content: flex-start; background: var(--bg-card); color: var(--navy); }
+    .module-navigation .module-nav-next { justify-content: flex-end; text-align: right; background: var(--terracotta); color: #FFF; border-color: var(--terracotta); border-bottom: 3px solid #63271C; box-shadow: 0 2px 6px rgba(27,54,93,.14); }
+    .module-share-bridge { margin: 0 auto 2rem; text-align: center; }
+    .service-bridge p { margin-bottom: .75rem; }
+    .share-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .65rem 1rem; border: 1.5px solid var(--navy); border-bottom: 3px solid var(--terracotta); border-radius: 5px; background: var(--bg-card); color: var(--navy); font: 700 .92rem Arial, sans-serif; cursor: pointer; }
+    .share-button svg { width: 20px; height: 20px; fill: none; stroke: var(--navy); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .share-button svg circle:last-child { fill: var(--terracotta); stroke: var(--terracotta); }
+    .share-status { min-height: 1.5em; margin: .4rem 0 0; color: var(--text-muted); font-size: .88rem; }
+    .final-bridge { margin: 2rem 0 1rem; padding: clamp(1rem, 3vw, 1.35rem); background: var(--bg-sand); border: 1px solid var(--terracotta); border-top: 4px solid var(--terracotta); border-radius: 6px; }
+    .final-bridge p { margin-bottom: 1rem; color: var(--text-muted); }
+    .final-bridge .btn-primary { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1rem; background: var(--terracotta); color: #FFF; border: 1.5px solid var(--terracotta); border-bottom: 3px solid #63271C; border-radius: 5px; box-shadow: 0 2px 6px rgba(27,54,93,.14); font: 700 .9rem Arial, sans-serif; text-align: center; text-decoration: none; }
+    @media (max-width: 360px) { .module-navigation { flex-direction: column; } .module-navigation a { flex-basis: auto; } }
   </style>
 </head>
 <body>
@@ -100,25 +121,31 @@
         <li>Do you know the predominant temperament of each person in your household so you can adapt the way you communicate?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Paper Application Note:</em> If you wish to diagnose temperaments and apply calm-authority scripts without yelling, this study is part of <strong>Chapters 2 and 4 of the 30-Day Practical Manual</strong>. <a href="https://gumroad.com" class="link-gumroad-v1" target="_blank" rel="noopener noreferrer">Explore the printable workbook &rarr;</a></p>
     <div class="box">
       <strong>Free Daily Practice (15 minutes as a family):</strong> Establish the <em>Screen-Free Table Rule</em> today during at least one meal. Leave all devices in another room, ask one open question about each person's day, and practice unhurried, attentive listening.
     </div>
     <div class="sources-box">
       <strong>Historical, Psychological, and Pedagogical References:</strong> Hippocrates &amp; Galen (the four temperaments); Developmental Psychology and Classical Depth Psychology (psychic structure and the formative role of boundaries); Dorothy Sayers (<em>The Lost Tools of Learning</em>).
     </div>
-    <div class="actions-bottom">
-      <a href="modulo2-en.html" class="btn-link">&larr; Module 2</a>
-      <button type="button" class="share-btn" onclick="shareM3(this)"><span>Share Module 3</span></button>
-      <a href="en.html" class="btn-link btn-primary">Back to Home</a>
+    <div class="module-navigation" aria-label="Module navigation">
+      <a href="modulo2-en.html" class="module-nav-previous">← Previous Module</a>
+      <a href="en.html" class="module-nav-next">Finish and Return Home →</a>
     </div>
+    <aside class="bridge-card service-bridge module-share-bridge">
+      <p>If this study brought you clarity, share it with someone who could use this rhythm.</p>
+      <button type="button" class="share-button" data-share-title="Ordo Humano — Module 3" data-share-text="If this study brought you clarity, share it with someone who could use this rhythm." data-share-url="modulo3-en.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
+        Share
+      </button>
+      <p class="share-status" aria-live="polite"></p>
+    </aside>
   </main>
   <footer>
     <div class="container">
-      <div class="tools-box">
-        <p><strong>From Study to Practice on Paper (Chapters 2 &amp; 4 of the Manual):</strong> To apply this method daily with the <em>Four Temperaments Diagnostic Matrix</em>, <em>Calm Authority Scripts</em>, and <em>Cut-Out Pocket Cards</em> ready in A4, explore the <strong>30-Day Practical Manual (32 Pages)</strong>.</p>
-        <a href="https://gumroad.com" class="btn-link link-gumroad-v1" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Explore the Practical Tool &rarr;</a>
-      </div>
+      <aside class="final-bridge">
+        <p>If it feels right to explore this knowledge further beyond the screen, the paper and digital A4 workbook below can accompany your daily practice at an unhurried pace.</p>
+        <a href="https://ordohuman.gumroad.com/l/manual-en" class="btn-primary" target="_blank" rel="noopener noreferrer">Get it on Gumroad →</a>
+      </aside>
       <p class="copyright">&copy; 2026 Ordo Humano &mdash; Practical Wisdom for Inner and Family Order</p>
     </div>
   </footer>
@@ -131,6 +158,49 @@
       if (navigator.share) { navigator.share({ title: "Module 3 — Inner Order and Temperaments", url: M3_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M3_URL).then(() => { btn.querySelector("span").innerText = "Link copied ✓"; }); }
     }
-  </script>
+
+    async function copiarLinkCompartilhavel(url) {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(url);
+        return;
+      }
+      const campo = document.createElement("textarea");
+      campo.value = url;
+      campo.setAttribute("readonly", "");
+      campo.style.position = "fixed";
+      campo.style.opacity = "0";
+      document.body.appendChild(campo);
+      campo.select();
+      const copiado = document.execCommand("copy");
+      campo.remove();
+      if (!copiado) throw new Error("Unable to copy the link.");
+    }
+
+    document.querySelectorAll(".share-button").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const status = button.parentElement.querySelector(".share-status");
+        const url = new URL(button.dataset.shareUrl, window.location.href).href;
+        const data = { title: button.dataset.shareTitle, text: button.dataset.shareText, url };
+        try {
+          if (navigator.share) {
+            await navigator.share(data);
+            status.textContent = "Thank you for sharing.";
+          } else {
+            await copiarLinkCompartilhavel(url);
+            status.textContent = "Link copied to share.";
+          }
+        } catch (error) {
+          if (error.name === "AbortError") return;
+          try {
+            await copiarLinkCompartilhavel(url);
+            status.textContent = "Link copied to share.";
+          } catch (copyError) {
+            status.textContent = "Unable to share. You can copy this page address.";
+            console.error(copyError);
+          }
+        }
+      });
+    });
+</script>
 </body>
 </html>

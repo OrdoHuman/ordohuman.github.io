@@ -49,6 +49,27 @@
     footer { border-top: 1px solid var(--border); padding: 28px 0 42px; font-size: 0.9rem; color: var(--text-muted); }
     .tools-box { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 4px solid var(--terracotta); border-radius: 6px; padding: 18px; margin-bottom: 20px; }
     .copyright { font-size: 0.84rem; text-align: center; }
+
+    body { line-height: 1.65; }
+    .container { width: min(100%, 65ch); max-width: 65ch; padding-inline: clamp(.75rem, 4vw, 1.25rem); }
+    main { padding-block: clamp(2rem, 5vw, 3rem); }
+    h1 { font-size: clamp(1.65rem, 5vw, 2.2rem); }
+    h2 { font-size: clamp(1.25rem, 3.5vw, 1.55rem); line-height: 1.3; }
+    nav.nav-links a { min-height: 44px; display: inline-flex; align-items: center; }
+    .module-navigation { display: flex; justify-content: space-between; align-items: stretch; gap: .75rem; margin: 2rem 0 1.25rem; }
+    .module-navigation a { display: inline-flex; flex: 1 1 50%; align-items: center; min-height: 44px; padding: .65rem .9rem; border: 1.5px solid var(--navy); border-radius: 5px; font: 700 .9rem Arial, sans-serif; line-height: 1.35; text-decoration: none; }
+    .module-navigation .module-nav-previous { justify-content: flex-start; background: var(--bg-card); color: var(--navy); }
+    .module-navigation .module-nav-next { justify-content: flex-end; text-align: right; background: var(--terracotta); color: #FFF; border-color: var(--terracotta); border-bottom: 3px solid #63271C; box-shadow: 0 2px 6px rgba(27,54,93,.14); }
+    .module-share-bridge { margin: 0 auto 2rem; text-align: center; }
+    .service-bridge p { margin-bottom: .75rem; }
+    .share-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .65rem 1rem; border: 1.5px solid var(--navy); border-bottom: 3px solid var(--terracotta); border-radius: 5px; background: var(--bg-card); color: var(--navy); font: 700 .92rem Arial, sans-serif; cursor: pointer; }
+    .share-button svg { width: 20px; height: 20px; fill: none; stroke: var(--navy); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .share-button svg circle:last-child { fill: var(--terracotta); stroke: var(--terracotta); }
+    .share-status { min-height: 1.5em; margin: .4rem 0 0; color: var(--text-muted); font-size: .88rem; }
+    .final-bridge { margin: 2rem 0 1rem; padding: clamp(1rem, 3vw, 1.35rem); background: var(--bg-sand); border: 1px solid var(--terracotta); border-top: 4px solid var(--terracotta); border-radius: 6px; }
+    .final-bridge p { margin-bottom: 1rem; color: var(--text-muted); }
+    .final-bridge .btn-primary { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1rem; background: var(--terracotta); color: #FFF; border: 1.5px solid var(--terracotta); border-bottom: 3px solid #63271C; border-radius: 5px; box-shadow: 0 2px 6px rgba(27,54,93,.14); font: 700 .9rem Arial, sans-serif; text-align: center; text-decoration: none; }
+    @media (max-width: 360px) { .module-navigation { flex-direction: column; } .module-navigation a { flex-basis: auto; } }
   </style>
 </head>
 <body>
@@ -102,25 +123,31 @@
         <li>¿Tu modo de trabajar facilita la vida de quienes dependen de tu servicio o crea dependencia y confusión alrededor?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Nota de Aplicación en Papel:</em> Para realizar una auditoría mensual de tu carácter y finanzas en papel, este estudio integra el <strong>Capítulo 3 del Cuaderno Práctico Volumen 3</strong> (32 páginas A4 imprimibles). <a href="#comprar" class="link-gr-v3-es" target="_blank" rel="noopener noreferrer">Conocer el cuaderno práctico →</a></p>
     <div class="box">
       <strong>Práctica Diaria Gratuita (15 minutos hoy):</strong> Identifica un plazo o acuerdo pendiente que necesite una conversación franca y comunícalo hoy mismo; luego aplica la regla de esperar 48 horas antes de tu próxima compra no esencial.
     </div>
     <div class="sources-box">
       <strong>Marco de Referencia:</strong> Colección Ordo Humano — Volumen 3: <em>El Oficio y el Orden: El Gobierno de la Técnica y de la Obra</em> (Capítulo 3) y <em>Cuaderno de Campo del Artífice</em> (Ruta Práctica en 5 Etapas Para Aprender Cualquier Habilidad).
     </div>
-    <div class="actions-bottom">
-      <a href="vol3-mod1-es.html" class="btn-link">← Módulo 1</a>
-      <button type="button" class="share-btn" onclick="compartirM2Es(this)"><span>Compartir Módulo 2</span></button>
-      <a href="vol3-mod3-es.html" class="btn-link btn-primary">Ir al Módulo 3 →</a>
+    <div class="module-navigation" aria-label="Navegación entre módulos">
+      <a href="vol3-mod1-es.html" class="module-nav-previous">← Volver al Módulo anterior</a>
+      <a href="vol3-mod3-es.html" class="module-nav-next">Avanzar al Módulo siguiente →</a>
     </div>
+    <aside class="bridge-card service-bridge module-share-bridge">
+      <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
+      <button type="button" class="share-button" data-share-title="Ordo Humano — Módulo 2" data-share-text="Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo." data-share-url="vol3-mod2-es.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
+        Compartir
+      </button>
+      <p class="share-status" aria-live="polite"></p>
+    </aside>
   </main>
   <footer>
     <div class="container">
-      <div class="tools-box">
-        <p><strong>Del Estudio a la Práctica en Papel (Capítulo 3):</strong> Para utilizar la <em>Ficha de Conducta Profesional y Las Cuatro H</em> y el <em>Plan de Dominio de Nueva Habilidad en 90 Días</em> listos para imprimir en A4, obtén el <strong>Volumen 3: El Oficio y el Orden (32 Págs. + Cuaderno de Campo de 8 Págs.)</strong>.</p>
-        <a href="#comprar" class="btn-link link-gr-v3-es" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Obtener Cuaderno Práctico (US$ 15) →</a>
-      </div>
+      <aside class="final-bridge">
+        <p>Y si te apetece profundizar y seguir aprendiendo fuera de las pantallas, reunimos abajo el cuaderno en papel y en formato digital A4 para acompañar tu práctica diaria con calma.</p>
+        <a href="https://ordohuman.gumroad.com/l/manual-vol3-es" class="btn-primary" target="_blank" rel="noopener noreferrer">Obtener en Gumroad →</a>
+      </aside>
       <p class="copyright">© 2026 Ordo Humano — Formación Humana y Orden Interior</p>
     </div>
   </footer>
@@ -132,6 +159,49 @@
       if (navigator.share) { navigator.share({ title: "Vol. 3 • Módulo 2: Las Cuatro H en el Trabajo y el Gobierno Justo de los Bienes", url: M2_ES_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(M2_ES_URL).then(() => { btn.querySelector("span").innerText = "Enlace copiado ✓"; }); }
     }
-  </script>
+
+    async function copiarLinkCompartilhavel(url) {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(url);
+        return;
+      }
+      const campo = document.createElement("textarea");
+      campo.value = url;
+      campo.setAttribute("readonly", "");
+      campo.style.position = "fixed";
+      campo.style.opacity = "0";
+      document.body.appendChild(campo);
+      campo.select();
+      const copiado = document.execCommand("copy");
+      campo.remove();
+      if (!copiado) throw new Error("Unable to copy the link.");
+    }
+
+    document.querySelectorAll(".share-button").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const status = button.parentElement.querySelector(".share-status");
+        const url = new URL(button.dataset.shareUrl, window.location.href).href;
+        const data = { title: button.dataset.shareTitle, text: button.dataset.shareText, url };
+        try {
+          if (navigator.share) {
+            await navigator.share(data);
+            status.textContent = "Gracias por compartir.";
+          } else {
+            await copiarLinkCompartilhavel(url);
+            status.textContent = "Enlace copiado para compartir.";
+          }
+        } catch (error) {
+          if (error.name === "AbortError") return;
+          try {
+            await copiarLinkCompartilhavel(url);
+            status.textContent = "Enlace copiado para compartir.";
+          } catch (copyError) {
+            status.textContent = "No se pudo compartir. Puedes copiar la dirección de esta página.";
+            console.error(copyError);
+          }
+        }
+      });
+    });
+</script>
 </body>
 </html>
