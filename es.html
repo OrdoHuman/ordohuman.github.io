@@ -168,8 +168,8 @@
         </table>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 1" data-share-text="Un estudio abierto sobre el orden interior y la atención." data-share-url="#volumen-1">
+        <p>¡Hola! Estaba leyendo este estudio gratuito sobre cómo empezar a ordenar la vida por dentro, con calma y claridad. Es una lectura ligera y sin prisa — te lo comparto:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 1" data-share-text="¡Hola! Estaba leyendo este estudio gratuito sobre cómo empezar a ordenar la vida por dentro, con calma y claridad. Es una lectura ligera y sin prisa — te lo comparto:" data-share-url="#volumen-1">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Compartir
         </button>
@@ -216,8 +216,8 @@
         <a href="vol2-mod3-es.html" class="card-link">Estudiar Módulo 3 Completo →</a>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 2" data-share-text="Un estudio abierto sobre los ritmos de la vida y la familia." data-share-url="#volumen-2">
+        <p>¡Hola! Me acordé de ti al leer esta guía gratuita sobre atención, descanso mental y ritmo diario entre tantas pantallas. Para leer con tranquilidad:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 2" data-share-text="¡Hola! Me acordé de ti al leer esta guía gratuita sobre atención, descanso mental y ritmo diario entre tantas pantallas. Para leer con tranquilidad:" data-share-url="#volumen-2">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Compartir
         </button>
@@ -269,8 +269,8 @@
         <a href="vol3-mod3-es.html" class="card-link">Estudiar Módulo 3 Completo →</a>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 3" data-share-text="Un estudio abierto sobre la atención, el trabajo y el uso consciente de las herramientas." data-share-url="#volumen-3">
+        <p>¡Hola! Te comparto este estudio gratuito sobre trabajar con medida justa, enfoque y serenidad, sin agotamiento. Una lectura clara y práctica:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 3" data-share-text="¡Hola! Te comparto este estudio gratuito sobre trabajar con medida justa, enfoque y serenidad, sin agotamiento. Una lectura clara y práctica:" data-share-url="#volumen-3">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Compartir
         </button>
@@ -305,8 +305,8 @@
         </table>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 4" data-share-text="Una síntesis sobre la atención, las decisiones y la acción cotidiana." data-share-url="#senal-orden">
+        <p>¡Hola! Estaba leyendo esta síntesis gratuita sobre cómo mantener la constancia y la claridad en el día a día. Una lectura breve y acogedora — aquí queda la invitación:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 4" data-share-text="¡Hola! Estaba leyendo esta síntesis gratuita sobre cómo mantener la constancia y la claridad en el día a día. Una lectura breve y acogedora — aquí queda la invitación:" data-share-url="#senal-orden">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Compartir
         </button>
@@ -377,13 +377,13 @@
     fEs.href = DOMINIO_OFICIAL + "es.html";
     fEs.textContent = DOMINIO_OFICIAL + "es.html";
 
-    async function copiarEnlace(url) {
+    async function copiarEnlace(text) {
       if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(url);
+        await navigator.clipboard.writeText(text);
         return;
       }
       const campo = document.createElement("textarea");
-      campo.value = url;
+      campo.value = text;
       campo.setAttribute("readonly", "");
       campo.style.position = "fixed";
       campo.style.opacity = "0";
@@ -404,13 +404,13 @@
             await navigator.share(datos);
             status.textContent = "Gracias por compartir.";
           } else {
-            await copiarEnlace(url);
+            await copiarEnlace(`${datos.text}\n${url}`);
             status.textContent = "Enlace copiado para compartir.";
           }
         } catch (error) {
           if (error.name === "AbortError") return;
           try {
-            await copiarEnlace(url);
+            await copiarEnlace(`${datos.text}\n${url}`);
             status.textContent = "Enlace copiado para compartir.";
           } catch (errorDeCopia) {
             status.textContent = "No se pudo compartir. Puedes copiar la dirección de esta página.";

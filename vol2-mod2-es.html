@@ -138,8 +138,8 @@
       <a href="vol2-mod3-es.html" class="module-nav-next">Siguiente Módulo →</a>
     </div>
     <aside class="bridge-card service-bridge module-share-bridge">
-      <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
-      <button type="button" class="share-button" data-share-title="Ordo Humano — Módulo 2" data-share-text="Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo." data-share-url="vol2-mod2-es.html">
+      <p>¡Hola! Estaba leyendo este capítulo gratuito sobre La Guarda de la Mente en Formación (0 a 21 Años) y me acordé de ti. Es una lectura didáctica, serena y a tu propio ritmo. Te la comparto aquí:</p>
+      <button type="button" class="share-button" data-share-title="Ordo Humano — Módulo 2" data-share-text="¡Hola! Estaba leyendo este capítulo gratuito sobre La Guarda de la Mente en Formación (0 a 21 Años) y me acordé de ti. Es una lectura didáctica, serena y a tu propio ritmo. Te la comparto aquí:" data-share-url="vol2-mod2-es.html">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
         Compartir
       </button>
@@ -166,13 +166,13 @@
       else { navigator.clipboard.writeText(V2M2_URL).then(() => { btn.querySelector("span").innerText = "Enlace copiado ✓"; }); }
     }
 
-    async function copiarLinkCompartilhavel(url) {
+    async function copiarLinkCompartilhavel(text) {
       if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(url);
+        await navigator.clipboard.writeText(text);
         return;
       }
       const campo = document.createElement("textarea");
-      campo.value = url;
+      campo.value = text;
       campo.setAttribute("readonly", "");
       campo.style.position = "fixed";
       campo.style.opacity = "0";
@@ -193,13 +193,13 @@
             await navigator.share(data);
             status.textContent = "Gracias por compartir.";
           } else {
-            await copiarLinkCompartilhavel(url);
+            await copiarLinkCompartilhavel(`${data.text}\n${url}`);
             status.textContent = "Enlace copiado para compartir.";
           }
         } catch (error) {
           if (error.name === "AbortError") return;
           try {
-            await copiarLinkCompartilhavel(url);
+            await copiarLinkCompartilhavel(`${data.text}\n${url}`);
             status.textContent = "Enlace copiado para compartir.";
           } catch (copyError) {
             status.textContent = "No se pudo compartir. Puedes copiar la dirección de esta página.";
