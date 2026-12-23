@@ -87,6 +87,8 @@
     footer { padding: 26px 0 40px; font-size: 0.86rem; color: var(--text-muted); text-align: center; }
     footer a { color: var(--navy); font-weight: bold; text-decoration: none; }
   .checkout-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}.checkout-card{border:1px solid var(--border);background:var(--bg-paper);padding:16px;border-radius:6px;text-align:center}.checkout-card .price{font-size:1.4rem;font-weight:bold;color:var(--navy);margin:4px 0 10px}.contemplative-pause{margin:48px 0 20px;padding-top:32px;border-top:1px solid var(--border)}
+    body{line-height:1.65}.container{width:min(100%,65ch);max-width:65ch;padding-inline:clamp(.75rem,4vw,1.25rem)}.hero{padding-block:clamp(2rem,6vw,3rem)}section{padding-block:clamp(2.25rem,6vw,3.5rem)}h1{font-size:clamp(1.65rem,5vw,2.2rem)}h2{font-size:clamp(1.25rem,3.5vw,1.55rem);line-height:1.3}.welcome-message{max-width:65ch;margin-bottom:1rem;color:var(--text-muted)}.btn-primary,.btn-secondary{min-height:44px}.btn-primary{min-width:0;max-width:100%}.card-link{display:inline-flex;align-items:center;min-height:44px}.hero-actions .btn-secondary{min-height:68px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.1rem}.nav-step{font-size:.78rem;font-weight:normal;color:var(--text-muted);letter-spacing:normal;text-transform:none}.bridge-card{max-width:65ch;padding:clamp(1rem,3vw,1.35rem);margin:1.4rem 0;background:var(--bg-sand);border-left:4px solid var(--terracotta);border-radius:4px}.bridge-card p{margin:0}.volume-bridge{margin:clamp(1.25rem,4vw,2rem) auto}.service-bridge p{margin-bottom:.75rem}.share-button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.65rem 1rem;border:1.5px solid var(--navy);border-bottom:3px solid var(--terracotta);border-radius:5px;background:var(--bg-card);color:var(--navy);font:700 .92rem Arial,sans-serif;cursor:pointer}.share-button svg{width:20px;height:20px;fill:none;stroke:var(--navy);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.share-button svg circle:last-child{fill:var(--terracotta);stroke:var(--terracotta)}.share-status{min-height:1.5em;margin:.4rem 0 0;color:var(--text-muted);font-size:.88rem}.legal-card{max-width:65ch;margin:2rem auto 0;padding:1rem 1.2rem;background:var(--bg-sand);border-left:4px solid var(--terracotta);border-radius:4px;color:var(--text-muted);font-size:.9rem}.legal-card p{margin:0}footer{padding:1.25rem 0 2rem}footer p{margin:.15rem 0}.sample-table{table-layout:fixed}.sample-table th,.sample-table td{overflow-wrap:anywhere;padding:clamp(.3rem,1.4vw,.5rem)}@media(max-width:520px){.header-inner{gap:6px}.brand{font-size:.9rem;gap:6px}.brand img{width:30px;height:30px}nav.lang a{min-height:44px;display:inline-flex;align-items:center;padding-inline:7px}.hero-actions{grid-template-columns:1fr}.sample-table{font-size:clamp(.65rem,2.8vw,.78rem)}.manual-showcase{padding:clamp(.8rem,4vw,1.1rem)}.checkout-grid{grid-template-columns:minmax(0,1fr)}}
+    nav.lang a{min-height:44px;display:inline-flex;align-items:center}
   </style>
 </head>
 <body>
@@ -104,21 +106,22 @@
     <div class="hero">
       <img src="favicon.png" alt="Símbolo Ordo Humano" class="hero-emblem">
       <div class="eyebrow">Obra Abierta de Formación Humana</div>
+      <p class="welcome-message">Hola, bienvenido. Si has llegado hasta aquí, quiero creer que hubo una coincidencia oportuna y que, gracias a esta obra, encontrarás los conocimientos necesarios para vivir con más ligereza.</p>
       <h1>El Orden Empieza Dentro: Claridad Mental y Gobierno del Hogar</h1>
       <p class="subtitle">Un espacio de estudio libre y silencioso para recuperar el gobierno de la atención, comprender los temperamentos y conducir el hogar con firmeza calma.</p>
             <div class="pedagogy-note">
-        <strong>Orden y límite para que haya vida:</strong> “Nadie puede transmitir un orden que aún no ha establecido en sí mismo.”<br><br>
-        <em>Observa en silencio antes de avanzar:</em><br>
-        &bull; ¿Está tu atención bajo tu propio mando —o arrastrada cada minuto por pantallas y urgencias?<br>
-        &bull; ¿Tiene tu hogar un ritmo sereno —o vive apagando incendios entre el cansancio y la reacción?<br>
-        &bull; En tu trabajo, ¿gobiernas tus herramientas —o simplemente corres detrás de ellas?<br><br>
-        Explora libremente los estudios abiertos a continuación antes de conocer los cuadernos en papel y formato digital A4.
+        <strong>Un punto de partida para pensar con calma:</strong><br><br>
+        <em>Algunas preguntas sencillas para empezar:</em><br>
+        &bull; ¿Tu atención tiene espacio para concentrarse o suele interrumpirse por las pantallas y las urgencias?<br>
+        &bull; ¿Cómo es el ritmo de tu hogar? ¿Hay momentos de calma entre las tareas?<br>
+        &bull; En el trabajo, ¿las herramientas te ayudan a hacer lo que consideras importante?<br><br>
+        Los estudios abiertos de abajo están para explorarlos a tu ritmo. Más adelante también encontrarás cuadernos A4 en papel y en formato digital.
       </div>
       <div class="hero-actions">
-        <a href="#volumen-1" class="btn-secondary">1. Orden Interior</a>
-        <a href="#volumen-2" class="btn-secondary">2. El Aliento y el Orden</a>
-        <a href="#volumen-3" class="btn-secondary">3. El Oficio y el Orden</a>
-        <a href="#senal-orden" class="btn-secondary">4. La Señal y el Orden</a>
+        <a href="#volumen-1" class="btn-secondary">1. Orden Interior<span class="nav-step">Paso 1 • Empezar por dentro</span></a>
+        <a href="#volumen-2" class="btn-secondary">2. El Aliento y el Orden<span class="nav-step">Paso 2 • Guiar la atención</span></a>
+        <a href="#volumen-3" class="btn-secondary">3. El Oficio y el Orden<span class="nav-step">Paso 3 • Medida justa en el trabajo</span></a>
+        <a href="#senal-orden" class="btn-secondary">4. La Señal y el Orden<span class="nav-step">Paso 4 • Síntesis y orientación</span></a>
       </div>
 
     </div>
@@ -131,7 +134,7 @@
         <span class="step-badge">Pilar 1 • Fundamentos</span>
         <h3>Orden Antes de la Técnica</h3>
         <ul>
-          <li><strong>Los Límites Crean Libertad:</strong> Las escuelas clásicas formaban en Gramática, Lógica y Retórica (el <em>Trivium</em>) durante años antes de la especialización técnica.</li>
+          <li><strong>Los Límites Crean Libertad:</strong> Aprender a leer, pensar con claridad y comunicarse bien crea una base antes de la especialización técnica.</li>
           <li><strong>Juicio Humano Primero:</strong> La IA es una herramienta estadística sustentada en recursos físicos; nunca sustituye la conciencia moral, la lectura profunda ni la responsabilidad personal.</li>
         </ul>
         <a href="modulo1-es.html" class="card-link">Estudiar Módulo 1 Completo &rarr;</a>
@@ -164,6 +167,15 @@
           <tr><td><strong>Razón</strong></td><td>Mira a los ojos y habla bajo con firmeza serena.</td><td>Seguridad, respeto y paz duradera.</td></tr>
         </table>
       </div>
+      <aside class="bridge-card service-bridge">
+        <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 1" data-share-text="Un estudio abierto sobre el orden interior y la atención." data-share-url="#volumen-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
+          Compartir
+        </button>
+        <p class="share-status" aria-live="polite"></p>
+        <p>Y si te apetece profundizar y seguir aprendiendo fuera de las pantallas, reunimos abajo los cuadernos en papel y en formato digital A4, para acompañar tu práctica diaria con calma.</p>
+      </aside>
     
       <div class="manual-showcase">
         <img src="banner-es.jpg" alt="Manual Práctico A4 Español — Volumen 1" class="banner-img">
@@ -178,30 +190,40 @@
       </div>
     </section>
 
+    <aside class="bridge-card volume-bridge"><p>Después de observar la atención y los hábitos cotidianos, el siguiente paso amplía la mirada hacia los ritmos de la infancia, la juventud y la vida familiar.</p></aside>
     <section id="volumen-2">
       <h2>2. Volumen 2: El Aliento y el Orden — Del Origen a la Sabiduría</h2>
-      <p class="section-lead">De la protección de la vida desde el vientre y la infancia (0–21 años) al gobierno adulto de las 5 esferas con fecha:</p>
+      <p class="section-lead">Ideas para comprender los ritmos de la vida — desde el comienzo, pasando por la infancia y la juventud, hasta las prioridades de la vida adulta:</p>
 
       <div class="card">
         <span class="step-badge">Vol. 2 • Pilar 1</span>
         <h3>El Orden Silencioso del Origen, el Vientre y el Hogar</h3>
         <p>Leyes biológicas que organizan la vida naciente, paz emocional en el hogar, orden de la mesa sin pantallas y unidad de la pareja.</p>
-        <a href="vol2-mod1-es.html" class="card-link">Estudiar Vol. 2 • Módulo 1 &rarr;</a>
+        <a href="vol2-mod1-es.html" class="card-link">Estudiar Módulo 1 Completo →</a>
       </div>
 
       <div class="card">
         <span class="step-badge">Vol. 2 • Pilar 2</span>
         <h3>La Guarda de la Mente en Formación (0 a 21 Años)</h3>
         <p>Cuatro pilares protectores en la infancia (0–14), juego real sin pantallas, tres filtros del discernimiento juvenil (14–21) y estudio en papel antes de la IA.</p>
-        <a href="vol2-mod2-es.html" class="card-link">Estudiar Vol. 2 • Módulo 2 &rarr;</a>
+        <a href="vol2-mod2-es.html" class="card-link">Estudiar Módulo 2 Completo →</a>
       </div>
 
       <div class="card">
         <span class="step-badge">Vol. 2 • Pilar 3</span>
-        <h3>El Gobierno de las 5 Esferas con Fecha y la Fuente</h3>
-        <p>Ordenación de la vida adulta en cinco esferas concéntricas, decisiones con fecha, descanso verdadero y el Ejercicio del Aliento.</p>
-        <a href="vol2-mod3-es.html" class="card-link">Estudiar Vol. 2 • Módulo 3 &rarr;</a>
+        <h3>Organizar cinco áreas de la vida adulta</h3>
+        <p>Organizar la vida adulta en cinco áreas, tomar decisiones concretas, reservar tiempo para descansar y hacer una breve pausa para respirar.</p>
+        <a href="vol2-mod3-es.html" class="card-link">Estudiar Módulo 3 Completo →</a>
       </div>
+      <aside class="bridge-card service-bridge">
+        <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 2" data-share-text="Un estudio abierto sobre los ritmos de la vida y la familia." data-share-url="#volumen-2">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
+          Compartir
+        </button>
+        <p class="share-status" aria-live="polite"></p>
+        <p>Y si te apetece profundizar y seguir aprendiendo fuera de las pantallas, reunimos abajo los cuadernos en papel y en formato digital A4, para acompañar tu práctica diaria con calma.</p>
+      </aside>
 
       <div class="manual-showcase">
         <img src="banner-vol2-es.jpg" alt="El Aliento y el Orden — Volumen 2 A4 Español" class="banner-img">
@@ -215,7 +237,8 @@
         </div>
       </div>
     </section>
-        <section id="volumen-3">
+    <aside class="bridge-card volume-bridge"><p>Con una visión más amplia de los ritmos personales y familiares, resulta más sencillo cuidar el trabajo, elegir prioridades y usar las herramientas con atención.</p></aside>
+    <section id="volumen-3">
       <h2>3. Volumen 3: El Oficio y el Orden — El Gobierno de la Técnica y de la Obra</h2>
       <p class="section-lead">Los cuatro peldaños de madurez en el trabajo, los cinco pilares de la ejecución y el juicio humano por encima de las máquinas y de la IA:</p>
       <div class="card">
@@ -225,7 +248,7 @@
           <li><strong>Orden Externo:</strong> Mesa despejada, puntualidad con margen de serenidad y esmero concreto con cada instrumento.</li>
           <li><strong>Los 5 Pilares:</strong> Preparación, medida exacta, ritmo de enfoque único, ejecución sin desperdicio y revisión rigurosa.</li>
         </ul>
-        <a href="vol3-mod1-es.html" class="card-link">Estudiar Vol. 3 • Módulo 1 &rarr;</a>
+        <a href="vol3-mod1-es.html" class="card-link">Estudiar Módulo 1 Completo →</a>
       </div>
       <div class="card">
         <span class="step-badge">Vol. 3 • Pilar 2</span>
@@ -234,7 +257,7 @@
           <li><strong>Orden del Carácter:</strong> Humildad técnica, honestidad en la entrega, humanidad en la convivencia y habilidad con método.</li>
           <li><strong>Sobriedad:</strong> Gastar menos de lo que se gana, esperar 48 horas e invertir en herramientas antes que en lujo.</li>
         </ul>
-        <a href="vol3-mod2-es.html" class="card-link">Estudiar Vol. 3 • Módulo 2 &rarr;</a>
+        <a href="vol3-mod2-es.html" class="card-link">Estudiar Módulo 2 Completo →</a>
       </div>
       <div class="card">
         <span class="step-badge">Vol. 3 • Pilar 3</span>
@@ -243,8 +266,17 @@
           <li><strong>Juicio Soberano:</strong> Borrador propio en papel antes de la IA, auditoría de hechos y responsabilidad moral intransferible.</li>
           <li><strong>Palabra y Ciclo:</strong> Sí claro y no firme, reparación inmediata de fallos y día semanal completo de reposo.</li>
         </ul>
-        <a href="vol3-mod3-es.html" class="card-link">Estudiar Vol. 3 • Módulo 3 &rarr;</a>
+        <a href="vol3-mod3-es.html" class="card-link">Estudiar Módulo 3 Completo →</a>
       </div>
+      <aside class="bridge-card service-bridge">
+        <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 3" data-share-text="Un estudio abierto sobre la atención, el trabajo y el uso consciente de las herramientas." data-share-url="#volumen-3">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
+          Compartir
+        </button>
+        <p class="share-status" aria-live="polite"></p>
+        <p>Y si te apetece profundizar y seguir aprendiendo fuera de las pantallas, reunimos abajo los cuadernos en papel y en formato digital A4, para acompañar tu práctica diaria con calma.</p>
+      </aside>
       <div class="manual-showcase">
         <img src="banner-vol3-es.jpg" alt="El Oficio y el Orden — Volumen 3 A4 Español" class="banner-img">
         <h3>El Oficio y el Orden: El Gobierno de la Técnica y de la Obra (Vol. 3)</h3>
@@ -257,23 +289,33 @@
         </div>
       </div>
     </section>
+    <aside class="bridge-card volume-bridge"><p>Al reunir la atención, la vida familiar y el trabajo, llegamos a una síntesis: reconocer qué necesita cuidado y elegir el siguiente paso con claridad.</p></aside>
     <section id="senal-orden" style="border-bottom: none;">
-      <h2>4. La Señal y el Orden: El Cierre de la Ecuación</h2>
-      <p class="section-lead">Orden y límite para que haya vida — síntesis práctica que unifica la mente, el hogar y el oficio:</p>
+      <h2>4. Volumen 4 — La Señal y el Orden: El Cierre de la Ecuación</h2>
+      <p class="section-lead">Un resumen práctico que reúne la atención, la vida familiar y el trabajo:</p>
       <div class="card" style="border-left-color: var(--terracotta);">
         <span class="step-badge">Síntesis de la Colección &bull; Cuadro Compartible</span>
         <h3>Cómo Trabajan Juntos los Cuatro Peldaños</h3>
         <table class="sample-table">
           <tr><th>Peldaño</th><th>Qué Ordena en la Práctica</th></tr>
           <tr><td><strong>Vol. 1 &bull; Orden Interior</strong></td><td>Gobierna la atención, serena los temperamentos y establece límites claros en la mesa y las pantallas.</td></tr>
-          <tr><td><strong>Vol. 2 &bull; El Aliento y el Orden</strong></td><td>Protege la vida desde el origen, guarda los sentidos en la infancia y ordena las 5 esferas adultas.</td></tr>
-          <tr><td><strong>Vol. 3 &bull; El Oficio y el Orden</strong></td><td>Sitúa el juicio humano por encima de las herramientas y de la IA, honra la palabra y protege el reposo.</td></tr>
-          <tr><td><strong>Cierre &bull; La Señal y el Orden</strong></td><td>Limpia la cadena <em>Oído &rarr; Vista &rarr; Mente &rarr; Acción</em>, detiene la culpa transferida y realinea la conducta con el Origen.</td></tr>
+          <tr><td><strong>Vol. 2 &bull; El Aliento y el Orden</strong></td><td>Considera los ritmos de los primeros años, las necesidades de la infancia y las prioridades de la vida adulta.</td></tr>
+          <tr><td><strong>Vol. 3 &bull; El Oficio y el Orden</strong></td><td>Valora el juicio humano al usar herramientas, fomenta acuerdos claros y protege el descanso.</td></tr>
+          <tr><td><strong>Volumen 4 &bull; La Señal y el Orden</strong></td><td>Ayuda a observar cómo lo que escuchamos y vemos puede influir en las decisiones y acciones cotidianas.</td></tr>
         </table>
       </div>
+      <aside class="bridge-card service-bridge">
+        <p>Si este estudio te ha aportado claridad, compártelo con alguien que necesite este ritmo.</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volumen 4" data-share-text="Una síntesis sobre la atención, las decisiones y la acción cotidiana." data-share-url="#senal-orden">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
+          Compartir
+        </button>
+        <p class="share-status" aria-live="polite"></p>
+        <p>Y si te apetece profundizar y seguir aprendiendo fuera de las pantallas, reunimos abajo los cuadernos en papel y en formato digital A4, para acompañar tu práctica diaria con calma.</p>
+      </aside>
       <div class="manual-showcase" id="manual-sinal-es" style="margin-top: 24px;">
         <img src="banner-sinal-es.jpg" alt="La Señal y el Orden — Cuaderno A4 de 12 Páginas" class="banner-img">
-        <h3>La Señal y el Orden: La Anatomía de la Conducta y el Retorno al Origen</h3>
+        <h3>La Señal y el Orden: Guía Práctica para Decidir y Actuar</h3>
         <p>12 páginas en formato A4 imprimible y digital (maquetación limpia para tableta, ordenador o papel) para silenciar el ruido horizontal de las pantallas, detener la transferencia de culpa, aplicar el Protocolo Práctico de 7 Días y llevar 4 tarjetas de bolsillo recortables.</p>
         <div style="text-align: center; margin-top: 18px;">
           <span class="step-badge">Cierre &bull; Puerta de Entrada (ES)</span>
@@ -288,14 +330,14 @@
       </div>
       <div class="pedagogy-note">
         <strong>Cómo recorrer esta obra</strong><br><br>
-        <strong>1. Lee en silencio.</strong> Empieza por los estudios abiertos de esta página, uno a la vez.<br>
+        <strong>1. Lee a tu ritmo.</strong> Empieza por los estudios abiertos de esta página, uno a la vez.<br>
         <strong>2. Escribe en papel.</strong> Lleva la lectura a las fichas A4 y observa tu propia casa.<br>
-        <strong>3. Practica en el hogar.</strong> Elige un límite, fija una fecha y sostenlo con calma.<br>
+        <strong>3. Prueba una idea en casa.</strong> Elige un cambio posible y observa cómo funciona.<br>
         <br><em>Nada necesita hacerse de una vez. Abajo está la obra reunida, para quien desea tener todo el camino en sus manos.</em>
       </div>
       <div class="manual-showcase" id="coleccion-es" style="margin-top: 24px;">
         <img src="banner-colecao-es.jpg" alt="Colección Completa Ordo Humano" class="banner-img">
-        <span class="step-badge">Obra Completa &bull; Ecuación de la Balanza Justa</span>
+        <span class="step-badge">Colección Completa &bull; Cuatro volúmenes reunidos</span>
         <h3>Colección Completa Ordo Humano (4 Volúmenes + 3 Kits)</h3>
         <p><strong>7 archivos PDF A4 separados, numerados del 01 al 07 (132 páginas inmediatas)</strong>, en formato digital e imprimible, sin esperar al 8.º día para los bonos.</p>
         <div class="bonus-strip">
@@ -315,14 +357,11 @@
     </section>
 
   </main>
-
-    <footer>
+  <aside class="container legal-card"><p>Obra de carácter exclusivamente educativo y de formación humana; no sustituye la atención médica, psicológica o jurídica.</p></aside>
+  <footer>
     <div class="container">
-      <p><strong>Ordo Humano</strong> — Sabiduría Práctica para el Orden Interior y Familiar</p>
-      <p style="margin-top: 6px;">Sitio Oficial: <a id="link-es-footer" href="es.html">ordohuman .github.io</a> • Soporte: <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
-      <p style="margin-top: 6px;">© 2026 Ordo Humano • Todos los derechos reservados.</p>
-      <p style="margin-top: 10px; font-size: 0.78rem; line-height: 1.5;">Obra original protegida por las leyes de Derechos de Autor y Propiedad Intelectual. Prohibida su reproducción, distribución o comercialización sin autorización expresa.</p>
-      <p style="margin-top: 10px; font-size: 0.78rem; line-height: 1.5;">Aviso Legal: Obra de carácter exclusivamente educativo, filosófico y de formación humana general. No sustituye cursos técnicos reglamentados, colegios profesionales, asesoría jurídica, contable o financiera, ni acompañamiento médico o psicológico.</p>
+      <p><strong>Ordo Humano</strong> • <a id="link-es-footer" href="es.html">ordohuman.github.io</a> • <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
+      <p>© 2026 Ordo Humano • Todos los derechos reservados.</p>
     </div>
   </footer>
 
@@ -337,6 +376,49 @@
     const fEs = document.getElementById("link-es-footer");
     fEs.href = DOMINIO_OFICIAL + "es.html";
     fEs.textContent = DOMINIO_OFICIAL + "es.html";
+
+    async function copiarEnlace(url) {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(url);
+        return;
+      }
+      const campo = document.createElement("textarea");
+      campo.value = url;
+      campo.setAttribute("readonly", "");
+      campo.style.position = "fixed";
+      campo.style.opacity = "0";
+      document.body.appendChild(campo);
+      campo.select();
+      const copiado = document.execCommand("copy");
+      campo.remove();
+      if (!copiado) throw new Error("No se pudo copiar el enlace.");
+    }
+
+    document.querySelectorAll(".share-button").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const status = button.parentElement.querySelector(".share-status");
+        const url = new URL(button.dataset.shareUrl, window.location.href).href;
+        const datos = { title: button.dataset.shareTitle, text: button.dataset.shareText, url };
+        try {
+          if (navigator.share) {
+            await navigator.share(datos);
+            status.textContent = "Gracias por compartir.";
+          } else {
+            await copiarEnlace(url);
+            status.textContent = "Enlace copiado para compartir.";
+          }
+        } catch (error) {
+          if (error.name === "AbortError") return;
+          try {
+            await copiarEnlace(url);
+            status.textContent = "Enlace copiado para compartir.";
+          } catch (errorDeCopia) {
+            status.textContent = "No se pudo compartir. Puedes copiar la dirección de esta página.";
+            console.error(errorDeCopia);
+          }
+        }
+      });
+    });
   </script>
 
 </body>
