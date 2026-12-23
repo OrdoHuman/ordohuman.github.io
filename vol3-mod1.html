@@ -52,6 +52,27 @@
     footer { border-top: 1px solid var(--border); padding: 28px 0 42px; font-size: 0.9rem; color: var(--text-muted); }
     .tools-box { background: var(--bg-card); border: 1.5px solid var(--navy); border-top: 4px solid var(--terracotta); border-radius: 6px; padding: 18px; margin-bottom: 20px; }
     .copyright { font-size: 0.84rem; text-align: center; }
+
+    body { line-height: 1.65; }
+    .container { width: min(100%, 65ch); max-width: 65ch; padding-inline: clamp(.75rem, 4vw, 1.25rem); }
+    main { padding-block: clamp(2rem, 5vw, 3rem); }
+    h1 { font-size: clamp(1.65rem, 5vw, 2.2rem); }
+    h2 { font-size: clamp(1.25rem, 3.5vw, 1.55rem); line-height: 1.3; }
+    nav.nav-links a { min-height: 44px; display: inline-flex; align-items: center; }
+    .module-navigation { display: flex; justify-content: space-between; align-items: stretch; gap: .75rem; margin: 2rem 0 1.25rem; }
+    .module-navigation a { display: inline-flex; flex: 1 1 50%; align-items: center; min-height: 44px; padding: .65rem .9rem; border: 1.5px solid var(--navy); border-radius: 5px; font: 700 .9rem Arial, sans-serif; line-height: 1.35; text-decoration: none; }
+    .module-navigation .module-nav-previous { justify-content: flex-start; background: var(--bg-card); color: var(--navy); }
+    .module-navigation .module-nav-next { justify-content: flex-end; text-align: right; background: var(--terracotta); color: #FFF; border-color: var(--terracotta); border-bottom: 3px solid #63271C; box-shadow: 0 2px 6px rgba(27,54,93,.14); }
+    .module-share-bridge { margin: 0 auto 2rem; text-align: center; }
+    .service-bridge p { margin-bottom: .75rem; }
+    .share-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .65rem 1rem; border: 1.5px solid var(--navy); border-bottom: 3px solid var(--terracotta); border-radius: 5px; background: var(--bg-card); color: var(--navy); font: 700 .92rem Arial, sans-serif; cursor: pointer; }
+    .share-button svg { width: 20px; height: 20px; fill: none; stroke: var(--navy); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .share-button svg circle:last-child { fill: var(--terracotta); stroke: var(--terracotta); }
+    .share-status { min-height: 1.5em; margin: .4rem 0 0; color: var(--text-muted); font-size: .88rem; }
+    .final-bridge { margin: 2rem 0 1rem; padding: clamp(1rem, 3vw, 1.35rem); background: var(--bg-sand); border: 1px solid var(--terracotta); border-top: 4px solid var(--terracotta); border-radius: 6px; }
+    .final-bridge p { margin-bottom: 1rem; color: var(--text-muted); }
+    .final-bridge .btn-primary { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1rem; background: var(--terracotta); color: #FFF; border: 1.5px solid var(--terracotta); border-bottom: 3px solid #63271C; border-radius: 5px; box-shadow: 0 2px 6px rgba(27,54,93,.14); font: 700 .9rem Arial, sans-serif; text-align: center; text-decoration: none; }
+    @media (max-width: 360px) { .module-navigation { flex-direction: column; } .module-navigation a { flex-basis: auto; } }
   </style>
 </head>
 <body>
@@ -104,25 +125,31 @@
         <li>Qual dos cinco pilares (Preparo, Medida Exata, Ritmo, Execução ou Revisão) costuma ser mais negligenciado no meu dia a dia?</li>
       </ul>
     </div>
-    <p class="workshop-note"><em>Aplicação no Papel (Capítulos 1 e 2 do Vol. 3):</em> Preencha à mão a <strong>Ficha de Ordem da Bancada</strong> e o <strong>Quadro de Controle dos 5 Pilares da Obra</strong> no caderno imprimível A4 (32 págs. + Caderno de Campo Bônus). <a href="#comprar" class="link-v3-eduzz" target="_blank" rel="noopener noreferrer">Adquirir Volume 3 (Eduzz) →</a></p>
     <div class="box">
       <strong>Prática Diária Gratuita (15 minutos hoje):</strong> Limpe hoje sua mesa física e feche todas as abas digitais desnecessárias, separando apenas uma tarefa única para executar em um bloco fechado de 45 minutos com o celular fora de alcance.
     </div>
     <div class="sources-box">
       <strong>Referência da Obra Aberta:</strong> Capítulos 1 e 2 de <em>O Ofício e a Ordem: O Governo da Técnica e da Obra</em> (Volume 3 • Ordo Humano).
     </div>
-    <div class="actions-bottom">
-      <a href="./" class="btn-link">← Início</a>
-      <button type="button" class="share-btn" onclick="compartirV3M1(this)"><span>Compartir Módulo 1</span></button>
-      <a href="vol3-mod2.html" class="btn-link btn-primary">Ir para o Módulo 2 →</a>
+    <div class="module-navigation" aria-label="Navegação entre módulos">
+      <a href="./" class="module-nav-previous">← Início</a>
+      <a href="vol3-mod2.html" class="module-nav-next">Avançar para o Módulo seguinte →</a>
     </div>
+    <aside class="bridge-card service-bridge module-share-bridge">
+      <p>Se este estudo trouxe clareza para você, compartilhe com alguém que precisa desse ritmo.</p>
+      <button type="button" class="share-button" data-share-title="Ordo Humano — Módulo 1" data-share-text="Se este estudo trouxe clareza para você, compartilhe com alguém que precisa desse ritmo." data-share-url="vol3-mod1.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
+        Compartilhar
+      </button>
+      <p class="share-status" aria-live="polite"></p>
+    </aside>
   </main>
   <footer>
     <div class="container">
-      <div class="tools-box">
-        <p><strong>Do Estudo à Prática no Papel (Capítulos 1 e 2 do Vol. 3):</strong> Leve para a sua bancada a <em>Ficha de Ordem da Bancada</em>, o <em>Quadro de Controle dos 5 Pilares</em> e o <em>Checklist Universal de 10 Pontos</em> prontos para imprimir em formato A4 no caderno <strong>O Ofício e a Ordem (32 Págs. + Bônus 8º Dia)</strong>.</p>
-        <a href="#comprar" class="btn-link link-v3-eduzz" target="_blank" rel="noopener noreferrer" style="margin-top:8px;">Adquirir Volume 3 (Eduzz) →</a>
-      </div>
+      <aside class="final-bridge">
+        <p>E se fizer sentido para você se aprofundar e continuar buscando esse conhecimento fora das telas, reunimos abaixo o caderno em papel e formato digital A4 para acompanhar sua prática diária com calma.</p>
+        <a href="https://chk.eduzz.com/1W32P3XG92" class="btn-primary" target="_blank" rel="noopener noreferrer">Obter na Eduzz →</a>
+      </aside>
       <p class="copyright">© 2026 Ordo Humano — Sabedoria Prática para a Ordem Interior e Familiar</p>
       <p class="copyright" style="margin-top: 6px;">Aviso Legal: Obra de caráter exclusivamente educativo, filosófico e de formação humana geral. Não substitui cursos técnicos regulamentados, conselhos profissionais, assessoria jurídica, contábil ou financeira.</p>
     </div>
@@ -136,6 +163,49 @@
       if (navigator.share) { navigator.share({ title: "Vol. 3 • Módulo 1 — O Juízo Antes da Ferramenta e os 5 Pilares", url: V3M1_URL }).catch(() => {}); }
       else { navigator.clipboard.writeText(V3M1_URL).then(() => { btn.querySelector("span").innerText = "Link copiado ✓"; }); }
     }
-  </script>
+
+    async function copiarLinkCompartilhavel(url) {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(url);
+        return;
+      }
+      const campo = document.createElement("textarea");
+      campo.value = url;
+      campo.setAttribute("readonly", "");
+      campo.style.position = "fixed";
+      campo.style.opacity = "0";
+      document.body.appendChild(campo);
+      campo.select();
+      const copiado = document.execCommand("copy");
+      campo.remove();
+      if (!copiado) throw new Error("Unable to copy the link.");
+    }
+
+    document.querySelectorAll(".share-button").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const status = button.parentElement.querySelector(".share-status");
+        const url = new URL(button.dataset.shareUrl, window.location.href).href;
+        const data = { title: button.dataset.shareTitle, text: button.dataset.shareText, url };
+        try {
+          if (navigator.share) {
+            await navigator.share(data);
+            status.textContent = "Obrigado por compartilhar.";
+          } else {
+            await copiarLinkCompartilhavel(url);
+            status.textContent = "Link copiado para compartilhar.";
+          }
+        } catch (error) {
+          if (error.name === "AbortError") return;
+          try {
+            await copiarLinkCompartilhavel(url);
+            status.textContent = "Link copiado para compartilhar.";
+          } catch (copyError) {
+            status.textContent = "Não foi possível compartilhar. Você pode copiar o endereço desta página.";
+            console.error(copyError);
+          }
+        }
+      });
+    });
+</script>
 </body>
 </html>
