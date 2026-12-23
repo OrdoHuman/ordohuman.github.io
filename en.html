@@ -122,8 +122,8 @@
         </table>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>If this study brought you clarity, share it with someone who could use this rhythm.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 1" data-share-text="An open study of inner order and attention." data-share-url="#volume-1">
+        <p>Hello! I was reading this free study on how to bring clarity and order from within, calmly and without rush. Sharing it with you:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 1" data-share-text="Hello! I was reading this free study on how to bring clarity and order from within, calmly and without rush. Sharing it with you:" data-share-url="#volume-1">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Share
         </button>
@@ -176,8 +176,8 @@
         <a href="vol2-mod3-en.html" class="card-link">Study Full Module 3 →</a>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>If this study brought you clarity, share it with someone who could use this rhythm.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 2" data-share-text="An open study of life's rhythms and family life." data-share-url="#volume-2">
+        <p>Hello! Thought of you while reading this free guide on attention, mental rest, and healthy rhythm in a screen-heavy world. Whenever you have a quiet moment:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 2" data-share-text="Hello! Thought of you while reading this free guide on attention, mental rest, and healthy rhythm in a screen-heavy world. Whenever you have a quiet moment:" data-share-url="#volume-2">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Share
         </button>
@@ -228,8 +228,8 @@
         <a href="vol3-mod3-en.html" class="card-link">Study Full Module 3 →</a>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>If this study brought you clarity, share it with someone who could use this rhythm.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 3" data-share-text="An open study of attention, work, and thoughtful use of tools." data-share-url="#volume-3">
+        <p>Hello! Sharing this free study on working with fair measure, focus, and calm, without burnout. A clear and thoughtful read:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 3" data-share-text="Hello! Sharing this free study on working with fair measure, focus, and calm, without burnout. A clear and thoughtful read:" data-share-url="#volume-3">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Share
         </button>
@@ -264,8 +264,8 @@
         </table>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>If this study brought you clarity, share it with someone who could use this rhythm.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 4" data-share-text="A synthesis of attention, choices, and everyday action." data-share-url="#signal-order">
+        <p>Hello! I was reading this free synthesis on keeping clarity and steady direction in daily life. A brief, welcoming read — here is the invitation:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 4" data-share-text="Hello! I was reading this free synthesis on keeping clarity and steady direction in daily life. A brief, welcoming read — here is the invitation:" data-share-url="#signal-order">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Share
         </button>
@@ -336,13 +336,13 @@
         fEn.href = DOMINIO_OFICIAL + "en.html";
     fEn.textContent = DOMINIO_OFICIAL + "en.html";
 
-        async function copyShareLink(url) {
+        async function copyShareLink(text) {
           if (navigator.clipboard && window.isSecureContext) {
-            await navigator.clipboard.writeText(url);
+            await navigator.clipboard.writeText(text);
             return;
           }
           const field = document.createElement("textarea");
-          field.value = url;
+          field.value = text;
           field.setAttribute("readonly", "");
           field.style.position = "fixed";
           field.style.opacity = "0";
@@ -363,13 +363,13 @@
                 await navigator.share(data);
                 status.textContent = "Thank you for sharing.";
               } else {
-                await copyShareLink(url);
+                await copyShareLink(`${data.text}\n${url}`);
                 status.textContent = "Link copied to share.";
               }
             } catch (error) {
               if (error.name === "AbortError") return;
               try {
-                await copyShareLink(url);
+                await copyShareLink(`${data.text}\n${url}`);
                 status.textContent = "Link copied to share.";
               } catch (copyError) {
                 status.textContent = "Sharing was unavailable. You can copy this page's address.";

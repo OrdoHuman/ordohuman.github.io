@@ -126,8 +126,8 @@
         </table>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>Se este estudo trouxe clareza para você, compartilhe com alguém que precisa desse ritmo.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 1" data-share-text="Um estudo gratuito sobre ordem interior e atenção." data-share-url="#volume-1">
+        <p>Olá! Estava lendo este estudo gratuito sobre como começar a organizar a vida por dentro, com calma e clareza. É uma leitura leve e sem pressa — compartilho com você:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 1" data-share-text="Olá! Estava lendo este estudo gratuito sobre como começar a organizar a vida por dentro, com calma e clareza. É uma leitura leve e sem pressa — compartilho com você:" data-share-url="#volume-1">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Compartilhar
         </button>
@@ -185,8 +185,8 @@
         <a href="vol2-mod3.html" class="card-link">Estudar Módulo 3 Completo →</a>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>Se este estudo trouxe clareza para você, compartilhe com alguém que precisa desse ritmo.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 2" data-share-text="Um estudo gratuito sobre os ritmos da vida e da família." data-share-url="#volume-2">
+        <p>Olá! Lembrei de você ao ler este guia gratuito sobre atenção, descanso da mente e ritmo diário no meio de tantas telas. Se quiser ler com tranquilidade:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 2" data-share-text="Olá! Lembrei de você ao ler este guia gratuito sobre atenção, descanso da mente e ritmo diário no meio de tantas telas. Se quiser ler com tranquilidade:" data-share-url="#volume-2">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Compartilhar
         </button>
@@ -241,8 +241,8 @@
         <a href="vol3-mod3.html" class="card-link">Estudar Módulo 3 Completo →</a>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>Se este estudo trouxe clareza para você, compartilhe com alguém que precisa desse ritmo.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 3" data-share-text="Um estudo gratuito sobre atenção, trabalho e uso consciente de ferramentas." data-share-url="#volume-3">
+        <p>Olá! Compartilho com você este estudo gratuito sobre trabalhar com medida justa, foco e serenidade, sem exaustão. Uma leitura clara e prática:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 3" data-share-text="Olá! Compartilho com você este estudo gratuito sobre trabalhar com medida justa, foco e serenidade, sem exaustão. Uma leitura clara e prática:" data-share-url="#volume-3">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Compartilhar
         </button>
@@ -282,8 +282,8 @@
         </table>
       </div>
       <aside class="bridge-card service-bridge">
-        <p>Se este estudo trouxe clareza para você, compartilhe com alguém que precisa desse ritmo.</p>
-        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 4" data-share-text="Uma síntese sobre atenção, escolhas e ação no cotidiano." data-share-url="#sinal-ordem">
+        <p>Olá! Estava lendo esta síntese gratuita sobre como manter a constância e a clareza no dia a dia. É uma leitura breve e acolhedora — fica o convite:</p>
+        <button type="button" class="share-button" data-share-title="Ordo Humano — Volume 4" data-share-text="Olá! Estava lendo esta síntese gratuita sobre como manter a constância e a clareza no dia a dia. É uma leitura breve e acolhedora — fica o convite:" data-share-url="#sinal-ordem">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
           Compartilhar
         </button>
@@ -358,13 +358,13 @@
     rodape.href = DOMINIO_OFICIAL;
     rodape.textContent = DOMINIO_OFICIAL;
 
-    async function copiarLinkCompartilhavel(url) {
+    async function copiarLinkCompartilhavel(text) {
       if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(url);
+        await navigator.clipboard.writeText(text);
         return;
       }
       const campo = document.createElement("textarea");
-      campo.value = url;
+      campo.value = text;
       campo.setAttribute("readonly", "");
       campo.style.position = "fixed";
       campo.style.opacity = "0";
@@ -385,13 +385,13 @@
             await navigator.share(dados);
             status.textContent = "Obrigado por compartilhar.";
           } else {
-            await copiarLinkCompartilhavel(url);
+            await copiarLinkCompartilhavel(`${dados.text}\n${url}`);
             status.textContent = "Link copiado para compartilhar.";
           }
         } catch (erro) {
           if (erro.name === "AbortError") return;
           try {
-            await copiarLinkCompartilhavel(url);
+            await copiarLinkCompartilhavel(`${dados.text}\n${url}`);
             status.textContent = "Link copiado para compartilhar.";
           } catch (erroDeCopia) {
             status.textContent = "Não foi possível compartilhar. Você pode copiar o endereço desta página.";
