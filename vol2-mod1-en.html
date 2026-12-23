@@ -103,8 +103,8 @@
       <a href="vol2-mod2-en.html" class="module-nav-next">Next Module →</a>
     </div>
     <aside class="bridge-card service-bridge module-share-bridge">
-      <p>Hello! I was reading this free chapter on The Silent Order of Origin, the Womb, and the Home and thought of you. It’s a clear, gentle read you can take at your own pace. Sharing it here:</p>
-      <button type="button" class="share-button" data-share-title="Ordo Humano — Module 1" data-share-text="Hello! I was reading this free chapter on The Silent Order of Origin, the Womb, and the Home and thought of you. It’s a clear, gentle read you can take at your own pace. Sharing it here:" data-share-url="vol2-mod1-en.html">
+      <p>If this study brought you clarity, share it with someone who needs this rhythm.</p>
+      <button type="button" class="share-button" data-share-title="Ordo Humano — Module 1" data-share-text="Hello! Thought of you while reading this free chapter on Origin and Family Life. A light read at your own pace:" data-share-url="vol2-mod1-en.html">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
         Share
       </button>
@@ -160,13 +160,13 @@
             status.textContent = "Thank you for sharing.";
           } else {
             await copiarLinkCompartilhavel(`${data.text}\n${url}`);
-            status.textContent = "Link copied to share.";
+            status.textContent = "Thank you for sharing.";
           }
         } catch (error) {
           if (error.name === "AbortError") return;
           try {
             await copiarLinkCompartilhavel(`${data.text}\n${url}`);
-            status.textContent = "Link copied to share.";
+            status.textContent = "Thank you for sharing.";
           } catch (copyError) {
             status.textContent = "Unable to share. You can copy this page address.";
             console.error(copyError);

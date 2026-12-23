@@ -129,8 +129,8 @@
       <a href="vol3-mod2-es.html" class="module-nav-next">Siguiente Módulo →</a>
     </div>
     <aside class="bridge-card service-bridge module-share-bridge">
-      <p>¡Hola! Estaba leyendo este capítulo gratuito sobre El Juicio Humano Antes de la Herramienta, el Banco de Trabajo y los 5 Pilares y me acordé de ti. Es una lectura didáctica, serena y a tu propio ritmo. Te la comparto aquí:</p>
-      <button type="button" class="share-button" data-share-title="Ordo Humano — Módulo 1" data-share-text="¡Hola! Estaba leyendo este capítulo gratuito sobre El Juicio Humano Antes de la Herramienta, el Banco de Trabajo y los 5 Pilares y me acordé de ti. Es una lectura didáctica, serena y a tu propio ritmo. Te la comparto aquí:" data-share-url="vol3-mod1-es.html">
+      <p>Si este estudio te trajo claridad, compártelo con alguien que necesite este ritmo.</p>
+      <button type="button" class="share-button" data-share-title="Ordo Humano — Módulo 1" data-share-text="¡Hola! Me acordé de ti al leer este capítulo gratuito sobre Juicio Antes de la Herramienta. Lectura ligera a tu ritmo:" data-share-url="vol3-mod1-es.html">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
         Compartir
       </button>
@@ -180,16 +180,16 @@
         try {
           if (navigator.share) {
             await navigator.share(data);
-            status.textContent = "Gracias por compartir.";
+            status.textContent = "Agradezco por compartir.";
           } else {
             await copiarLinkCompartilhavel(`${data.text}\n${url}`);
-            status.textContent = "Enlace copiado para compartir.";
+            status.textContent = "Agradezco por compartir.";
           }
         } catch (error) {
           if (error.name === "AbortError") return;
           try {
             await copiarLinkCompartilhavel(`${data.text}\n${url}`);
-            status.textContent = "Enlace copiado para compartir.";
+            status.textContent = "Agradezco por compartir.";
           } catch (copyError) {
             status.textContent = "No se pudo compartir. Puedes copiar la dirección de esta página.";
             console.error(copyError);
