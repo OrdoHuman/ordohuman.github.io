@@ -14,7 +14,7 @@
   <style>
     :root {
       --bg-paper: #F2ECE1; --bg-card: #EAE2D3; --bg-sand: #EAE2D3;
-      --navy: #1E4D8C; --terracotta: #8C4A32; --action-brown: #73351F;
+      --navy: #1E4D8C; --terracotta: #8C4A32;
       --text-main: #1E2D3D; --text-muted: #1E2D3D; --border: #D8CEBE;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -62,16 +62,16 @@
     .module-navigation { display: flex; justify-content: space-between; align-items: stretch; gap: .75rem; margin: 2rem 0 1.25rem; }
     .module-navigation a { display: inline-flex; flex: 1 1 0%; min-width: 0; align-items: center; min-height: 44px; padding: .65rem .9rem; border: 1.5px solid var(--navy); border-radius: 5px; font: 700 .9rem Arial, sans-serif; line-height: 1.35; text-decoration: none; }
     .module-navigation .module-nav-previous { justify-content: flex-start; background: var(--bg-card); color: var(--navy); }
-    .module-navigation .module-nav-next { justify-content: flex-end; text-align: right; background: var(--action-brown); color: #FFF; border-color: var(--terracotta); border-bottom: 3px solid #63271C; box-shadow: 0 2px 6px rgba(22,38,56,.14); }
+    .module-navigation .module-nav-next { justify-content: flex-end; text-align: right; background: var(--navy); color: #F2ECE1; border-color: var(--navy); box-shadow: 0 2px 6px rgba(22,38,56,.14); }
     .module-share-bridge { max-width: 65ch; margin: 1.4rem auto 2rem; padding: clamp(1rem, 3vw, 1.35rem); background: var(--bg-sand); border-left: 4px solid var(--terracotta); border-radius: 4px; text-align: center; }
     .service-bridge p { margin-bottom: .75rem; }
-    .share-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .65rem 1rem; border: 1.5px solid var(--navy); border-bottom: 3px solid var(--terracotta); border-radius: 5px; background: var(--bg-card); color: var(--navy); font: 700 .92rem Arial, sans-serif; cursor: pointer; }
+    .share-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .65rem 1rem; border: 1.5px solid var(--navy); border-radius: 5px; background: var(--bg-card); color: var(--navy); font: 700 .92rem Arial, sans-serif; cursor: pointer; }
     .share-button svg { width: 20px; height: 20px; fill: none; stroke: var(--navy); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-    .share-button svg circle:last-child { fill: var(--terracotta); stroke: var(--terracotta); }
+    .share-button svg circle:last-child { fill: var(--navy); stroke: var(--navy); }
     .share-status { min-height: 1.5em; margin: .4rem 0 0; color: var(--text-muted); font-size: .88rem; }
     .final-bridge { margin: 2rem 0 1rem; padding: clamp(1rem, 3vw, 1.35rem); background: var(--bg-sand); border: 1px solid var(--terracotta); border-top: 4px solid var(--terracotta); border-radius: 6px; text-align: center; }
     .final-bridge p { margin-bottom: 1rem; color: var(--text-muted); }
-    .final-bridge .btn-primary { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1rem; background: var(--action-brown); color: #FFF; border: 1.5px solid var(--terracotta); border-bottom: 3px solid #63271C; border-radius: 5px; box-shadow: 0 2px 6px rgba(22,38,56,.14); font: 700 .9rem Arial, sans-serif; text-align: center; text-decoration: none; }
+    .final-bridge .btn-primary { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1rem; background: var(--terracotta); color: #F2ECE1; border: 1.5px solid var(--terracotta); border-radius: 5px; box-shadow: 0 2px 6px rgba(22,38,56,.14); font: 700 .9rem Arial, sans-serif; text-align: center; text-decoration: none; }
       main > h1 { font-size: clamp(1.25rem, 3.5vw, 1.55rem); line-height: 1.3; margin-bottom: 10px; }
   </style>
 </head>
