@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://ordohuman.github.io/es.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://ordohuman.github.io/">
+  <link rel="alternate" hreflang="en" href="https://ordohuman.github.io/en.html">
+  <link rel="alternate" hreflang="es" href="https://ordohuman.github.io/es.html">
+  <link rel="alternate" hreflang="x-default" href="https://ordohuman.github.io/">
   <title>Ordo Humano — Orden Interior, Lectura Profunda y Sabiduría Práctica</title>
   <meta name="description" content="Obra abierta y cuadernos imprimibles A4 (15 min/día): gobierno de la atención, cuatro temperamentos, educación desde el origen y orden familiar.">
   <link rel="icon" type="image/png" href="favicon.png">
@@ -28,20 +33,6 @@
     const LINK_GUMROAD_V3 = PROTO + SUB + HOST_GR + "manual-vol3-es";
     const LINK_GUMROAD_SINAL = PROTO + SUB + HOST_GR + "sinal-es";
     const LINK_GUMROAD_COLECAO = "https://ordohuman.gumroad.com/l/collection-es";
-
-
-    function criarMetaSeo(rel, href, hreflang) {
-      const el = document.createElement("link");
-      el.rel = rel;
-      el.href = href;
-      if (hreflang) el.hreflang = hreflang;
-      document.head.appendChild(el);
-    }
-    criarMetaSeo("canonical", DOMINIO_OFICIAL + "es.html");
-    criarMetaSeo("alternate", DOMINIO_OFICIAL, "pt-BR");
-    criarMetaSeo("alternate", DOMINIO_OFICIAL + "en.html", "en");
-    criarMetaSeo("alternate", DOMINIO_OFICIAL + "es.html", "es");
-    criarMetaSeo("alternate", DOMINIO_OFICIAL, "x-default");
   </script>
   <style>
     :root {
