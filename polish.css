@@ -37,3 +37,57 @@ button.share-btn:active {
 .home-page aside.service-bridge {
   border-left-color: #1E4D8C;
 }
+
+.amazon-kindle-section {
+  margin-top: 24px;
+}
+
+.amazon-kindle-card {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  text-align: left;
+}
+
+.amazon-kindle-capa {
+  width: 100%;
+  aspect-ratio: 800 / 1280;
+  height: auto;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: block;
+}
+
+.amazon-kindle-content {
+  min-width: 0;
+}
+
+.amazon-kindle-content .price {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--navy);
+  margin: 4px 0 10px;
+}
+
+.footer-social-links {
+  display: inline-block;
+  margin: 10px auto 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-sand);
+  line-height: 1.9;
+}
+
+@media (max-width: 520px) {
+  .amazon-kindle-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .amazon-kindle-capa {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+}

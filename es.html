@@ -33,6 +33,40 @@
     const LINK_GUMROAD_V3 = PROTO + SUB + HOST_GR + "manual-vol3-es";
     const LINK_GUMROAD_SINAL = PROTO + SUB + HOST_GR + "sinal-es";
     const LINK_GUMROAD_COLECAO = "https://ordohuman.gumroad.com/l/collection-es";
+
+    function linkAmazon(loja, asin) {
+      return "https://www." + loja + "/dp/" + asin;
+    }
+
+    const CATALOGO_ORDO_HUMANO = [
+      {
+        idioma: "pt",
+        volume: "Volume 1 • eBook Kindle (90 págs.)",
+        titulo: "Ordo Humano: A Ordem Começa Dentro",
+        subtitulo: "Clareza Mental, Temperamentos e Governo do Lar",
+        preco: "R$ 24,90",
+        link: linkAmazon("amazon.com.br", "B0HXXNY3JG"),
+        capa: "Capa-Ordo-Humano-PT.jpg"
+      },
+      {
+        idioma: "en",
+        volume: "Volume 1 • Kindle eBook",
+        titulo: "Ordo Humano: Order Begins Within",
+        subtitulo: "Mental Clarity, Temperaments, and Home Governance",
+        preco: "$6.99",
+        link: linkAmazon("amazon.com", "B0HXXRLD6P"),
+        capa: "Capa-Ordo-Humano-EN.jpg"
+      },
+      {
+        idioma: "es",
+        volume: "Volumen 1 • eBook Kindle",
+        titulo: "Ordo Humano: El Orden Comienza Dentro",
+        subtitulo: "Claridad Mental, Temperamentos y Gobierno del Hogar",
+        preco: "$5.99",
+        link: linkAmazon("amazon.com", "B0HXXXHYLZ"),
+        capa: "Capa-Ordo-Humano-ES.jpg"
+      }
+    ];
   </script>
   <style>
     :root {
@@ -437,6 +471,19 @@
           </div>
         </div>
       </div>
+      <div class="amazon-kindle-section" id="biblioteca-amazon-kindle">
+        <h2>Biblioteca Amazon Kindle</h2>
+        <div class="manual-showcase amazon-kindle-card">
+          <img id="amazon-kindle-capa" class="amazon-kindle-capa" src="" alt="">
+          <div class="amazon-kindle-content">
+            <span id="amazon-kindle-volume" class="step-badge"></span>
+            <h3 id="amazon-kindle-titulo"></h3>
+            <p id="amazon-kindle-subtitulo"></p>
+            <div id="amazon-kindle-preco" class="price"></div>
+            <a id="amazon-kindle-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">Obtener en Amazon Kindle →</a>
+          </div>
+        </div>
+      </div>
     </section>
 
   </main>
@@ -444,7 +491,7 @@
   <footer>
     <div class="container">
       <p><strong>Ordo Humano</strong> • <a id="link-es-footer" href="es.html">ordohuman.github.io</a> • <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
-      <p><a href="https://ordohuman.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a> &bull; <a href="https://www.pinterest.com/ordohuman/" target="_blank" rel="noopener noreferrer">Pinterest</a> &bull; <a href="https://www.reddit.com/user/OrdoHumano/" target="_blank" rel="noopener noreferrer">Reddit</a></p>
+      <p class="footer-social-links"><a href="https://ordohuman.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a> &bull; <a href="https://www.pinterest.com/ordohuman/" target="_blank" rel="noopener noreferrer">Pinterest</a> &bull; <a href="https://www.reddit.com/user/OrdoHumano/" target="_blank" rel="noopener noreferrer">Reddit</a></p>
       <p>© 2026 Ordo Humano • Todos los derechos reservados.</p>
     </div>
   </footer>
@@ -456,6 +503,15 @@
     document.getElementById("btn-gumroad-v3").href = LINK_GUMROAD_V3;
     document.getElementById("btn-gumroad-sinal").href = LINK_GUMROAD_SINAL;
     if (LINK_GUMROAD_COLECAO) document.getElementById("btn-gumroad-colecao").href = LINK_GUMROAD_COLECAO;
+
+    const libroAmazonEs = CATALOGO_ORDO_HUMANO.find((libro) => libro.idioma === "es");
+    document.getElementById("amazon-kindle-capa").src = libroAmazonEs.capa;
+    document.getElementById("amazon-kindle-capa").alt = libroAmazonEs.titulo;
+    document.getElementById("amazon-kindle-volume").textContent = libroAmazonEs.volume;
+    document.getElementById("amazon-kindle-titulo").textContent = libroAmazonEs.titulo;
+    document.getElementById("amazon-kindle-subtitulo").textContent = libroAmazonEs.subtitulo;
+    document.getElementById("amazon-kindle-preco").textContent = libroAmazonEs.preco;
+    document.getElementById("amazon-kindle-link").href = libroAmazonEs.link;
 
     const fEs = document.getElementById("link-es-footer");
     fEs.href = DOMINIO_OFICIAL + "es.html";
