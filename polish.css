@@ -61,8 +61,8 @@ button.share-btn:active {
   gap: 18px;
   text-align: left;
   background: #EAE2D3;
-  border: 1.5px solid var(--terracotta);
-  border-top: 5px solid var(--terracotta);
+  border: 1.5px solid #8C4A32;
+  border-top: 5px solid #8C4A32;
 }
 
 .amazon-kindle-capa {
