@@ -35,6 +35,40 @@
     const LINK_EDUZZ_VOL3 = "ht" + "tps://chk.eduzz." + "com/1W32P3XG92";
     const LINK_EDUZZ_SINAL = "ht" + "tps://chk.eduzz." + "com/R9JXKXOE0X";
     const LINK_EDUZZ_COLECAO = "ht" + "tps://chk.eduzz." + "com/VWGNXO6X07";
+
+    function linkAmazon(loja, asin) {
+      return "https://www." + loja + "/dp/" + asin;
+    }
+
+    const CATALOGO_ORDO_HUMANO = [
+      {
+        idioma: "pt",
+        volume: "Volume 1 • eBook Kindle (90 págs.)",
+        titulo: "Ordo Humano: A Ordem Começa Dentro",
+        subtitulo: "Clareza Mental, Temperamentos e Governo do Lar",
+        preco: "R$ 24,90",
+        link: linkAmazon("amazon.com.br", "B0HXXNY3JG"),
+        capa: "Capa-Ordo-Humano-PT.jpg"
+      },
+      {
+        idioma: "en",
+        volume: "Volume 1 • Kindle eBook",
+        titulo: "Ordo Humano: Order Begins Within",
+        subtitulo: "Mental Clarity, Temperaments, and Home Governance",
+        preco: "$6.99",
+        link: linkAmazon("amazon.com", "B0HXXRLD6P"),
+        capa: "Capa-Ordo-Humano-EN.jpg"
+      },
+      {
+        idioma: "es",
+        volume: "Volumen 1 • eBook Kindle",
+        titulo: "Ordo Humano: El Orden Comienza Dentro",
+        subtitulo: "Claridad Mental, Temperamentos y Gobierno del Hogar",
+        preco: "$5.99",
+        link: linkAmazon("amazon.com", "B0HXXXHYLZ"),
+        capa: "Capa-Ordo-Humano-ES.jpg"
+      }
+    ];
   </script>
   <style>
     :root{--bg-paper:#F2ECE1;--bg-card:#EAE2D3;--bg-sand:#EAE2D3;--navy:#1E4D8C;--terracotta:#8C4A32;--text-main:#1E2D3D;--text-muted:#1E2D3D;--border:#D8CEBE}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Georgia,serif;line-height:1.7;color:var(--text-main);background:var(--bg-paper)}.container{max-width:760px;margin:0 auto;padding:0 18px}header{border-bottom:1px solid var(--border);padding:14px 0;background:var(--bg-paper);position:sticky;top:0;z-index:100}.header-inner{display:flex;justify-content:space-between;align-items:center;gap:8px}.brand{font-size:1.05rem;font-weight:bold;color:var(--navy);text-decoration:none;display:inline-flex;align-items:center;gap:10px;letter-spacing:.05em;text-transform:uppercase}.brand img{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--navy);background:var(--bg-sand);object-fit:cover;flex-shrink:0}nav.lang{display:flex;gap:4px;flex-shrink:0}nav.lang a{text-decoration:none;color:var(--text-muted);font-family:Arial,sans-serif;font-size:.8rem;font-weight:bold;padding:5px 8px;border:1px solid var(--border);background:var(--bg-sand);border-radius:4px}nav.lang a.active{background:var(--navy);color:#FFF;border-color:var(--navy)}.hero{padding:36px 0 30px;border-bottom:1px solid var(--border)}.hero-emblem{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--navy);padding:3px;background:var(--bg-sand);margin-bottom:14px;object-fit:cover}.eyebrow{font-family:Arial,sans-serif;font-size:.875rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:8px}h1{font-size:clamp(1.6rem,5vw,2.2rem);line-height:1.25;margin-bottom:12px;color:var(--navy)}.subtitle{font-size:1.02rem;color:var(--text-muted);margin-bottom:18px}.pedagogy-note{font-size:.95rem;background:var(--bg-sand);border-left:4px solid var(--terracotta);padding:14px 16px;border-radius:4px;margin-bottom:20px}.hero-actions{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.btn-primary,.btn-secondary{text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:.9rem;padding:12px 18px;border-radius:5px;display:inline-block;text-align:center}.btn-primary{background:var(--terracotta);color:#F2ECE1;border:1.5px solid var(--terracotta);box-shadow:0 2px 6px rgba(22,38,56,.14);width:auto !important;min-width:210px}.btn-secondary{background:var(--bg-card);color:var(--navy);border:1.5px solid var(--navy);border-bottom:3px solid #10223D;box-shadow:0 2px 5px rgba(22,38,56,.08);width:100%}section{padding:34px 0;border-bottom:1px solid var(--border)}h2{font-size:1.45rem;color:var(--navy);margin-bottom:10px}.section-lead{color:var(--text-muted);font-size:.96rem;margin-bottom:18px}.card{border:1px solid var(--border);border-left:4px solid var(--navy);border-radius:6px;padding:16px;margin-bottom:14px;background:var(--bg-card)}.step-badge{display:inline-block;font-family:Arial,sans-serif;font-size:.82rem;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:5px}.card h3{margin-bottom:8px;font-size:1.1rem;color:var(--navy)}.card p{font-size:.92rem;color:var(--text-muted)}.card ul{margin:6px 0 8px 18px;font-size:.92rem;color:var(--text-muted)}.card li{margin-bottom:6px}.card-link{display:inline-block;margin-top:6px;font-family:Arial,sans-serif;font-size:.94rem;font-weight:bold;color:var(--navy);text-decoration:none}.sample-table{width:100%;border-collapse:collapse;margin-top:12px;font-family:Arial,sans-serif;font-size:.84rem}.sample-table th{background:var(--navy);color:#FFF;text-align:left;padding:8px}.sample-table td{border:1px solid var(--border);padding:8px;vertical-align:top}.manual-showcase{background:var(--bg-card);border:1.5px solid var(--navy);border-top:5px solid var(--terracotta);border-radius:8px;padding:18px}.banner-img{width:100%;height:auto;border-radius:6px;border:1px solid var(--border);margin-bottom:16px;display:block}.bonus-strip{background:var(--bg-sand);border-left:4px solid var(--terracotta);padding:14px;margin:14px 0;font-size:.9rem}.checkout-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}.checkout-card{border:1px solid var(--border);background:var(--bg-paper);padding:16px;border-radius:6px;text-align:center}.checkout-card .price{font-size:1.4rem;font-weight:bold;color:var(--navy);margin:4px 0 10px}.contemplative-pause{margin:clamp(1.25rem,4vw,2rem) 0 clamp(1.25rem,4vw,2rem);padding-top:clamp(2.25rem,6vw,3.5rem);border-top:1px solid var(--border)}footer{padding:26px 0 40px;font-size:.86rem;color:var(--text-muted);text-align:center}footer a{color:var(--navy);font-weight:bold;text-decoration:none}.legal-note{font-size:.78rem;color:var(--text-muted);margin-top:10px;line-height:1.5}
@@ -419,6 +453,19 @@
           </div>
         </div>
       </div>
+      <div class="amazon-kindle-section" id="biblioteca-amazon-kindle">
+        <h2>Biblioteca Amazon Kindle</h2>
+        <div class="manual-showcase amazon-kindle-card">
+          <img id="amazon-kindle-capa" class="amazon-kindle-capa" src="" alt="">
+          <div class="amazon-kindle-content">
+            <span id="amazon-kindle-volume" class="step-badge"></span>
+            <h3 id="amazon-kindle-titulo"></h3>
+            <p id="amazon-kindle-subtitulo"></p>
+            <div id="amazon-kindle-preco" class="price"></div>
+            <a id="amazon-kindle-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">Obter na Amazon Kindle →</a>
+          </div>
+        </div>
+      </div>
     </section>
 
       
@@ -428,7 +475,7 @@
   <footer>
     <div class="container">
       <p><strong>Ordo Humano</strong> • <a id="link-rodape" href="https://ordohuman.github.io/">https://ordohuman.github.io/</a> • <a href="mailto:ordohuman@gmail.com">ordohuman@gmail.com</a></p>
-      <p><a href="https://ordohuman.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a> &bull; <a href="https://www.pinterest.com/ordohuman/" target="_blank" rel="noopener noreferrer">Pinterest</a> &bull; <a href="https://www.reddit.com/user/OrdoHumano/" target="_blank" rel="noopener noreferrer">Reddit</a></p>
+      <p class="footer-social-links"><a href="https://ordohuman.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a> &bull; <a href="https://www.pinterest.com/ordohuman/" target="_blank" rel="noopener noreferrer">Pinterest</a> &bull; <a href="https://www.reddit.com/user/OrdoHumano/" target="_blank" rel="noopener noreferrer">Reddit</a></p>
       <p>© 2026 Ordo Humano • Todos os direitos autorais reservados.</p>
 
     </div>
@@ -439,6 +486,15 @@
     document.getElementById("btn-vol3-pt").href = LINK_EDUZZ_VOL3;
     document.getElementById("btn-sinal-pt").href = LINK_EDUZZ_SINAL;
     document.getElementById("btn-colecao-pt").href = LINK_EDUZZ_COLECAO;
+
+    const livroAmazonPt = CATALOGO_ORDO_HUMANO.find((livro) => livro.idioma === "pt");
+    document.getElementById("amazon-kindle-capa").src = livroAmazonPt.capa;
+    document.getElementById("amazon-kindle-capa").alt = livroAmazonPt.titulo;
+    document.getElementById("amazon-kindle-volume").textContent = livroAmazonPt.volume;
+    document.getElementById("amazon-kindle-titulo").textContent = livroAmazonPt.titulo;
+    document.getElementById("amazon-kindle-subtitulo").textContent = livroAmazonPt.subtitulo;
+    document.getElementById("amazon-kindle-preco").textContent = livroAmazonPt.preco;
+    document.getElementById("amazon-kindle-link").href = livroAmazonPt.link;
 
     const rodape = document.getElementById("link-rodape");
     rodape.href = DOMINIO_OFICIAL;
