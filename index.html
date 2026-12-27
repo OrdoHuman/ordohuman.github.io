@@ -459,10 +459,10 @@
           <p>Um espaço dedicado à leitura contínua. Enquanto os cadernos A4 acima servem para imprimir e praticar no papel, aqui você encontra os volumes publicados em edição digital para ler no aplicativo ou dispositivo Kindle.</p>
         </div>
         <div class="manual-showcase amazon-kindle-card">
-          <img id="amazon-kindle-capa" class="amazon-kindle-capa" src="" alt="">
+          <img id="amazon-kindle-capa" class="amazon-kindle-capa" src="" alt="Capa Ordo Humano: A Ordem Começa Dentro — Edição Kindle">
           <div class="checkout-card amazon-kindle-content">
             <span id="amazon-kindle-volume" class="step-badge"></span>
-            <h3 id="amazon-kindle-titulo"></h3>
+            <h3 id="amazon-kindle-titulo">Ordo Humano: A Ordem Começa Dentro</h3>
             <p id="amazon-kindle-subtitulo"></p>
             <div id="amazon-kindle-preco" class="price"></div>
             <a id="amazon-kindle-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">Obter na Amazon Kindle →</a>
@@ -493,7 +493,7 @@
 
     const livroAmazonPt = CATALOGO_ORDO_HUMANO.find((livro) => livro.idioma === "pt");
     document.getElementById("amazon-kindle-capa").src = livroAmazonPt.capa;
-    document.getElementById("amazon-kindle-capa").alt = livroAmazonPt.titulo;
+    document.getElementById("amazon-kindle-capa").alt = "Capa " + livroAmazonPt.titulo + " — Edição Kindle";
     document.getElementById("amazon-kindle-volume").textContent = livroAmazonPt.volume;
     document.getElementById("amazon-kindle-titulo").textContent = livroAmazonPt.titulo;
     document.getElementById("amazon-kindle-subtitulo").textContent = livroAmazonPt.subtitulo;
