@@ -437,10 +437,10 @@
           <p>A dedicated space for continuous reading. While the A4 workbooks above are designed to print and practice on paper, here you will find the published digital editions to read on the Kindle app or device.</p>
         </div>
         <div class="manual-showcase amazon-kindle-card">
-          <img id="amazon-kindle-capa" class="amazon-kindle-capa" src="" alt="">
+          <img id="amazon-kindle-capa" class="amazon-kindle-capa" src="" alt="Cover of Ordo Humano: Order Begins Within — Kindle Edition">
           <div class="checkout-card amazon-kindle-content">
             <span id="amazon-kindle-volume" class="step-badge"></span>
-            <h3 id="amazon-kindle-titulo"></h3>
+            <h3 id="amazon-kindle-titulo">Ordo Humano: Order Begins Within</h3>
             <p id="amazon-kindle-subtitulo"></p>
             <div id="amazon-kindle-preco" class="price"></div>
             <a id="amazon-kindle-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">Get on Amazon Kindle →</a>
@@ -469,7 +469,7 @@
 
     const livroAmazonEn = CATALOGO_ORDO_HUMANO.find((livro) => livro.idioma === "en");
     document.getElementById("amazon-kindle-capa").src = livroAmazonEn.capa;
-    document.getElementById("amazon-kindle-capa").alt = livroAmazonEn.titulo;
+    document.getElementById("amazon-kindle-capa").alt = "Cover of " + livroAmazonEn.titulo + " — Kindle Edition";
     document.getElementById("amazon-kindle-volume").textContent = livroAmazonEn.volume;
     document.getElementById("amazon-kindle-titulo").textContent = livroAmazonEn.titulo;
     document.getElementById("amazon-kindle-subtitulo").textContent = livroAmazonEn.subtitulo;
