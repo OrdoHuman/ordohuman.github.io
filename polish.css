@@ -39,7 +39,23 @@ button.share-btn:active {
 }
 
 .amazon-kindle-section {
-  margin-top: 24px;
+  margin-top: 48px;
+}
+
+.amazon-kindle-intro {
+  background: #EAE2D3;
+  border-left: 1px solid #8C4A32;
+  border-radius: 4px;
+  margin-bottom: 18px;
+  padding: 14px 16px;
+}
+
+.amazon-kindle-intro h2 {
+  margin-bottom: 8px;
+}
+
+.amazon-kindle-intro p {
+  margin: 0;
 }
 
 .amazon-kindle-card {
@@ -48,16 +64,19 @@ button.share-btn:active {
   align-items: center;
   gap: 18px;
   text-align: left;
+  background: #EAE2D3;
+  border: 1px solid var(--border);
 }
 
 .amazon-kindle-capa {
-  width: 100%;
-  aspect-ratio: 800 / 1280;
+  width: 150px;
+  max-width: 100%;
   height: auto;
-  object-fit: cover;
-  border: 1px solid var(--border);
-  border-radius: 6px;
+  aspect-ratio: 800 / 1280;
+  object-fit: contain;
   display: block;
+  margin: 0 auto 16px auto;
+  border-radius: 4px;
 }
 
 .amazon-kindle-content {
@@ -84,10 +103,5 @@ button.share-btn:active {
 @media (max-width: 520px) {
   .amazon-kindle-card {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .amazon-kindle-capa {
-    max-width: 260px;
-    margin: 0 auto;
   }
 }
